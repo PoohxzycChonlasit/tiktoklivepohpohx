@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0e15" />
+  <meta name="description" content="NO CHILL CLUB private owner console for the local game runtime." />
+  <title>NO CHILL CLUB — Owner Console</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <main class="app-shell owner-console">
+    <header class="masthead">
+      <div class="brand">
+        <div class="brandmark" aria-hidden="true"><i></i><i></i></div>
+        <div class="brand-copy"><span>NO CHILL CLUB</span><small>OWNER CONSOLE · LIVE OUTPUT</small></div>
+      </div>
+      <div class="masthead-right"><span class="chip chip-safe"><span class="mini-dot"></span> OFFLINE MOCK</span><a class="overlay-link" href="../overlay/" target="_blank" rel="noopener">OPEN PUBLIC OVERLAY ↗</a></div>
+    </header>
+
+    <div class="console-intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> ONE WORLD DIRECTOR · READ-ONLY STAGE</div>
+      <h1>THE PARTY<br /><em>RUNS ITSELF.</em></h1>
+      <p>บนเวทีมีนักเต้น 1 ตัว รายชื่อในเกมเก็บไว้ 20 ชื่อ เหตุการณ์จำลองเข้า World Director ที่เดียว แล้วฉายภาพล่าสุดไปหน้า Overlay 9:16 คนละโปรเซส</p>
+    </div>
+
+    <section class="status-panel" aria-label="Owner controls">
+      <div class="status-header">
+        <div><span class="status-indicator" id="statusLight"></span><strong id="runtimeText">STANDBY</strong><span class="status-sub" id="runtimeHint">พร้อมเริ่มเกม</span></div>
+        <span class="runtime-time" id="runTime">00:00</span>
+      </div>
+      <div class="transport-row">
+        <button class="btn btn-start" id="startBtn" type="button"><span class="play-symbol">▶</span> <span id="startLabel">START PARTY</span></button>
+        <button class="btn btn-outline" id="pauseBtn" type="button" disabled>Ⅱ PAUSE</button>
+        <button class="btn btn-outline stop-btn" id="stopBtn" type="button" disabled>■ STOP</button>
+      </div>
+      <div class="audio-controls">
+        <label class="toggle-label"><input type="checkbox" id="musicToggle" checked /><span class="toggle-switch"></span> Music</label>
+        <label class="toggle-label"><input type="checkbox" id="voiceToggle" checked /><span class="toggle-switch"></span> Voice TTS</label>
+        <label class="volume-control">VOL <input type="range" id="volumeSlider" min="0" max="100" value="32" aria-label="Music volume" /></label>
+      </div>
+      <p class="console-note">START เปิดเกมและ MockEventSource · PAUSE แช่เวลา · STOP ปิดแหล่งเหตุการณ์ คิว และเสียงทันที · เสียงออกที่ Overlay เมื่อหน้าจอนั้นเล่นเสียงได้ ไม่งั้นอยู่ที่ Console ที่เดียว</p>
+    </section>
+
+    <div class="console-columns">
+      <section class="console-panel" aria-label="Local event simulator">
+        <div class="section-heading"><div><span class="eyebrow">01 / LOCAL MOCK EVENTS</span><h2>ลอง Gift และ Chat</h2></div><span class="small-note">SIMULATION ONLY</span></div>
+        <div class="user-field"><label for="viewerName">ชื่อผู้ชมจำลอง</label><input id="viewerName" type="text" maxlength="22" value="คุณพลอย" placeholder="ชื่อคนที่เข้าร่วม" autocomplete="off" /></div>
+        <div class="gift-grid">
+          <button type="button" class="gift-card gift-ping" data-gift="ping"><span class="gift-card-icon">✦</span><strong>HELLO SHOW</strong><small>แนะนำตัวละครบนเวที</small><span class="gift-card-footer">MOCK EFFECT 01 <span>↗</span></span></button>
+          <button type="button" class="gift-card gift-solo" data-gift="solo"><span class="gift-card-icon">◉</span><strong>SOLO DANCE</strong><small>โชว์เดี่ยวกลางเวที</small><span class="gift-card-footer">MOCK EFFECT 02 <span>↗</span></span></button>
+          <button type="button" class="gift-card gift-party" data-gift="party"><span class="gift-card-icon">♫</span><strong>PARTY MODE</strong><small>ชวนทั้งแก๊งเต้น</small><span class="gift-card-footer">MOCK EFFECT 03 <span>↗</span></span></button>
+          <button type="button" class="gift-card gift-chaos" data-gift="chaos"><span class="gift-card-icon">⚡</span><strong>CHAOS DROP</strong><small>เปลี่ยนบรรยากาศทั้งเวที</small><span class="gift-card-footer">MOCK EFFECT 04 <span>↗</span></span></button>
+        </div>
+
+        <div class="section-heading comment-heading"><div><span class="eyebrow">02 / FREE INTERACTION</span><h2>พิมพ์แล้วร่วมสนุก</h2></div></div>
+        <form id="commentForm" class="comment-form"><input id="commentInput" type="text" maxlength="120" autocomplete="off" placeholder="ลอง JOIN, DANCE, JUMP, SPIN, CHEER" aria-label="ข้อความจำลอง" /><button type="submit" class="btn btn-send" aria-label="ส่งข้อความ">↗</button></form>
+        <div class="suggestions"><button type="button" data-comment="JOIN">JOIN</button><button type="button" data-comment="DANCE">DANCE</button><button type="button" data-comment="JUMP">JUMP</button><button type="button" data-comment="SPIN">SPIN</button><button type="button" data-comment="CHEER">CHEER</button></div>
+        <p class="console-note">Gift ทุกชิ้นเป็น mock event ไม่มี Gift catalog, ราคา Coins หรือรายได้จำลอง</p>
+      </section>
+
+      <section class="console-panel diagnostics-panel" aria-label="Runtime diagnostics">
+        <div class="section-heading"><div><span class="eyebrow">03 / BOUNDED SCHEDULER</span><h2>Queue & diagnostics</h2></div><span class="small-note" id="overlayStatus">OVERLAY WAITING</span></div>
+        <div class="diagnostics-grid">
+          <div><strong id="queueDepth">0 / 80</strong><small>QUEUE DEPTH</small></div>
+          <div><strong id="receivedCount">0</strong><small>RECEIVED</small></div>
+          <div><strong id="acceptedCount">0</strong><small>ACCEPTED</small></div>
+          <div><strong id="processedCount">0</strong><small>PROCESSED</small></div>
+          <div><strong id="droppedCount">0 / 0</strong><small>REJECT / DISPLACE</small></div>
+          <div><strong id="invalidCount">0</strong><small>INVALID</small></div>
+        </div>
+        <div class="adapter-row">
+          <label class="settings-check"><input id="tikfinityToggle" type="checkbox" /> TikFinity local adapter (off = no socket)</label>
+          <label class="adapter-port">PORT <input id="tikfinityPort" type="number" min="1" max="65535" value="21213" /></label>
+          <span id="tikfinityStatus">ADAPTER OFF</span>
+        </div>
+        <p id="tikfinityDetail" class="console-note">Off. No socket until this box is checked and the show is running.</p>
+        <p id="tikfinityStats" class="console-note">received 0 · queued 0 · played 0 · coalesced 0 · rejected 0 · cancelled 0 · fallback 0</p>
+        <ul id="tikfinityAudit" class="adapter-audit" aria-label="TikFinity gift audit"><li>No TikFinity gifts yet. An acknowledgement is not playback.</li></ul>
+        <div class="burst-row"><button class="btn btn-outline" id="burstBtn" type="button" disabled>⚡ SEND 100 MOCK EVENTS</button><span>Gift + Chat · local only</span></div>
+        <div class="section-heading activity-heading"><div><span class="eyebrow">04 / WORLD ACTIVITY</span><h2>เหตุการณ์ล่าสุด</h2></div><span class="live-feed-tag"><span></span> LOCAL FEED</span></div>
+        <ul id="activityFeed" class="activity-feed" aria-live="polite"><li class="feed-empty">เริ่มเกมเพื่อดูเหตุการณ์อัตโนมัติและ Mock Gift/Chat</li></ul>
+      </section>
+    </div>
+
+    <section class="console-panel cast-panel" aria-label="Character cast">
+      <div class="section-heading"><div><span class="eyebrow">05 / FIXED CAST</span><h2>20 คาแรกเตอร์อยู่ในเกมเสมอ</h2></div><span class="small-note" id="characterCount">20 / 20</span></div>
+      <div class="cast-grid" id="castGrid" aria-label="รายชื่อตัวละครประจำคลับ"></div>
+      <div class="persona-controls">
+        <label class="settings-check"><input id="spicyToggle" type="checkbox" /> เปิดบทพูดปากแซ่บ</label>
+        <label class="settings-check"><input id="chatSpeechToggle" type="checkbox" /> อ่าน Chat ทั่วไปที่ผ่านตัวกรอง (ค่าเริ่มต้นปิด)</label>
+      </div>
+    </section>
+
+    <div class="control-note"><span>i</span><p><strong>Local prototype:</strong> ไม่มีบัญชี TikTok และไม่มีของขวัญจริง · adapter ปิดอยู่จนกว่าจะติ๊ก และต่อเฉพาะ ws://127.0.0.1 ระหว่างที่เกมรัน · STOP ปิด MockEventSource, adapter, คิว, เพลง และเสียงพูด</p></div>
+    <footer class="app-footer"><span>NO CHILL CLUB · LIVE OVERLAY OUTPUT</span><span>LOOPBACK ONLY · NOT A LIVE TIKTOK CONNECTION</span></footer>
+  </main>
+  <script type="module" src="../src/console-app.mjs"></script>
+</body>
+</html>

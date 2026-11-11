@@ -1,0 +1,98 @@
+{
+  "at": "2026-11-10T16:35:38.339Z",
+  "port": 41731,
+  "sockets": [],
+  "checks": [
+    {
+      "name": "toggle defaults off",
+      "ok": true,
+      "detail": "{\"toggle\":false,\"status\":\"ADAPTER OFF\",\"stats\":\"received 0 · queued 0 · played 0 · coalesced 0 · rejected 0 · cancelled 0 · fallback 0\",\"adapter\":{\"enabled\":false,\"state\":\"disabled\",\"url\":\"ws://127.0.0.1:21213/\",\"received\":0},\"show\":\"stopped\",\"buttons\":14}"
+    },
+    {
+      "name": "status says adapter off",
+      "ok": true,
+      "detail": "ADAPTER OFF"
+    },
+    {
+      "name": "adapter disabled before start",
+      "ok": true,
+      "detail": "{\"enabled\":false,\"state\":\"disabled\",\"url\":\"ws://127.0.0.1:21213/\",\"received\":0}"
+    },
+    {
+      "name": "show starts in standby",
+      "ok": true,
+      "detail": "stopped"
+    },
+    {
+      "name": "no socket before start",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "start runs the show",
+      "ok": true,
+      "detail": "running"
+    },
+    {
+      "name": "start leaves adapter disabled",
+      "ok": true,
+      "detail": "disabled"
+    },
+    {
+      "name": "no socket after start",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pause pauses the show",
+      "ok": true,
+      "detail": "paused"
+    },
+    {
+      "name": "resume continues the show",
+      "ok": true,
+      "detail": "running"
+    },
+    {
+      "name": "resume still opens no socket",
+      "ok": true,
+      "detail": "disabled"
+    },
+    {
+      "name": "stop returns to standby",
+      "ok": true,
+      "detail": "stopped"
+    },
+    {
+      "name": "stop clears the queue",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "stop leaves audio off",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "name": "stop leaves adapter disabled",
+      "ok": true,
+      "detail": "disabled"
+    },
+    {
+      "name": "no socket after stop",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "overlay has a canvas and no controls",
+      "ok": true,
+      "detail": "{\"canvas\":true,\"controls\":0,\"label\":\"CONSOLE OFFLINE\",\"width\":432,\"height\":768}"
+    },
+    {
+      "name": "overlay opens no tikfinity socket",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "failed": 0
+}

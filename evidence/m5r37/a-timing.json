@@ -1,0 +1,528 @@
+{
+  "variant": "a",
+  "loopSeconds": 2,
+  "shots": [
+    "a-01-loop-start.png",
+    "a-02-loop-end.png",
+    "a-03-loop-restart.png",
+    "a-04-solo-close.png",
+    "a-05-return.png"
+  ],
+  "videoBytes": 4205012,
+  "videoError": "",
+  "frameMs": {
+    "n": 360,
+    "p50": 16.7,
+    "p95": 16.8,
+    "max": 66.6
+  },
+  "poseLog": [
+    {
+      "t": 0,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 0.267,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.133,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 0.517,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 0.767,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 1.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 1.267,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 1.517,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.758,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 1.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 2.017,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.008,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 2.251,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.125,
+      "sway": 0.045,
+      "squash": 0.02
+    },
+    {
+      "t": 2.516,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 2.767,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 3.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 3.266,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 3.516,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.758,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 3.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 4.016,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.008,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 4.267,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.133,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 4.5,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.25,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 4.75,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.375,
+      "sway": -0.045,
+      "squash": 0.02
+    },
+    {
+      "t": 5.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 5.267,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 5.5,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.75,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 5.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 6,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 6.267,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.133,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 6.517,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 6.767,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 7.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 7.267,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 7.5,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.75,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 7.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 8.017,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.008,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 8.25,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.125,
+      "sway": 0.045,
+      "squash": 0.02
+    },
+    {
+      "t": 8.517,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 8.767,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 9.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 9.267,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 9.517,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.758,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 9.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 10.016,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.008,
+      "sway": 0.0046,
+      "squash": 0.0006
+    },
+    {
+      "t": 10.267,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.133,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 10.517,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 10.766,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 11.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 11.267,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 11.517,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.758,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 11.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 12.016,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.008,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 12.266,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.133,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 12.516,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 12.767,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 13.016,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.508,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 13.266,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.633,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 13.516,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.758,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 13.767,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.883,
+      "sway": -0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 14.016,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.008,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 14.266,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.133,
+      "sway": 0.0448,
+      "squash": 0.02
+    },
+    {
+      "t": 14.517,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.258,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 14.766,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.383,
+      "sway": -0.0448,
+      "squash": 0.02
+    }
+  ],
+  "log": [
+    {
+      "t": 0,
+      "text": "director started, world events deferred for this timed proof"
+    },
+    {
+      "t": 2.2006999999999985,
+      "text": "mock JOIN คุณมิ้นท์"
+    },
+    {
+      "t": 4.600000000000001,
+      "text": "mock Gift solo"
+    }
+  ],
+  "phase": "return",
+  "pose": "03-wave-mid",
+  "sceneTime": 14.933,
+  "worldMode": "CLUB: GROOVING",
+  "giftCount": 1,
+  "characters": 20,
+  "portrait": "guest",
+  "cameraScale": 1,
+  "capture": {
+    "window": "1280x1100",
+    "canvas": "1080x1920",
+    "recorderFps": 30
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "adapterChecked": false,
+  "webSocketCreated": 0,
+  "autonomous": {
+    "file": "F:\\Projects\\tiktoklivepohpohx\\evidence\\m5\\overlay-1080x1920-autonomous.png",
+    "sha256": "37363433ff200a08dfec844ea18227ab79d04103551359109fb4c2a23b1b25ea",
+    "bytes": 678498,
+    "sampleA": {
+      "hash": 201949306,
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "state": {
+        "state": "running",
+        "giftCount": 0,
+        "chaosCount": 0,
+        "subtitle": "เอ้า! NO CHILL CLUB เปิดแล้ว ใครจะเต้นมั่วก่อนวะเนี่ย!",
+        "worldMode": "CLUB: GROOVING",
+        "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+        "characters": 20,
+        "programLocal": false,
+        "audioEnabled": false,
+        "audioState": "suspended"
+      },
+      "layout": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "bottom": 1920,
+          "right": 1080,
+          "fontSize": 16
+        },
+        "subtitle": {
+          "x": 198.5,
+          "y": 1382,
+          "width": 730.5,
+          "height": 105,
+          "bottom": 1487,
+          "right": 929,
+          "fontSize": 37.5
+        },
+        "score": {
+          "x": 304.90625,
+          "y": 227,
+          "width": 195.046875,
+          "height": 55,
+          "bottom": 282,
+          "right": 499.953125,
+          "fontSize": 55
+        },
+        "stamp": {
+          "x": 55,
+          "y": 145,
+          "width": 301.25,
+          "height": 47,
+          "bottom": 192,
+          "right": 356.25,
+          "fontSize": 35
+        },
+        "spotlight": {
+          "x": 298.96875,
+          "y": 652.796875,
+          "width": 482.0625,
+          "height": 58,
+          "bottom": 710.796875,
+          "right": 781.03125,
+          "fontSize": 30
+        },
+        "canvas": {
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    "sampleB": {
+      "hash": 170677036,
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "state": {
+        "state": "running",
+        "giftCount": 0,
+        "chaosCount": 0,
+        "subtitle": "เอ้า! NO CHILL CLUB เปิดแล้ว ใครจะเต้นมั่วก่อนวะเนี่ย!",
+        "worldMode": "CLUB: GROOVING",
+        "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+        "characters": 20,
+        "programLocal": false,
+        "audioEnabled": false,
+        "audioState": "suspended"
+      },
+      "layout": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "bottom": 1920,
+          "right": 1080,
+          "fontSize": 16
+        },
+        "subtitle": {
+          "x": 198.5,
+          "y": 1382,
+          "width": 730.5,
+          "height": 105,
+          "bottom": 1487,
+          "right": 929,
+          "fontSize": 37.5
+        },
+        "score": {
+          "x": 304.90625,
+          "y": 227,
+          "width": 195.046875,
+          "height": 55,
+          "bottom": 282,
+          "right": 499.953125,
+          "fontSize": 55
+        },
+        "stamp": {
+          "x": 55,
+          "y": 145,
+          "width": 301.25,
+          "height": 47,
+          "bottom": 192,
+          "right": 356.25,
+          "fontSize": 35
+        },
+        "spotlight": {
+          "x": 298.96875,
+          "y": 652.796875,
+          "width": 482.0625,
+          "height": 58,
+          "bottom": 710.796875,
+          "right": 781.03125,
+          "fontSize": 30
+        },
+        "canvas": {
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    "canvasChanged": true
+  },
+  "gift": {
+    "file": "F:\\Projects\\tiktoklivepohpohx\\evidence\\m5\\overlay-1080x1920-mock-gift.png",
+    "sha256": "b7a346a34b456f16d70bab2d08962065f9aaca85cdc80f186aeb60ba88b35740",
+    "bytes": 703820,
+    "sample": {
+      "hash": 26536371,
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "state": {
+        "state": "running",
+        "giftCount": 1,
+        "chaosCount": 0,
+        "subtitle": "ทุกคนหลบ คุณพลอย จะโชว์เดี่ยว! เอ้า ลองดูดิว่าจะรอดไหม",
+        "worldMode": "SPECIAL: SOLO",
+        "focusLabel": "✦ SOLO DANCE · คุณพลอย ✦",
+        "characters": 20,
+        "programLocal": false,
+        "audioEnabled": false,
+        "audioState": "suspended"
+      },
+      "layout": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "bottom": 1920,
+          "right": 1080,
+          "fontSize": 16
+        },
+        "subtitle": {
+          "x": 198.5,
+          "y": 1382,
+          "width": 730.5,
+          "height": 105,
+          "bottom": 1487,
+          "right": 929,
+          "fontSize": 37.5
+        },
+        "score": {
+          "x": 304.90625,
+          "y": 227,
+          "width": 195.046875,
+          "height": 55,
+          "bottom": 282,
+          "right": 499.953125,
+          "fontSize": 55
+        },
+        "stamp": {
+          "x": 55,
+          "y": 145,
+          "width": 301.25,
+          "height": 47,
+          "bottom": 192,
+          "right": 356.25,
+          "fontSize": 35
+        },
+        "spotlight": {
+          "x": 277.59375,
+          "y": 652.796875,
+          "width": 524.8125,
+          "height": 58,
+          "bottom": 710.796875,
+          "right": 802.40625,
+          "fontSize": 30
+        },
+        "canvas": {
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    }
+  },
+  "phone": {
+    "file": "F:\\Projects\\tiktoklivepohpohx\\evidence\\m5\\overlay-phone-mock-gift.png",
+    "sha256": "a9f08d2ee1037e371ee93442e21cabbe7ddb3154de09691c08da943d418e5ee0",
+    "bytes": 430716,
+    "sample": {
+      "hash": 636422833,
+      "canvas": {
+        "width": 432,
+        "height": 768
+      },
+      "state": {
+        "state": "running",
+        "giftCount": 1,
+        "chaosCount": 0,
+        "subtitle": "ทุกคนหลบ คุณพลอย จะโชว์เดี่ยว! เอ้า ลองดูดิว่าจะรอดไหม",
+        "worldMode": "SPECIAL: SOLO",
+        "focusLabel": "✦ SOLO DANCE · คุณพลอย ✦",
+        "characters": 20,
+        "programLocal": false,
+        "audioEnabled": false,
+        "audioState": "suspended"
+      },
+      "layout": {
+        "frame": {
+          "x": 0,
+          "y": 75.328125,
+          "width": 390,
+          "height": 693.328125,
+          "bottom": 768.65625,
+          "right": 390,
+          "fontSize": 16
+        },
+        "subtitle": {
+          "x": 80,
+          "y": 549.65625,
+          "width": 249,
+          "height": 42,
+          "bottom": 591.65625,
+          "right": 329,
+          "fontSize": 15
+        },
+        "score": {
+          "x": 129.765625,
+          "y": 166.328125,
+          "width": 85.828125,
+          "height": 22,
+          "bottom": 188.328125,
+          "right": 215.59375,
+          "fontSize": 22
+        },
+        "stamp": {
+          "x": 22,
+          "y": 133.328125,
+          "width": 135.859375,
+          "height": 19,
+          "bottom": 152.328125,
+          "right": 157.859375,
+          "fontSize": 14
+        },
+        "spotlight": {
+          "x": 82.234375,
+          "y": 311.046875,
+          "width": 225.53125,
+          "height": 34,
+          "bottom": 345.046875,
+          "right": 307.765625,
+          "fontSize": 12
+        },
+        "canvas": {
+          "width": 432,
+          "height": 768
+        }
+      }
+    }
+  },
+  "stopped": {
+    "file": "F:\\Projects\\tiktoklivepohpohx\\evidence\\m5\\overlay-1080x1920-stopped.png",
+    "sha256": "e2f03e2c09e21b8c46255e7a0bc0f7f2092df2625ef941bdf2039a52ad4ce171",
+    "bytes": 649717,
+    "sampleA": {
+      "hash": 524664693,
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "state": {
+        "state": "stopped",
+        "giftCount": 1,
+        "chaosCount": 0,
+        "subtitle": "คลับพักก่อน กด START เมื่ออยากป่วนต่อ",
+        "worldMode": "AUTOPILOT: STANDBY",
+        "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+        "characters": 20,
+        "programLocal": false,
+        "audioEnabled": false,
+        "audioState": "none"
+      },
+      "layout": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "bottom": 1920,
+          "right": 1080,
+          "fontSize": 16
+        },
+        "subtitle": {
+          "x": 198.5,
+          "y": 1425.75,
+          "width": 615.96875,
+          "height": 52.5,
+          "bottom": 1478.25,
+          "right": 814.46875,
+          "fontSize": 37.5
+        },
+        "score": {
+          "x": 304.90625,
+          "y": 227,
+          "width": 195.046875,
+          "height": 55,
+          "bottom": 282,
+          "right": 499.953125,
+          "fontSize": 55
+        },
+        "stamp": {
+          "x": 55,
+          "y": 145,
+          "width": 301.25,
+          "height": 47,
+          "bottom": 192,
+          "right": 356.25,
+          "fontSize": 35
+        },
+        "spotlight": {
+          "x": 298.96875,
+          "y": 652.796875,
+          "width": 482.0625,
+          "height": 58,
+          "bottom": 710.796875,
+          "right": 781.03125,
+          "fontSize": 30
+        },
+        "canvas": {
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    "sampleB": {
+      "hash": 524664693,
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "state": {
+        "state": "stopped",
+        "giftCount": 1,
+        "chaosCount": 0,
+        "subtitle": "คลับพักก่อน กด START เมื่ออยากป่วนต่อ",
+        "worldMode": "AUTOPILOT: STANDBY",
+        "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+        "characters": 20,
+        "programLocal": false,
+        "audioEnabled": false,
+        "audioState": "none"
+      },
+      "layout": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "bottom": 1920,
+          "right": 1080,
+          "fontSize": 16
+        },
+        "subtitle": {
+          "x": 198.5,
+          "y": 1425.75,
+          "width": 615.96875,
+          "height": 52.5,
+          "bottom": 1478.25,
+          "right": 814.46875,
+          "fontSize": 37.5
+        },
+        "score": {
+          "x": 304.90625,
+          "y": 227,
+          "width": 195.046875,
+          "height": 55,
+          "bottom": 282,
+          "right": 499.953125,
+          "fontSize": 55
+        },
+        "stamp": {
+          "x": 55,
+          "y": 145,
+          "width": 301.25,
+          "height": 47,
+          "bottom": 192,
+          "right": 356.25,
+          "fontSize": 35
+        },
+        "spotlight": {
+          "x": 298.96875,
+          "y": 652.796875,
+          "width": 482.0625,
+          "height": 58,
+          "bottom": 710.796875,
+          "right": 781.03125,
+          "fontSize": 30
+        },
+        "canvas": {
+          "width": 1080,
+          "height": 1920
+        }
+      }
+    },
+    "canvasFrozen": true
+  }
+}

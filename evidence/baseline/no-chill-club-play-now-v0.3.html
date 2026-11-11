@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0e15" />
+  <meta name="description" content="NO CHILL CLUB: a character-led autonomous party demo. Local interactive MVP." />
+  <title>NO CHILL CLUB — Character Party Prototype v0.3</title>
+  <style>
+/* NO CHILL CLUB — Visual Foundations v0.3
+   Source of truth for the base colors and UI semantics.
+   Production game CSS still contains legacy hard-coded colors: see DESIGN_SYSTEM.md. */
+:root {
+  color-scheme: dark;
+  --bg: #0c0e15;
+  --panel: #151822;
+  --surface: #1d202b;
+  --stroke: #2c303c;
+  --text: #f6f6fa;
+  --muted: #858999;
+  --orange: #ffa229;
+  --pink: #ff4268;
+  --green: #9ff1bc;
+  --blue: #439bff;
+  --violet: #ac77f6;
+  --charcoal: #08090f;
+  --ink-on-accent: #221408;
+  --semantic-bg: var(--bg);
+  --semantic-panel: var(--panel);
+  --semantic-elevated: var(--surface);
+  --semantic-border: var(--stroke);
+  --semantic-content: var(--text);
+  --semantic-subtle: var(--muted);
+  --semantic-primary: var(--orange);
+  --semantic-success: var(--green);
+  --semantic-info: var(--blue);
+  --semantic-impact: var(--pink);
+  --semantic-chaos: var(--violet);
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px;
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px;
+  --tap-target: 44px;
+  --motion-tap: 140ms; --motion-reveal: 320ms;
+  --ease-party: cubic-bezier(.18,.85,.25,1);
+  font-family: Inter,"Noto Sans Thai","Segoe UI",system-ui,sans-serif;
+}
+
+</style>
+  <style>
+/* v0.3 base palette is in tokens.css */
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);overflow-x:hidden}
+.ambient{position:fixed;z-index:-1;pointer-events:none;filter:blur(90px);opacity:.19;aspect-ratio:1;border-radius:50%}.ambient-a{width:550px;background:#382d70;top:-300px;left:-200px}.ambient-b{width:650px;background:#5f2a3a;bottom:-470px;right:-330px}
+.app-shell{max-width:1332px;margin:auto;padding:27px 40px 20px}
+.masthead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #272935;padding-bottom:24px;margin-bottom:25px}.brand{display:flex;align-items:center;gap:13px}.brandmark{height:44px;width:44px;border-radius:15px;background:#fc9f24;transform:rotate(-11deg);display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 30px #ef87152e}.brandmark i{width:6px;height:13px;border-radius:12px;background:#181820;transform:rotate(-20deg)}.brand-copy{display:flex;flex-direction:column;gap:1px}.brand-copy>span{font-size:19px;font-weight:900;letter-spacing:-.8px}.brand-copy small{font-size:10px;color:#8d91a0;letter-spacing:.7px}.masthead-right{display:flex;gap:17px;align-items:center}.chip{font-size:10px;font-weight:800;letter-spacing:1px;border:1px solid #315b45;padding:8px 10px;border-radius:20px;color:#a7f0bb}.mini-dot{display:inline-block;vertical-align:middle;background:#86d9aa;width:7px;height:7px;border-radius:100%;margin-right:5px;box-shadow:0 0 10px #86d9aa}.version{color:#777b8d;font-size:10px;font-weight:800;letter-spacing:1px}
+.workspace{display:grid;grid-template-columns:minmax(350px,486px) minmax(420px,1fr);gap:56px;align-items:start}.preview-column{display:flex;align-items:center;flex-direction:column}.preview-toolbar{width:100%;max-width:443px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.eyebrow{font-size:10px;letter-spacing:1.8px;font-weight:850;color:#b4b6c4}.preview-toolbar p{font-size:13px;color:#b8bacc;margin:4px 0 0}.preview-toolbar p span{color:#ffc36a;font-weight:800}.screen-tag{font-size:9px;letter-spacing:1.1px;border:1px solid #373949;border-radius:7px;padding:9px 10px;color:#a4a6bd;font-weight:800}.phone-frame{width:100%;max-width:432px;background:#08090f;padding:7px;border:1px solid #424453;border-radius:31px;box-shadow:0 32px 80px #0008,0 0 0 5px #10131c;}.live-screen{position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;background:#17152b;border-radius:24px;isolation:isolate}.live-screen canvas{width:100%;height:100%;display:block}.screen-overlay{position:absolute;left:0;right:0;pointer-events:none}.top-overlay{top:0;padding:20px 17px 0;background:linear-gradient(#11101dd9,transparent)}.screen-line{display:flex;align-items:center;justify-content:space-between}.live-stamp{font-weight:950;letter-spacing:.9px;color:white;font-size:12px}.live-pulse{display:inline-block;width:7px;height:7px;background:#ff4566;border-radius:50%;box-shadow:0 0 10px #ff385a;margin-right:6px}.top-hint{font-weight:800;letter-spacing:.8px;color:#f7d8a0;font-size:9px}.mini-scoreline{display:flex;align-items:center;gap:14px;margin-top:14px}.mini-scoreline div:not(.scoreline-sep){display:flex;flex-direction:column;gap:2px}.mini-scoreline strong{font-size:19px;letter-spacing:-.5px;line-height:1}.mini-scoreline small{font-size:7px;color:#adb2c6;letter-spacing:1px;font-weight:800}.mini-scoreline .scoreline-sep{width:1px;height:26px;background:#ffffff2b}.spotlight-tag{position:absolute;top:15.5%;left:50%;transform:translateX(-50%);white-space:nowrap;color:#ffd483;font-size:9px;letter-spacing:2px;font-weight:900;text-shadow:0 1px 10px #030512;background:#100d2280;padding:8px 12px;border:1px solid #ffffff22;border-radius:20px}.sparkle{color:#fba723}.bottom-overlay{bottom:0;background:linear-gradient(transparent,#11101f90 17%,#100e1ff2 75%);padding:28px 16px 16px}.subtitle-bubble{display:flex;align-items:center;gap:10px;background:#1a1b2ee8;border:1px solid #41415e;border-radius:14px;padding:10px 11px;box-shadow:0 14px 30px #0005;min-height:66px}.dj-avatar{display:flex;align-items:center;justify-content:center;gap:5px;flex-shrink:0;background:#ff9324;border-radius:11px;width:35px;height:35px;transform:rotate(-8deg)}.dj-avatar i{display:block;background:#1e1731;width:5px;height:11px;border-radius:8px;transform:rotate(-14deg)}.subtitle-top{display:flex;align-items:center;gap:10px}.subtitle-top strong{font-size:10px;color:#ffc26d;letter-spacing:1.1px}.subtitle-body p{font-size:11px;color:#eef0ff;margin:3px 0 0;line-height:1.45;max-width:285px}.subtitle-wave{display:flex;gap:2px;align-items:center;height:12px}.subtitle-wave i{width:2px;height:6px;background:#ffba68;border-radius:3px;animation:equal 1.05s ease-in-out infinite alternate}.subtitle-wave i:nth-child(2){height:11px;animation-delay:.15s}.subtitle-wave i:nth-child(3){height:8px;animation-delay:.25s}.subtitle-wave i:nth-child(4){height:4px;animation-delay:.4s}@keyframes equal{to{height:3px;opacity:.45}}.bottom-strip{display:flex;justify-content:space-between;gap:5px;margin-top:12px;font-size:8px;letter-spacing:.8px;font-weight:850;color:#aaabc3}.playing>span{font-size:13px;color:#ffa22c;margin-right:5px}.preview-footnote{max-width:432px;margin:17px 0;color:#6c7081;font-size:10px;text-align:center;line-height:1.5}
+.control-column{padding-top:9px}.intro .eyebrow{display:flex;align-items:center;gap:10px;color:#ffab41}.eyebrow-line{height:2px;width:18px;background:#ffab41}.intro h1{font-size:clamp(43px,4.2vw,62px);line-height:1.02;letter-spacing:-2.6px;margin:12px 0 14px;font-weight:950}.intro h1 em{color:#ffa82d;font-style:normal}.intro p{font-size:13px;color:#a3a6b6;line-height:1.8;margin:0 0 22px;max-width:570px}.status-panel{border:1px solid #353746;border-radius:15px;background:linear-gradient(135deg,#222333bd,#171923bb);padding:16px 18px}.status-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.status-header>div{display:flex;gap:9px;align-items:center}.status-indicator{height:8px;width:8px;border-radius:100%;background:#747788}.status-indicator.active{background:#91eab4;box-shadow:0 0 13px #78dfa3}.status-indicator.paused{background:#fcb762;box-shadow:0 0 13px #fcb762}.status-header strong{font-size:12px;letter-spacing:1px}.status-sub{font-size:10px;color:#898d9f}.runtime-time{font-size:17px;font-weight:900;font-variant-numeric:tabular-nums;color:#c4c7d6}.transport-row{display:grid;grid-template-columns:1.55fr 1fr .8fr;gap:8px}.btn{min-height:42px;border-radius:9px;padding:10px;border:1px solid transparent;font-size:11px;font-weight:900;letter-spacing:.5px;cursor:pointer;transition:transform .13s,border .13s,background .13s}.btn:hover:not(:disabled){transform:translateY(-1px)}.btn:active:not(:disabled){transform:translateY(1px)}.btn:disabled{opacity:.38;cursor:not-allowed}.btn-start{background:#ff9c26;color:#221408;box-shadow:0 8px 20px #ffa12a20}.play-symbol{font-size:10px;margin-right:6px}.btn-outline{color:#d3d3df;background:#282b36;border:1px solid #3a3d4d}.stop-btn{color:#ffb4b6}.audio-controls{display:flex;align-items:center;gap:17px;flex-wrap:wrap;margin-top:13px}.toggle-label{display:flex;gap:7px;align-items:center;font-size:11px;color:#aeb1c0;cursor:pointer}.toggle-label input{position:absolute;opacity:0;width:0;height:0}.toggle-switch{height:15px;width:27px;border-radius:30px;background:#4b4c58;position:relative}.toggle-switch:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;top:2px;left:2px;background:#c3c5d0;transition:transform .15s}.toggle-label input:checked+.toggle-switch{background:#ce853c}.toggle-label input:checked+.toggle-switch:before{background:#fff0d9;transform:translateX(12px)}.volume-control{display:flex;align-items:center;gap:6px;font-size:9px;color:#a2a4b7;font-weight:900;margin-left:auto}.volume-control input{width:72px;accent-color:#eea34d}.section-heading{display:flex;align-items:end;justify-content:space-between;margin:23px 0 13px}.section-heading h2{margin:4px 0 0;font-size:17px;letter-spacing:-.3px}.small-note{font-size:10px;color:#818596}.user-field{display:flex;align-items:center;gap:12px;margin-bottom:12px}.user-field label{font-size:11px;color:#9599ab;white-space:nowrap}.user-field input,.comment-form input{background:#141721;border:1px solid #363a48;border-radius:9px;color:#fcfcff;padding:11px 12px;outline:0;font-size:12px;min-width:0}.user-field input:focus,.comment-form input:focus{border-color:#f3ac60;box-shadow:0 0 0 2px #f3ac6020}.user-field input{width:100%}.gift-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gift-card{cursor:pointer;border:1px solid #363845;background:#1a1d27;display:flex;flex-direction:column;align-items:start;text-align:left;min-height:137px;padding:13px 13px 11px;border-radius:13px;transition:transform .15s,border-color .15s,background .15s;position:relative;overflow:hidden}.gift-card:hover{transform:translateY(-2px);background:#242734;border-color:#77707a}.gift-card:active{transform:scale(.985)}.gift-card-icon{display:flex;justify-content:center;align-items:center;width:31px;height:31px;border-radius:11px;font-size:22px;font-weight:900;margin-bottom:10px}.gift-ping .gift-card-icon{background:#364d72;color:#7ac4ff}.gift-solo .gift-card-icon{background:#6a3149;color:#ff819d}.gift-party .gift-card-icon{background:#62502d;color:#ffbf5b}.gift-chaos .gift-card-icon{background:#623d9d;color:#c89dff}.gift-card strong{font-size:12px;letter-spacing:.5px}.gift-card small{margin-top:3px;color:#999eac;font-size:10px}.gift-card-footer{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:auto;padding-top:9px;font-size:8px;letter-spacing:1.3px;color:#858b9e;font-weight:900}.gift-card-footer span{font-size:18px;color:#cbcbde;line-height:1}.comment-heading{margin-top:23px}.comment-form{display:flex;gap:7px}.comment-form input{flex:1}.btn-send{width:43px;background:#df8b2a;font-size:22px;padding:0;color:#201810}.suggestions{display:flex;gap:8px;margin-top:9px}.suggestions button{border:1px solid #353947;background:#252937;color:#bbc0d0;border-radius:6px;padding:6px 9px;font-size:9px;font-weight:900;letter-spacing:.5px;cursor:pointer}.suggestions button:hover{border-color:#e49a4e;color:#ffc16f}.activity-heading{margin-top:24px}.live-feed-tag{display:flex;align-items:center;gap:5px;font-size:9px;color:#a9c9b5;letter-spacing:1px}.live-feed-tag>span{width:6px;height:6px;border-radius:50%;background:#86e1aa}.activity-feed{display:flex;flex-direction:column;list-style:none;gap:8px;margin:0;padding:0;min-height:112px;max-height:156px;overflow:auto;scrollbar-width:thin}.activity-feed li{background:#171a24;border:1px solid #2b2e3b;padding:9px 11px;border-radius:8px;display:flex;align-items:flex-start;gap:9px;font-size:11px;line-height:1.35;color:#adb2c2}.activity-feed .feed-empty{color:#6f7485}.event-marker{height:8px;width:8px;flex-shrink:0;border-radius:50%;margin-top:3px;background:#66739a}.event-marker.gift{background:#f4a54e}.event-marker.comment{background:#5da4ed}.event-marker.system{background:#97d6aa}.event-marker.world{background:#bd91ec}.feed-message{flex:1}.feed-time{font-size:9px;font-variant-numeric:tabular-nums;color:#707486}.control-note{display:flex;align-items:flex-start;gap:9px;margin-top:18px;background:#1c1e28;border:1px solid #30323e;border-radius:10px;padding:11px}.control-note>span{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border:1px solid #6d7182;border-radius:50%;flex-shrink:0;color:#bcc0cc;font-size:10px}.control-note p{font-size:10px;color:#8e93a7;line-height:1.7;margin:0}.control-note strong{color:#c4c6d2}.app-footer{display:flex;justify-content:space-between;border-top:1px solid #272935;padding-top:18px;margin-top:32px;color:#565c70;font-size:9px;letter-spacing:1.2px;font-weight:800}
+@media(max-width:1040px){.app-shell{padding:24px}.workspace{gap:25px;grid-template-columns:minmax(310px,430px) minmax(340px,1fr)}.intro h1{font-size:45px}.gift-card{min-height:127px}.audio-controls{gap:8px}.volume-control{margin-left:0}}
+@media(max-width:770px){.app-shell{padding:16px}.masthead{padding-bottom:15px;margin-bottom:20px}.brand-copy>span{font-size:16px}.brand-copy small{font-size:8px}.version{display:none}.workspace{grid-template-columns:1fr;gap:26px}.preview-column{order:1}.control-column{order:2}.preview-toolbar{max-width:432px}.phone-frame{width:min(100%,420px)}.intro{margin-top:0}.intro h1{font-size:46px;line-height:1}.app-footer{line-height:2}}
+@media(max-width:400px){.app-shell{padding:12px}.brandmark{width:38px;height:38px}.brand-copy small{letter-spacing:0}.intro h1{font-size:41px}.status-panel{padding:12px}.transport-row{gap:5px}.btn{font-size:10px;padding:7px}.status-sub{display:none}.audio-controls{gap:10px}.gift-grid{gap:7px}.gift-card{padding:10px;min-height:132px}.gift-card strong{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.subtitle-wave i{animation:none}.btn,.gift-card{transition:none}}
+
+/* NO CHILL CLUB v0.2: characters, opt-in show guide and owner-only mapping */
+.cast-note{font-size:12px;color:#9ea2b8;line-height:1.7;margin:6px 0 13px}
+.cast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cast-member{display:flex;align-items:center;gap:10px;min-width:0;padding:9px 10px;background:#1b1e2a;border:1px solid #303443;border-radius:10px}
+.cast-blob{width:27px;height:27px;flex:0 0 27px;border-radius:11px 13px 10px 15px;transform:rotate(-12deg);position:relative}
+.cast-blob:before,.cast-blob:after{content:'';position:absolute;width:3px;height:8px;background:#181825;border-radius:4px;top:10px;transform:rotate(-17deg)}
+.cast-blob:before{left:8px}.cast-blob:after{left:16px}
+.cast-member div{display:flex;flex-direction:column;min-width:0}.cast-member strong{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#f4e9d9}.cast-member small{font-size:9px;color:#8d93a7;margin-top:3px}
+.persona-controls{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:14px}
+.settings-check{display:flex;align-items:center;gap:8px;color:#d3d2dc;font-size:11px;cursor:pointer;line-height:1.5}
+.settings-check input{accent-color:#f4a346;width:15px;height:15px}
+.mapping-grid{display:grid;gap:8px}.mapping-row{display:grid;grid-template-columns:minmax(110px,1fr) minmax(150px,1.4fr) minmax(94px,.6fr);gap:10px;align-items:center;padding:10px;border:1px solid #343748;background:#1b1e29;border-radius:10px}
+.map-title{font-weight:850;font-size:11px;color:#f8d5a6}.mapping-row small{display:block;color:#989daf;font-size:9px;margin-top:3px}
+.mapping-row input{width:100%;min-width:0;padding:9px;border:1px solid #3e4154;border-radius:7px;background:#11131c;color:#ececf4;font-size:11px}
+.guide-toggle{margin:12px 0 3px}.effect-guide[hidden]{display:none}.effect-guide{position:absolute;right:11px;top:113px;max-width:190px;display:flex;flex-direction:column;gap:3px;background:#151526d8;border:1px solid #51506c;border-radius:8px;padding:7px 9px;pointer-events:none;box-shadow:0 8px 20px #0007}
+.effect-guide strong{font-size:9px;letter-spacing:1px;color:#ffc380}.effect-guide span{font-size:9px;line-height:1.4;color:#dee0f5}
+@media(max-width:460px){.mapping-row{grid-template-columns:1fr 1fr}.mapping-row>div{grid-column:span 2}.cast-grid{gap:6px}.cast-member{padding:7px}.cast-member strong{font-size:10px}.cast-member small{font-size:8px}}
+
+</style>
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <main class="app-shell">
+    <header class="masthead">
+      <div class="brand">
+        <div class="brandmark" aria-hidden="true"><i></i><i></i></div>
+        <div class="brand-copy"><span>NO CHILL CLUB</span><small>แก๊งหลุดบีต · Character party v0.3 · unchanged gameplay</small></div>
+      </div>
+      <div class="masthead-right"><span class="chip chip-safe"><span class="mini-dot"></span> LOCAL DEMO</span><span class="version">V0.3 / OFFLINE</span></div>
+    </header>
+
+    <div class="workspace">
+      <section class="preview-column" aria-label="ตัวอย่างหน้าจอไลฟ์แนวตั้ง">
+        <div class="preview-toolbar">
+          <div><span class="eyebrow">LIVE CANVAS</span><p>เวทีปาร์ตี้แบบแนวตั้ง <span>9:16</span></p></div>
+          <span class="screen-tag">20 CHARACTERS</span>
+        </div>
+        <div class="phone-frame">
+          <div class="live-screen" id="liveScreen">
+            <canvas id="gameCanvas" width="432" height="768" aria-label="เกมตัวละครเต้นอัตโนมัติ 20 ตัว"></canvas>
+            <div class="screen-overlay top-overlay">
+              <div class="screen-line">
+                <span class="live-stamp"><span class="live-pulse"></span> NO CHILL CLUB</span>
+                <span class="top-hint" id="gameStateLabel">READY TO PLAY</span>
+              </div>
+              <div class="mini-scoreline"><div><strong id="screenActiveCount">20</strong><small>ON THE FLOOR</small></div><div class="scoreline-sep"></div><div><strong id="screenGiftCount">0</strong><small>SPECIAL SHOWS</small></div><div class="scoreline-sep"></div><div><strong id="screenChaosCount">0</strong><small>WORLD CHAOS</small></div></div>
+            </div>
+            <div class="spotlight-tag" id="spotlightTag"><span class="sparkle">✦</span> THE FLOOR IS YOURS <span class="sparkle">✦</span></div>
+            <div class="screen-overlay bottom-overlay">
+              <div class="subtitle-bubble"><span class="dj-avatar"><i></i><i></i></span><div class="subtitle-body"><div class="subtitle-top"><strong>DJ ปากแจ๋ว</strong><span class="subtitle-wave"><i></i><i></i><i></i><i></i></span></div><p id="subtitle" aria-live="polite">เฮ้ย แก๊งมาแล้ว! กด START แล้วมาดูใครจะป่วนก่อน</p></div></div>
+              <div class="effect-guide" id="effectGuide" hidden><strong>SHOW MENU</strong><span id="effectGuideText">เลือกเอฟเฟกต์ได้จากคู่มือ</span></div>
+              <div class="bottom-strip"><span class="playing"><span>♫</span> ORIGINAL SYNTH LOOP</span><span id="worldModeText">AUTOPILOT: STANDBY</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="preview-footnote">ภาพนี้คือเกมที่เราสร้างเองเพื่อทดลอง ไม่ใช่การเชื่อม TikTok LIVE จริง</p>
+      </section>
+
+      <section class="control-column" aria-label="แผงควบคุมเกม">
+        <div class="intro">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR FIRST PLAYABLE BUILD</div>
+          <h1>THE PARTY<br /><em>RUNS ITSELF.</em></h1>
+          <p>คาแรกเตอร์ 20 ตัว มีชื่อ มีนิสัย แซวกันเองแบบไม่ต้องรอคนดู แล้วคนเข้ามาร่วมป่วนก็กลายเป็นส่วนหนึ่งของโชว์ได้ทันที</p>
+        </div>
+
+        <div class="status-panel">
+          <div class="status-header"><div><span class="status-indicator" id="statusLight"></span><strong id="runtimeText">STANDBY</strong><span class="status-sub" id="runtimeHint">พร้อมเริ่มเกม</span></div><span class="runtime-time" id="runTime">00:00</span></div>
+          <div class="transport-row"><button class="btn btn-start" id="startBtn" type="button"><span class="play-symbol">▶</span> <span id="startLabel">START PARTY</span></button><button class="btn btn-outline" id="pauseBtn" type="button" disabled>Ⅱ PAUSE</button><button class="btn btn-outline stop-btn" id="stopBtn" type="button" disabled>■ STOP</button></div>
+          <div class="audio-controls"><label class="toggle-label"><input type="checkbox" id="musicToggle" checked /><span class="toggle-switch"></span> Music</label><label class="toggle-label"><input type="checkbox" id="voiceToggle" checked /><span class="toggle-switch"></span> Voice TTS</label><label class="volume-control">VOL <input type="range" id="volumeSlider" min="0" max="100" value="32" aria-label="Music volume" /></label></div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">01 / SIMULATE A VIEWER</span><h2>ลองเอฟเฟกต์พิเศษ</h2></div><span class="small-note">Simulation · ไม่มีการจ่ายเงินจริง</span></div>
+        <div class="user-field"><label for="viewerName">ชื่อผู้ชม</label><input id="viewerName" type="text" maxlength="22" value="คุณพลอย" placeholder="ชื่อคนที่เข้าร่วม" autocomplete="off" /></div>
+        <div class="gift-grid">
+          <button type="button" class="gift-card gift-ping" data-gift="ping"><span class="gift-card-icon">✦</span><strong>HELLO SHOW</strong><small>แนะนำตัวละครบนเวที</small><span class="gift-card-footer">EFFECT 01 <span>↗</span></span></button>
+          <button type="button" class="gift-card gift-solo" data-gift="solo"><span class="gift-card-icon">◉</span><strong>SOLO DANCE</strong><small>โชว์เดี่ยวกลางเวที</small><span class="gift-card-footer">EFFECT 02 <span>↗</span></span></button>
+          <button type="button" class="gift-card gift-party" data-gift="party"><span class="gift-card-icon">♫</span><strong>PARTY MODE</strong><small>ชวนทั้งห้องเต้น</small><span class="gift-card-footer">EFFECT 03 <span>↗</span></span></button>
+          <button type="button" class="gift-card gift-chaos" data-gift="chaos"><span class="gift-card-icon">⚡</span><strong>CHAOS DROP</strong><small>เปลี่ยนโลกทั้งเวที</small><span class="gift-card-footer">EFFECT 04 <span>↗</span></span></button>
+        </div>
+
+        <div class="section-heading comment-heading"><div><span class="eyebrow">02 / FREE INTERACTION</span><h2>พิมพ์แล้วร่วมสนุก</h2></div></div>
+        <form id="commentForm" class="comment-form"><input id="commentInput" type="text" maxlength="120" autocomplete="off" placeholder="ลอง JOIN, DANCE, CHEER หรือข้อความทั่วไป ..." aria-label="ข้อความจำลอง" /><button type="submit" class="btn btn-send" aria-label="ส่งข้อความ">↗</button></form>
+        <div class="suggestions"><button type="button" data-comment="JOIN">JOIN</button><button type="button" data-comment="DANCE">DANCE</button><button type="button" data-comment="JUMP">JUMP</button><button type="button" data-comment="SPIN">SPIN</button><button type="button" data-comment="CHEER">CHEER</button></div>
+
+        <div class="section-heading" style="margin-top:26px"><div><span class="eyebrow">03 / CHARACTER & VOICE</span><h2>แก๊งนี้มีตัวตน ไม่ใช่ตัวประกอบนิรนาม</h2></div></div>
+        <p class="cast-note">ตัวละครมีชื่อและนิสัยประจำตัว บางคู่แซวกันเองได้ แม้ไม่มีคนพิมพ์หรือส่งอะไร</p>
+        <div class="cast-grid" id="castGrid" aria-label="รายชื่อตัวละครประจำคลับ"></div>
+        <div class="persona-controls">
+          <label class="settings-check"><input id="spicyToggle" type="checkbox" /> เปิดโหมดปากแซ่บ (คำหยาบระดับเบา ไม่ด่าผู้ชม)</label>
+          <label class="settings-check"><input id="chatSpeechToggle" type="checkbox" /> อ่านข้อความทั่วไปที่ผ่านตัวกรอง (ค่าเริ่มต้นปิด)</label>
+        </div>
+        <div class="section-heading" style="margin-top:25px"><div><span class="eyebrow">04 / OPTIONAL EFFECT MENU</span><h2>คู่มือเอฟเฟกต์ (สำหรับเจ้าของ LIVE)</h2></div></div>
+        <p class="cast-note">ตั้งชื่อ Gift และจำนวน Coins จากข้อมูลจริงของบัญชีเราเอง ไม่ใส่ราคาสมมติ เวทีหลักไม่มีป้ายเรียกของขวัญ</p>
+        <div class="mapping-grid" id="mappingGrid"></div>
+        <label class="settings-check guide-toggle"><input id="guideToggle" type="checkbox" /> แสดงคู่มือเอฟเฟกต์แบบเล็กบนหน้าจอ LIVE</label>
+        <div class="section-heading activity-heading"><div><span class="eyebrow">05 / WORLD ACTIVITY</span><h2>เกิดอะไรขึ้นบ้าง</h2></div><span class="live-feed-tag"><span></span> LIVE FEED</span></div>
+        <ul id="activityFeed" class="activity-feed" aria-live="polite"><li class="feed-empty">เริ่มเกมเพื่อดูเหตุการณ์อัตโนมัติและ Gift ที่เข้ามา</li></ul>
+        <div class="control-note"><span>i</span><p><strong>ขอบเขต Prototype:</strong> เพลงเป็นเสียงสังเคราะห์ต้นฉบับ, เสียงพากย์ใช้ Browser TTS และบทพูดสำเร็จรูป ไม่ใช่ AI สร้างบทสด, Gift/Comment เป็นการจำลอง และไม่มีการรับเงินจริงหรือเชื่อม TikTok</p></div>
+      </section>
+    </div>
+    <footer class="app-footer"><span>NO CHILL CLUB · Prototype</span><a style="color:#ffbe77" href="no-chill-design-system-v0.3.html" title="เปิด Design System ถ้าอยู่ในโฟลเดอร์เดียวกัน">DESIGN SYSTEM ↗</a><span>BUILD SMALL → TEST LIVE → IMPROVE</span></footer>
+  </main>
+  <script>
+/* NO CHILL CLUB v0.2 — zero-dependency playable prototype.
+   No TikTok connection, backend, remote calls, external music samples, or generative AI.
+   All gifts/comments in this build are local simulation events. */
+(() => {
+  'use strict';
+  const W = 432, H = 768, MAX_BOTS = 20;
+  const $ = (id) => document.getElementById(id);
+  const canvas = $('gameCanvas');
+  const ctx = canvas.getContext('2d');
+  const colors = ['#FFAA25','#FF466E','#3E9BFF','#F2F3EF','#B1B1B5','#FF7827','#DDB346','#A66D3F','#AA5EFF','#FF42A0','#FF3758','#FFB22E','#79D9B4','#73A2F6','#F0A96C','#B2A1FE','#F46E59','#95CCDA','#F4DA58','#A1A2BD'];
+  const shapes = ['round','squircle','bean','droplet','block','round','bean','squircle','droplet','round','block','bean','round','squircle','droplet','round','bean','squircle','round','block'];
+  const cast = [
+    ['ไอ้ส้มจี๊ด','ตัวป่วนประจำฟลอร์'],['เจ๊แสบ','ปากไวกว่าเพลง'],['ลุงหลุดบีต','เต้นไม่ตรงจังหวะ'],
+    ['กะปิซ่า','ชอบแซงคิว'],['Mr. ง่วง','หลับทุกเพลง'],['ไข่ตุ๋นตึงจัด','มั่นหน้าไม่พัก'],
+    ['จ่าเด้ง','เต้นเหมือนโดนไฟช็อต'],['ตู้เย็นซิ่ง','เร็วแต่หนัก'],['ยัยม่วงแสบ','จิกกัดเนียน ๆ'],
+    ['หนูหิว','เต้นรอข้าว'],['เฮียจึ้ง','มั่นเกินเบอร์'],['ป๋าแป้ง','หายใจยังไม่ตรงบีต'],
+    ['น้องมึน','ไม่รู้เรื่องแต่ร่วมวง'],['กัปตันงอแง','แย่งไมค์ประจำ'],['บะหมี่ปั่น','หมุนจนหลงทาง'],
+    ['แมวแว้น','เฟี้ยวทั้งที่ไม่มีรถ'],['เจ้าก้อนซ่า','พลังล้น'],['สายรุ้งหลอน','โผล่มาทุกเพลง'],
+    ['ข้าวเหนียวร็อก','ชอบโยกหัว'],['ยายตัวตึง','เจ้าแม่ฟลอร์']
+  ];
+  const dom = {
+    start: $('startBtn'), pause: $('pauseBtn'), stop: $('stopBtn'),
+    status: $('runtimeText'), hint: $('runtimeHint'), light: $('statusLight'),
+    runtime: $('runTime'), state: $('gameStateLabel'), startLabel: $('startLabel'),
+    screenGift: $('screenGiftCount'), chaos: $('screenChaosCount'),
+    subtitle: $('subtitle'), focus: $('spotlightTag'), world: $('worldModeText'),
+    feed: $('activityFeed'), name: $('viewerName'), commentForm: $('commentForm'),
+    comment: $('commentInput'), music: $('musicToggle'), voice: $('voiceToggle'), volume: $('volumeSlider'),
+    castGrid: $('castGrid'), spicy: $('spicyToggle'), chatSpeech: $('chatSpeechToggle'), mapping: $('mappingGrid'), guideToggle: $('guideToggle'), guide: $('effectGuide'), guideText: $('effectGuideText'),
+  };
+  const bots = Array.from({length: MAX_BOTS}, (_, i) => ({
+    id:i, user: null, alias:cast[i][0], trait:cast[i][1], color:colors[i], shape:shapes[i], seed: ((i*47+13)%101)/101,
+    pose:i%3, mood:'happy', lastActive:0, specialUntil:0,
+  }));
+  const scene = {
+    state:'stopped', sceneTime:0, lastFrame:performance.now(), giftCount:0, chaosCount:0,
+    commentCount:0, current:null, pending:[], nextWorldAt:3, nextSubtitleAt:9,
+    nextPatternAt:7, pattern:0, beat:0, flashes:[], text:'', ownerName:'',
+    sessionStartedAt:null, runSeconds:0, lastStatusSecond:-1, lastVoiceAt:-25, worldCount:0, lastPaint:-100,
+  };
+  const headliners = [
+    (b)=>`มาดู ${b.alias} ดิ เต้นเหมือนพึ่งโดนสปริงดีดมาเลย`,
+    (b)=>`${b.alias} บอกว่าเต้นเป็นนะ แต่ดูแล้วไม่ค่อยเชื่อว่ะ`,
+    (b)=>`ใครปล่อย ${b.alias} เข้ามาเนี่ย ป่วนจนดีเจปวดหัวแล้ว`,
+    (b)=>`${b.alias} แม่งมั่นใจเกินฝีมือไปไกลละ`,
+    (b)=>`คลับนี้คนหล่อไม่มี มีแต่ ${b.alias} กับความมั่นใจล้วน ๆ`,
+  ];
+  const spicyLines = [
+    (b)=>`เวรละ ${b.alias} เริ่มอีกแล้ว ใครก็ได้ห้ามที`,
+    (b)=>`${b.alias} เอ๊ย! เต้นอะไรของแกวะ โคตรมั่วแต่โคตรสนุก`,
+    (b)=>`แม่งเอ๊ย ใครเปิดโหมดป่วนให้ ${b.alias} เนี่ย`,
+  ];
+  const worldEvents = [
+    {name:'แอบหลับกลางฟลอร์',kind:'nap',length:5.5},
+    {name:'ศึกคนเต้นมั่ว',kind:'bounce',length:6.2},
+    {name:'หมุนจนโลกงง',kind:'spin',length:5.4},
+    {name:'แก๊งโยกพร้อมกัน',kind:'wave',length:6.8},
+    {name:'พื้นร้อนแล้วโว้ย',kind:'jump',length:5.8},
+    {name:'คลับแตก!',kind:'shake',length:5.5},
+  ];
+  function npcName(id){return bots[id]?.user || bots[id]?.alias || 'เจ้าก้อนลึกลับ';}
+  function npcBanter(evt){
+    const a=npcName(evt.actors[0]),b=npcName(evt.actors[1]??evt.actors[0]);
+    const lines={
+      nap:`${a} จะหลับกลางฟลอร์อีกละ เฮ้ย ${b} ปลุกมันหน่อย!`,
+      bounce:`${a} ท้า ${b} เต้นแข่งกัน! บอกเลยว่าสองคนนี้มั่วสูสีกันมาก`,
+      spin:`โอ๊ย ${a} หมุนจนหาทางกลับไม่เจอแล้ว จะฮาไปไหนเนี่ย`,
+      wave:`เอ้า ${a} เริ่มโยก! ${b} ยังตามบีตไม่ทันเลย`,
+      jump:`พื้นร้อนแล้วโว้ย ${a} กระโดดก่อน! ${b} มัวแต่งงอะไร`,
+      shake:`เฮ้ย ${a} กับ ${b} ทำเวทีสั่นอีกแล้ว เดี๋ยวของพัง!`,
+    };return lines[evt.type]||`${a} ก่อเรื่องอีกแล้ว`;
+  }
+  const giftConfig = {
+    ping:  {label:'HELLO SHOW',kind:'ping',length:4.8},
+    solo:  {label:'SOLO DANCE',kind:'solo',length:6.8},
+    party: {label:'PARTY MODE',kind:'party',length:7.6},
+    chaos: {label:'CHAOS DROP',kind:'chaos',length:9.2},
+  };
+  const effectDetails = [
+    ['ping','✦','INTRO','ขึ้นเวทีและมีคนทัก'],['solo','◉','SOLO','เต้นเดี่ยวแบบเด่น ๆ'],
+    ['party','♫','PARTY','ชวนทั้งแก๊งเต้น'],['chaos','⚡','CHAOS','เปลี่ยนบรรยากาศทั้งคลับ']
+  ];
+  const giftMapping=Object.fromEntries(effectDetails.map(([key])=>[key,{gift:'',coins:''}]));
+  function renderGiftMap(){
+    dom.mapping.textContent='';
+    effectDetails.forEach(([key,icon,label,meaning])=>{
+      const row=document.createElement('div');row.className='mapping-row';
+      const name=document.createElement('div');name.className='map-title';name.textContent=`${icon} ${label}`;
+      const desc=document.createElement('small');desc.textContent=meaning;
+      const input=document.createElement('input');input.type='text';input.maxLength=40;input.placeholder='ชื่อ Gift จริง (ยังไม่ระบุ)';
+      input.setAttribute('aria-label',`${label} ชื่อ Gift`);
+      const coins=document.createElement('input');coins.type='number';coins.min='1';coins.max='9999999';coins.step='1';coins.placeholder='Coins —';coins.setAttribute('aria-label',`${label} จำนวน Coins`);
+      const update=()=>{giftMapping[key]={gift:input.value.trim(),coins:coins.value.trim()};updateGuide();};
+      input.addEventListener('input',update);coins.addEventListener('input',update);
+      const text=document.createElement('div');text.append(name,desc);row.append(text,input,coins);dom.mapping.append(row);
+    });
+  }
+  function updateGuide(){
+    dom.guide.hidden=!dom.guideToggle.checked;
+    const mapped=effectDetails.filter(([k])=>giftMapping[k].gift && Number(giftMapping[k].coins)>0);
+    dom.guideText.textContent=mapped.length? mapped.map(([k,,label])=>`${giftMapping[k].gift} ${giftMapping[k].coins}🪙 → ${label}`).join(' · '):'ยังไม่ได้ตั้งชื่อ Gift และราคา — รอตรวจจาก TikTok จริง';
+  }
+  const voice = {
+    supported: 'speechSynthesis' in window,
+    say(text, priority=false){
+      if(!dom.voice.checked || !this.supported || scene.state!=='running') return;
+      const now=scene.sceneTime;
+      if(!priority && now-scene.lastVoiceAt < 7) return;
+      scene.lastVoiceAt=now;
+      try {
+        if(priority) speechSynthesis.cancel();
+        else if(speechSynthesis.speaking || speechSynthesis.pending) return;
+        const u=new SpeechSynthesisUtterance(text);
+        u.lang='th-TH';u.rate=1.12;u.pitch=1.15;u.volume=.86;
+        const voices=speechSynthesis.getVoices();
+        const thai=voices.find(v=>v.lang.toLowerCase().startsWith('th'));
+        if(thai)u.voice=thai;
+        speechSynthesis.speak(u);
+      }catch(err){console.warn('Browser TTS unavailable:',err);}
+    },
+    stop(){ if(this.supported)try{speechSynthesis.cancel();}catch(_){} }
+  };
+
+  class OriginalMusic {
+    constructor(){this.ac=null;this.master=null;this.timer=null;this.step=0;this.nextAt=0;this.enabled=false;this.bpm=112;this.noise=null;}
+    async play(){
+      if(this.enabled)return;
+      const Ctx=window.AudioContext||window.webkitAudioContext;
+      if(!Ctx){log('เบราว์เซอร์ไม่รองรับ Web Audio','system');return;}
+      try{
+        if(!this.ac){
+          this.ac=new Ctx();this.master=this.ac.createGain();this.master.gain.value=0;
+          const limiter=this.ac.createDynamicsCompressor();limiter.threshold.value=-12;limiter.ratio.value=6;
+          this.master.connect(limiter);limiter.connect(this.ac.destination);
+          this.noise=this.ac.createBuffer(1,Math.floor(this.ac.sampleRate*.21),this.ac.sampleRate);
+          const d=this.noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+        }
+        await this.ac.resume();this.enabled=true;this.master.gain.setTargetAtTime(dom.music.checked?Number(dom.volume.value)/450:0,this.ac.currentTime,.08);
+        this.nextAt=this.ac.currentTime+.08;this.timer=setInterval(()=>this.schedule(),45);
+      }catch(err){console.warn('Could not start audio:',err);log('เปิดเพลงไม่ได้ ลองกด START อีกครั้ง','system');}
+    }
+    setLevel(){if(this.ac&&this.master)this.master.gain.setTargetAtTime(this.enabled&&dom.music.checked?Number(dom.volume.value)/450:0,this.ac.currentTime,.07);}
+    tone(when,frequency,duration,type='sine',gain=.1,finalFreq=null){
+      const osc=this.ac.createOscillator(),env=this.ac.createGain();
+      osc.type=type;osc.frequency.setValueAtTime(frequency,when);
+      if(finalFreq)osc.frequency.exponentialRampToValueAtTime(Math.max(35,finalFreq),when+Math.min(duration,.2));
+      env.gain.setValueAtTime(.0001,when);env.gain.exponentialRampToValueAtTime(Math.max(.001,gain),when+.005);
+      env.gain.exponentialRampToValueAtTime(.0001,when+duration);
+      osc.connect(env);env.connect(this.master);osc.start(when);osc.stop(when+duration+.02);
+    }
+    noiseHit(when,duration,gain=0.06,highpass=1400){
+      const s=this.ac.createBufferSource(),f=this.ac.createBiquadFilter(),g=this.ac.createGain();
+      s.buffer=this.noise;f.type='highpass';f.frequency.value=highpass;
+      g.gain.setValueAtTime(gain,when);g.gain.exponentialRampToValueAtTime(.0001,when+duration);
+      s.connect(f);f.connect(g);g.connect(this.master);s.start(when);s.stop(when+duration+.01);
+    }
+    schedule(){
+      if(!this.enabled||!this.ac)return;
+      const beat=60/this.bpm,stepTime=beat/2;
+      while(this.nextAt < this.ac.currentTime+.13){
+        const s=this.step%16,t=this.nextAt;
+        if(s%2===0)this.tone(t,145,.19,'sine',.6,47);
+        if(s===2||s===6||s===10||s===14)this.noiseHit(t,.13,.15,1000);
+        this.noiseHit(t,.052,s%2===0?.040:.028,4200);
+        const notes=[73.42,73.42,87.31,110,73.42,130.81,110,87.31];
+        if(s%2===0){const n=notes[(Math.floor(this.step/2))%8];this.tone(t,n,.24,'triangle',.17);}
+        if(s===0||s===8){[220,261.63,329.63].forEach((n,j)=>this.tone(t+j*.008,n,.34,'sine',.027));}
+        this.step++;this.nextAt+=stepTime;
+      }
+    }
+    stop(){if(this.timer)clearInterval(this.timer);this.timer=null;this.enabled=false;if(this.ac&&this.master)this.master.gain.setTargetAtTime(0,this.ac.currentTime,.05);}
+  }
+  const music=new OriginalMusic();
+
+  function formatTime(secs){const s=Math.floor(secs);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+  function safeName(){return (dom.name.value||'ผู้ชม').replace(/[<>\r\n\t]/g,'').trim().slice(0,22)||'ผู้ชม';}
+  function hash(s){let n=2166136261;for(let i=0;i<s.length;i++){n^=s.charCodeAt(i);n=Math.imul(n,16777619);}return n>>>0;}
+  function randomChoice(arr){return arr[Math.floor(Math.random()*arr.length)];}
+  function log(msg,type='system'){
+    const li=document.createElement('li');
+    const marker=document.createElement('span');marker.className='event-marker '+type;
+    const body=document.createElement('span');body.className='feed-message';body.textContent=msg;
+    const t=document.createElement('span');t.className='feed-time';t.textContent=formatTime(scene.runSeconds);
+    li.append(marker,body,t);const empty=dom.feed.querySelector('.feed-empty');if(empty)empty.remove();dom.feed.prepend(li);
+    while(dom.feed.children.length>8)dom.feed.lastElementChild.remove();
+  }
+  function caption(text,{speak=false,urgent=false}={}){
+    dom.subtitle.textContent=text;
+    if(speak)voice.say(text,urgent);
+  }
+  function getPlayer(name, create=true){
+    const key=name.trim().toLocaleLowerCase('th-TH');
+    let bot=bots.find(b=>b.user && b.user.toLocaleLowerCase('th-TH')===key);
+    if(bot||!create)return bot;
+    bot=bots.find(b=>b.user===null);
+    if(!bot){
+      const candidates=bots.filter(b=>!(scene.current?.actors||[]).includes(b.id));
+      bot=(candidates.length?candidates:bots).slice().sort((a,b)=>a.lastActive-b.lastActive)[0];
+      log(`${bot.user||'ผู้ชม'} ออกจากช่องบนจอเพื่อให้ผู้เล่นใหม่เข้ามา`,'system');
+    }
+    const h=hash(name);
+    bot.user=name;bot.color=colors[h%colors.length];bot.shape=shapes[(h>>>5)%shapes.length];
+    bot.mood='happy';bot.pose=h%3;bot.lastActive=scene.sceneTime;
+    return bot;
+  }
+  function queueEvent(evt){
+    if(scene.pending.length>=80){
+      log('คิวเหตุการณ์เต็ม: โปรดตรวจสอบอัตราการรับ Gift ก่อนต่อ LIVE จริง','system');
+      return false;
+    }
+    scene.pending.push(evt);
+    if(scene.current?.source==='world')scene.current.endsAt=Math.min(scene.current.endsAt,scene.sceneTime+.85);
+    return true;
+  }
+  function triggerGift(type){
+    const config=giftConfig[type];if(!config)return;
+    if(scene.state!=='running')startGame();
+    const name=safeName();const bot=getPlayer(name);
+    bot.lastActive=scene.sceneTime;
+    const evt={source:'gift',type:config.kind,actors:[bot.id],who:name,length:config.length,label:config.label};
+    if(!queueEvent(evt))return;
+    scene.giftCount++;
+    dom.screenGift.textContent=scene.giftCount;
+    log(`${name} เรียกเอฟเฟกต์ ${config.label} (จำลอง)`, 'gift');
+    if(!scene.current)advanceEvent();
+  }
+  function cleanComment(s){return s.replace(/[\r\n\t]/g,' ').trim().slice(0,120);}
+  function triggerComment(text){
+    const msg=cleanComment(text);if(!msg)return;
+    if(scene.state!=='running')startGame();
+    const name=safeName(),cmd=msg.toUpperCase().trim();
+    scene.commentCount++;
+    log(`${name}: ${msg}`,'comment');
+    if(cmd==='JOIN'){
+      const wasHere=Boolean(getPlayer(name,false));const bot=getPlayer(name);bot.lastActive=scene.sceneTime;
+      const sentence=wasHere?`กลับมาแล้ว ${name}! ที่นี่ยังเต้นไม่เลิกเลย`:`เฮ้ย ${name} มาแล้ว! เข้ามาป่วนด้วยกันเลย`;
+      caption(sentence,{speak:true});
+    } else if(['DANCE','JUMP','SPIN','CHEER'].includes(cmd)){
+      const bot=getPlayer(name);bot.pose=cmd==='SPIN'?2:cmd==='JUMP'?1:0;bot.lastActive=scene.sceneTime;bot.specialUntil=scene.sceneTime+4;
+      caption(cmd==='CHEER'?`${name} เชียร์ดังขนาดนี้ เพลงแทบหยุดเลย!`:`${name} สั่ง ${cmd.toLowerCase()} แล้ว เอาให้สุด!`,{speak:true});
+    } else {
+      const safe=msg.replace(/https?:\/\/\S+/gi,'[ลิงก์]').replace(/[<>]/g,'');
+      const unsafe=/(?:\b(?:fuck|nigger|kill yourself)\b|ตายห่า|ฆ่าตัวตาย|ที่อยู่|เบอร์โทร)/i.test(safe);
+      if(unsafe){log('ข้ามข้อความที่อาจไม่เหมาะกับการอ่านออกอากาศ','system');return;}
+      if(dom.chatSpeech.checked && scene.sceneTime-scene.lastVoiceAt>10){
+        caption(`${name} บอกว่า ${safe}`);voice.say(`${name} บอกว่า ${safe}`);
+      } else {
+        log('รับข้อความแล้ว (ไม่อ่านออกอากาศ; ตั้งค่าเปิดได้)','system');
+      }
+
+    }
+  }
+  function startWorldEvent(){
+    const e=randomChoice(worldEvents);
+    const count=e.kind==='wave'?4:2;
+    const ids=[];for(let i=0;i<count;i++){let candidate=Math.floor(Math.random()*MAX_BOTS);if(ids.includes(candidate))candidate=(candidate+3)%MAX_BOTS;ids.push(candidate);}
+    const evt={source:'world',type:e.kind,actors:ids,who:'',length:e.length,label:e.name,text:''};evt.text=npcBanter(evt);
+    if(!scene.current&&scene.pending.length===0){scene.pending.push(evt);advanceEvent();}
+    scene.nextWorldAt=scene.sceneTime+15+Math.random()*13;
+  }
+  function advanceEvent(){
+    if(!scene.pending.length){scene.current=null;dom.focus.textContent='✦ THE FLOOR IS YOURS ✦';dom.world.textContent='CLUB: GROOVING';return;}
+    const evt=scene.pending.shift();evt.startedAt=scene.sceneTime;evt.endsAt=scene.sceneTime+evt.length;
+    scene.current=evt;
+    const b=bots[evt.actors[0]];
+    if(evt.source==='gift'){
+      if(evt.type==='chaos'){scene.chaosCount++;dom.chaos.textContent=scene.chaosCount;}
+      let spoken='';
+      if(evt.type==='ping')spoken=`เฮ้ย ${evt.who} มาแล้ว! เปิดทางให้คนใหม่หน่อย!`;
+      if(evt.type==='solo')spoken=`ทุกคนหลบ ${evt.who} จะโชว์เดี่ยว! เอ้า ลองดูดิว่าจะรอดไหม`;
+      if(evt.type==='party')spoken=`เอ้า ${evt.who} เปิดโหมดปาร์ตี้! ทั้งแก๊งอย่าเพิ่งหลับ!`;
+      if(evt.type==='chaos')spoken=`โอ๊ย ${evt.who} ทำคลับจะพังอีกละ! หนีกันยังไงไหววะเนี่ย`;
+      dom.focus.textContent=`✦ ${evt.label} · ${evt.who.toUpperCase()} ✦`;
+      dom.world.textContent=evt.type==='chaos'?'AUTOPILOT: CHAOS!':`SPECIAL: ${evt.type.toUpperCase()}`;
+      caption(spoken,{speak:true,urgent:true});
+      b.specialUntil=evt.endsAt;
+      for(let i=0;i<17;i++)scene.flashes.push({x:40+Math.random()*350,y:155+Math.random()*470,vx:(Math.random()-.5)*45,vy:-(20+Math.random()*60),born:scene.sceneTime,life:1+Math.random()*1.6,color:randomChoice(colors),r:3+Math.random()*4});
+    }else{
+      dom.focus.textContent=`✦ ${evt.label} ✦`;
+      dom.world.textContent='AUTOPILOT: WORLD EVENT';
+      caption(evt.text,{speak:true});
+      scene.worldCount++;log(evt.label,'world');
+    }
+  }
+  function updateUI(){
+    const s=scene.state;
+    dom.status.textContent=s==='running'?'PARTY IS LIVE':s==='paused'?'PARTY PAUSED':'STANDBY';
+    dom.hint.textContent=s==='running'?'เกมกำลังเล่นเอง':s==='paused'?'เกมหยุดชั่วคราว':'พร้อมเริ่มเกม';
+    dom.light.classList.toggle('active',s==='running');dom.light.classList.toggle('paused',s==='paused');
+    dom.state.textContent=s==='running'?'AUTOPILOT ON':s==='paused'?'PAUSED':'READY TO PLAY';
+    dom.startLabel.textContent=s==='paused'?'RESUME PARTY':s==='running'?'RUNNING':'START PARTY';
+    dom.start.disabled=s==='running';dom.pause.disabled=s!=='running';dom.stop.disabled=s==='stopped';
+    dom.runtime.textContent=formatTime(scene.runSeconds);
+  }
+  function startGame(){
+    if(scene.state==='running')return;
+    const fresh=scene.state==='stopped';
+    scene.state='running';
+    if(fresh){scene.sceneTime=0;scene.runSeconds=0;scene.nextWorldAt=7;scene.nextSubtitleAt=3;scene.nextPatternAt=7;scene.current=null;scene.pending.length=0;scene.flashes.length=0;}
+    music.play();updateUI();
+    caption(fresh?'เอ้า! NO CHILL CLUB เปิดแล้ว ใครจะเต้นมั่วก่อนวะเนี่ย!':'กลับมาแล้ว! ทุกคนเต้นต่อดิ รออะไรอยู่',{speak:true,urgent:true});
+    log(fresh?'เปิดเกม: ระบบเล่นเองจนกว่าเจ้าของจะกดหยุด':'กลับมาเล่นเกมต่อ','system');
+  }
+  function pauseGame(){if(scene.state!=='running')return;scene.state='paused';music.stop();voice.stop();updateUI();log('เจ้าของหยุดเกมชั่วคราว','system');}
+  function stopGame(){if(scene.state==='stopped')return;scene.state='stopped';music.stop();voice.stop();scene.current=null;scene.pending.length=0;dom.world.textContent='AUTOPILOT: STANDBY';dom.focus.textContent='✦ THE FLOOR IS YOURS ✦';caption('คลับพักก่อน กด START เมื่ออยากป่วนต่อ');updateUI();log('เจ้าของกด STOP — หยุดเกมและคิวเหตุการณ์','system');}
+
+  // Canvas rendering: hand-drawn original blob characters; no reference art reproduced as assets.
+  const pr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(W*pr);canvas.height=Math.round(H*pr);ctx.setTransform(pr,0,0,pr,0,0);
+  const stars=Array.from({length:46},(_,i)=>({x:((i*97+33)%420)+6,y:116+((i*113+6)%540),r:(i%4===0?2:1),a:(i%5+2)/10}));
+  function rgba(hex,a){const h=hex.replace('#','');return `rgba(${parseInt(h.slice(0,2),16)},${parseInt(h.slice(2,4),16)},${parseInt(h.slice(4,6),16)},${a})`;}
+  function ellipse(x,y,rx,ry,fill){ctx.beginPath();ctx.ellipse(x,y,Math.abs(rx),Math.abs(ry),0,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();}
+  function rr(x,y,w,h,r,fill){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle=fill;ctx.fill();}
+  function drawBackground(t){
+    const e=scene.current;const chaos=e?.type==='chaos',party=e?.type==='party';
+    const bright=chaos?'#37144b':party?'#233e62':'#1b1830';
+    const grad=ctx.createLinearGradient(0,0,0,H);grad.addColorStop(0,'#111326');grad.addColorStop(.45,bright);grad.addColorStop(1,'#100f22');ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+    let x=216+Math.sin(t*.7)*40;let g=ctx.createRadialGradient(x,310,7,x,310,310);g.addColorStop(0,chaos?'#f95be24c':'#ffb84928');g.addColorStop(1,'#ffb84900');ctx.fillStyle=g;ctx.fillRect(0,90,W,560);
+    // Back-wall dots and tall luminous strips.
+    stars.forEach((s,i)=>{ctx.globalAlpha=s.a*(.8+.2*Math.sin(t*.6+i));ellipse(s.x,s.y,s.r,s.r,'#f1e9ff');});ctx.globalAlpha=1;
+    for(let i=0;i<9;i++){const px=27+i*49;const hh=50+14*Math.sin(t*1.5+i*.7);rr(px,157,3,hh,2,chaos?'#fd7ac03b':'#7b76dc2b');}
+    // Moving overhead disco cone.
+    ctx.save();ctx.globalCompositeOperation='screen';ctx.translate(210,174);
+    for(let i=-1;i<=1;i++){
+      ctx.save();ctx.rotate(Math.sin(t*.6+i)*.20+i*.39);
+      const beam=ctx.createLinearGradient(0,0,0,420);beam.addColorStop(0,'#ffb64839');beam.addColorStop(1,'#ffb64800');
+      ctx.beginPath();ctx.moveTo(-5,0);ctx.lineTo(-145,400);ctx.lineTo(145,400);ctx.lineTo(5,0);ctx.closePath();ctx.fillStyle=beam;ctx.fill();ctx.restore();
+    }
+    ctx.restore();
+    // Stage and neon arch.
+    ctx.strokeStyle=chaos?'#ff83c9':'#a070cb';ctx.lineWidth=4;ctx.shadowBlur=17;ctx.shadowColor=chaos?'#ff4caa':'#9f75e2';
+    ctx.beginPath();ctx.ellipse(216,337,159,104,0,Math.PI*1.05,Math.PI*1.95);ctx.stroke();ctx.shadowBlur=0;
+    ctx.fillStyle='#1a1a35';ctx.beginPath();ctx.ellipse(216,399,165,42,0,0,Math.PI*2);ctx.fill();
+    ctx.strokeStyle=chaos?'#e666e0':'#bd91ff';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(216,399,165,42,0,0,Math.PI*2);ctx.stroke();
+    ctx.fillStyle='#19182d';ctx.fillRect(0,425,W,265);
+    // Perspective floor grid.
+    ctx.strokeStyle='#aa86c622';ctx.lineWidth=1;
+    for(let i=0;i<12;i++){let xx=(i/11)*680-120;ctx.beginPath();ctx.moveTo(216,422);ctx.lineTo(xx,695);ctx.stroke();}
+    for(let i=0;i<7;i++){let yy=427+(i*i)*6;ctx.beginPath();ctx.moveTo(0,yy);ctx.lineTo(W,yy);ctx.stroke();}
+    // Dance floor lit rings.
+    for(let i=0;i<3;i++){const a=.08+.08*Math.sin(t*1.3-i);ctx.strokeStyle=`rgba(245,151,112,${a})`;ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(216,560,120+i*66,48+i*38,0,0,Math.PI*2);ctx.stroke();}
+    // Stage top DJ banner.
+    rr(164,173,104,35,12,'#181829');ctx.strokeStyle='#6a4e84';ctx.lineWidth=1;ctx.stroke();
+    ctx.font='900 12px system-ui';ctx.textAlign='center';ctx.fillStyle='#ffc86d';ctx.fillText('DJ ปากแจ๋ว',216,196);
+    if(scene.state==='running'){
+      for(let i=0;i<15;i++){const h=(Math.sin(t*8+i*.8)*.5+.5)*13+3;rr(154+i*9,229-h/2,4,h,2,i%3===0?'#e8a65d':'#8c7dde');}
+    }
+  }
+  function drawBlob(bot,x,y,scale,t,featured=false,ghost=false){
+    const active=scene.state==='running';
+    const evt=scene.current,hot=active&&((evt?.actors||[]).includes(bot.id) || bot.specialUntil>scene.sceneTime);
+    const spinning=active && (evt?.type==='spin'&&hot || bot.pose===2&&bot.specialUntil>scene.sceneTime);
+    const jumping=active && ((evt?.type==='jump'&&hot)||bot.pose===1&&bot.specialUntil>scene.sceneTime);
+    const bounce=active?Math.sin(t*4.5+bot.seed*6)*5*scale:0;
+    const specialKick=jumping?Math.abs(Math.sin(t*8))*19*scale:0;
+    const oY=y+bounce-specialKick;
+    const sw=1+(active?Math.sin(t*7+bot.seed*13)*.055:0);
+    const sh=1-(active?Math.sin(t*7+bot.seed*13)*.052:0);
+    ctx.save();ctx.globalAlpha=ghost?.35:1;
+    ellipse(x,y+17*scale,30*scale,7*scale,'#00000055');
+    ctx.translate(x,oY);
+    ctx.rotate((active?Math.sin(t*3+bot.seed*7)*.09:0)+(spinning?t*6:0));ctx.scale(scale*sw,scale*sh);
+    if(hot){ctx.shadowBlur=30;ctx.shadowColor=bot.color;}
+    const fill=bot.color;
+    ctx.fillStyle=fill;ctx.beginPath();
+    if(bot.shape==='round')ctx.ellipse(0,0,29,27,-.17,0,Math.PI*2);
+    else if(bot.shape==='squircle')ctx.roundRect(-29,-27,58,54,[15,22,17,23]);
+    else if(bot.shape==='bean'){
+      ctx.moveTo(-30,-11);ctx.bezierCurveTo(-31,-30,0,-35,17,-27);ctx.bezierCurveTo(41,-16,36,13,18,24);ctx.bezierCurveTo(2,35,-27,21,-30,-11);
+    }else if(bot.shape==='droplet'){
+      ctx.moveTo(-28,12);ctx.bezierCurveTo(-28,-5,-4,-35,10,-31);ctx.bezierCurveTo(33,-25,35,-1,27,17);ctx.bezierCurveTo(12,36,-21,31,-28,12);
+    }else ctx.roundRect(-29,-25,58,50,[12,18,17,11]);
+    ctx.fill();ctx.shadowBlur=0;
+    // Delicate highlight for perceived depth without losing flat reference aesthetic.
+    ctx.save();ctx.clip();const shine=ctx.createLinearGradient(-30,-25,16,22);shine.addColorStop(0,'#ffffff34');shine.addColorStop(.35,'#ffffff06');shine.addColorStop(1,'#00000013');ctx.fillStyle=shine;ctx.fillRect(-32,-34,68,70);ctx.restore();
+    // Two bold slanted eyes (signature design).
+    ctx.fillStyle=(bot.color==='#1b1b1b')?'#fff':'#12131b';
+    const blink=active&&((t+bot.seed*11)%8.4>8.23);
+    for(let i=-1;i<=1;i+=2){ctx.save();ctx.translate(i*9,-3);ctx.rotate(-.21);ctx.beginPath();ctx.roundRect(-3.9,-(blink?1.6:8),7.8,blink?3.2:16,3.7);ctx.fill();ctx.restore();}
+    if(hot){ctx.strokeStyle='#ffffffbb';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(0,0,35,33,0,0,Math.PI*2);ctx.stroke();}
+    if(bot.user){ellipse(22,-21,9,9,'#10111bd9');ctx.font='bold 9px system-ui';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.fillText('★',22,-18);}
+    ctx.restore();
+    // Player label remains horizontal for readability.
+    ctx.textAlign='center';ctx.font=featured?'bold 11px system-ui':'bold 9px system-ui';
+    const label=bot.user||bot.alias;
+    const shorter=label.length>(featured?15:9)?label.slice(0,featured?13:7)+'…':label;
+    const ly=y+37*scale;
+    const tw=Math.min(100,ctx.measureText(shorter).width+12);
+    rr(x-tw/2,ly-10,tw,15,7,featured?'#10111ddf':'#10101cb5');
+    ctx.fillStyle=featured?'#fff3db':'#c4c3d5';ctx.fillText(shorter,x,ly+1);
+  }
+  function stageIds(){
+    if(scene.current?.source==='gift'){
+      const main=scene.current.actors[0];const others=bots.filter(b=>b.id!==main).sort((a,b)=>Number(Boolean(b.user))-Number(Boolean(a.user))).slice(0,scene.current.type==='chaos'?3:2).map(b=>b.id);
+      return [main,...others];
+    }
+    if(scene.current?.source==='world')return [...new Set([...scene.current.actors,0,1])].slice(0,4);
+    return bots.filter(b=>b.user).slice().sort((a,b)=>b.lastActive-a.lastActive).slice(0,3).map(b=>b.id).concat(bots.filter(b=>!b.user).slice(0,3).map(b=>b.id)).slice(0,3);
+  }
+  function drawScene(t){
+    ctx.clearRect(0,0,W,H);drawBackground(t);
+    const featured=stageIds();const others=bots.filter(b=>!featured.includes(b.id));
+    const positions=[];for(let i=0;i<6;i++)positions.push({x:40+i*70,y:463,scale:.77});
+    for(let i=0;i<6;i++)positions.push({x:39+i*71,y:525,scale:.77});
+    for(let i=0;i<6;i++)positions.push({x:40+i*70,y:585,scale:.74});
+    others.forEach((b,i)=>{const p=positions[i];if(!p)return;drawBlob(b,p.x,p.y,p.scale,t+Math.sin(i)*.24);});
+    const mainN=featured.length;
+    const featuredX=mainN===1?[216]:mainN===2?[156,276]:mainN===3?[117,216,315]:[82,171,262,351];
+    featured.forEach((id,i)=>{
+      let focus=scene.current?.source==='gift'&&id===scene.current.actors[0];
+      drawBlob(bots[id],featuredX[i],focus?325:334,focus?1.43:mainN===4?1.05:1.16,t,true);
+    });
+    if(scene.current?.type==='chaos'){
+      ctx.save();ctx.globalCompositeOperation='screen';ctx.strokeStyle=`rgba(255,123,234,${.5+.4*Math.sin(t*7)})`;ctx.lineWidth=5;
+      for(let i=0;i<4;i++){ctx.beginPath();const sx=70+i*95;ctx.moveTo(sx,220);ctx.lineTo(sx+Math.sin(t*3+i)*45,430);ctx.stroke();}ctx.restore();
+    }
+    // Spotlight beam from overhead for paid event, not a paid victory mechanic.
+    if(scene.current?.source==='gift'){
+      const mainX=featuredX[0];ctx.save();ctx.globalCompositeOperation='screen';
+      const b=ctx.createLinearGradient(mainX,155,mainX,420);b.addColorStop(0,'#ffd28a00');b.addColorStop(1,'#ffe4ac1c');
+      ctx.beginPath();ctx.moveTo(mainX,164);ctx.lineTo(mainX-85,414);ctx.lineTo(mainX+85,414);ctx.closePath();ctx.fillStyle=b;ctx.fill();ctx.restore();
+    }
+    scene.flashes.forEach(p=>{
+      const age=t-p.born;if(age<0||age>p.life)return;
+      ctx.globalAlpha=Math.max(0,1-age/p.life);ctx.fillStyle=p.color;ctx.save();ctx.translate(p.x+p.vx*age,p.y+p.vy*age+age*age*24);ctx.rotate(age*4);ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.9);ctx.restore();ctx.globalAlpha=1;
+    });
+    // Overall vignette & crop at the bottom where subtitles sit.
+    let v=ctx.createLinearGradient(0,95,0,740);v.addColorStop(0,'#00000003');v.addColorStop(1,'#00000025');ctx.fillStyle=v;ctx.fillRect(0,95,W,645);
+  }
+  function tick(now){
+    const dt=Math.min((now-scene.lastFrame)/1000,.1);scene.lastFrame=now;
+    if(scene.state==='running'){
+      scene.sceneTime+=dt;scene.runSeconds+=dt;
+      if(scene.current && scene.sceneTime>=scene.current.endsAt)advanceEvent();
+      if(!scene.current && scene.pending.length)advanceEvent();
+      if(scene.sceneTime>=scene.nextWorldAt){startWorldEvent();}
+      if(scene.sceneTime>=scene.nextPatternAt){scene.pattern=(scene.pattern+1)%4;scene.nextPatternAt=scene.sceneTime+7+Math.random()*3;}
+      if(scene.sceneTime>=scene.nextSubtitleAt && !scene.current){{const b=randomChoice(bots.filter(b=>!b.user).length?bots.filter(b=>!b.user):bots);const pool=dom.spicy.checked?headliners.concat(spicyLines):headliners;caption(randomChoice(pool)(b),{speak:true});}scene.nextSubtitleAt=scene.sceneTime+17+Math.random()*10;}
+      scene.flashes=scene.flashes.filter(p=>scene.sceneTime-p.born<p.life);
+      const second=Math.floor(scene.runSeconds);if(second!==scene.lastStatusSecond){scene.lastStatusSecond=second;dom.runtime.textContent=formatTime(scene.runSeconds);}
+    }
+    // Draw at ~30fps to keep CPU/GPU usage reasonable during long sessions.
+    if(now-scene.lastPaint>=1000/30){drawScene(scene.sceneTime);scene.lastPaint=now;}
+    requestAnimationFrame(tick);
+  }
+
+  dom.start.addEventListener('click',startGame);
+  dom.pause.addEventListener('click',pauseGame);
+  dom.stop.addEventListener('click',stopGame);
+  document.querySelectorAll('[data-gift]').forEach(b=>b.addEventListener('click',()=>triggerGift(b.dataset.gift)));
+  dom.commentForm.addEventListener('submit',(event)=>{event.preventDefault();const message=dom.comment.value;dom.comment.value='';triggerComment(message);});
+  document.querySelectorAll('[data-comment]').forEach(b=>b.addEventListener('click',()=>triggerComment(b.dataset.comment)));
+  dom.music.addEventListener('change',()=>music.setLevel());dom.volume.addEventListener('input',()=>music.setLevel());
+  dom.voice.addEventListener('change',()=>{if(!dom.voice.checked)voice.stop();});
+  window.addEventListener('beforeunload',()=>{music.stop();voice.stop();});
+  dom.castGrid.textContent='';
+  cast.forEach(([alias,trait],i)=>{
+    const c=document.createElement('div');c.className='cast-member';
+    const shape=document.createElement('span');shape.className='cast-blob';shape.style.background=colors[i];
+    const txt=document.createElement('div');const name=document.createElement('strong');name.textContent=alias;
+    const sub=document.createElement('small');sub.textContent=trait;txt.append(name,sub);c.append(shape,txt);dom.castGrid.append(c);
+  });
+  renderGiftMap();dom.guideToggle.addEventListener('change',updateGuide);updateGuide();
+  updateUI();requestAnimationFrame(tick);
+  window.BOT_DISCO_DEBUG={getState:()=>({state:scene.state,gifts:scene.giftCount,comments:scene.commentCount,chaos:scene.chaosCount,worldEvents:scene.worldCount,current:scene.current?.label||null,bots:bots.map(b=>({id:b.id,user:b.user,alias:b.alias})),queue:scene.pending.length}),gift:triggerGift,comment:triggerComment};
+})();
+
+</script>
+</body>
+</html>

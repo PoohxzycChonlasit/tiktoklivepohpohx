@@ -1,0 +1,12 @@
+{
+  "id": "orange-hero-tee",
+  "name": "ไอ้ส้มจี๊ด",
+  "expression": "cute-happy",
+  "outfit": "white-tshirt",
+  "space": { "width": 900, "height": 1200 },
+  "sourceSheet": "832x1248",
+  "shirtPixels": "405x355",
+  "notes": "Parts are separate paintings from one breakdown sheet. Highlights stay inside each part. Contact shadow is drawn by the rig. Portrait is not baked.",
+  "drawOrder": ["shadow","foot-left","foot-right","arm-left","arm-right","sleeve-left","sleeve-right","portrait","shirt","head","eye-left","eye-right"],
+  "profile": { "part": "shirt", "hole": [138,120,127,133] }
+}

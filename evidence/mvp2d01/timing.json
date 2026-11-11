@@ -1,0 +1,30 @@
+{
+  "capture": "headless Chrome, 127.0.0.1:4175 prototype page",
+  "playback": "evidence/mvp2d01/playback.webm",
+  "videoBytes": 2600062,
+  "shots": [
+    "01-groove-club-wide.png",
+    "02-mock-join.png",
+    "03-solo-close.png",
+    "04-return-club-wide.png"
+  ],
+  "script": {
+    "joinAt": 2.233,
+    "soloAt": 4.649,
+    "returnSceneTime": 12.066,
+    "endSceneTime": 14.882,
+    "endWorldMode": "CLUB: GROOVING",
+    "endCameraScale": 1,
+    "giftCount": 1,
+    "charactersInState": 20,
+    "drawnCharacters": 1,
+    "portraitAfterJoin": "guest"
+  },
+  "frameMs": {
+    "n": 360,
+    "p50": 33.3,
+    "p95": 50,
+    "max": 50,
+    "note": "Intervals were clamped at 50 ms in this recording. p50 is 33.3 ms, about 30 fps in headless Chrome. The prototype page now records raw frame intervals under 500 ms."
+  }
+}

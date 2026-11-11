@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NO CHILL CLUB — smooth 4-second groove</title>
+  <style>
+    html, body { margin: 0; background: #100c16; color: #fff6e4; font: 16px/1.4 system-ui, sans-serif; }
+    body { min-height: 100vh; display: grid; grid-template-columns: minmax(280px, 432px) minmax(240px, 360px); gap: 24px; justify-content: center; align-items: start; padding: 20px; }
+    .banner { grid-column: 1 / -1; background: #ff466e; color: white; font-weight: 800; letter-spacing: 0.04em; padding: 10px 14px; border-radius: 10px; }
+    .stage { width: min(100%, 432px); aspect-ratio: 9 / 16; background: #07060f; border-radius: 18px; overflow: hidden; }
+    canvas { width: 100%; height: 100%; display: block; }
+    dl { margin: 0; display: grid; grid-template-columns: 9em 1fr; gap: 6px 10px; }
+    dt { color: #ffd56a; }
+    dd { margin: 0; }
+    .note { color: #c8b8d4; margin-top: 16px; }
+    a { color: #ffd56a; }
+  </style>
+</head>
+<body>
+  <div class="banner">PROTOTYPE ONLY — smooth 4-second grounded groove. Not visual approval.</div>
+  <div class="stage"><canvas id="stage" width="1080" height="1920"></canvas></div>
+  <section>
+    <h1>Smooth · 4 seconds</h1>
+    <dl>
+      <dt>Phase</dt><dd id="phase">boot</dd>
+      <dt>Lead</dt><dd id="pose">—</dd>
+      <dt>Loop</dt><dd id="loop">—</dd>
+      <dt>Camera</dt><dd id="camera">—</dd>
+      <dt>World</dt><dd id="world">—</dd>
+      <dt>Portrait</dt><dd id="portrait">—</dd>
+      <dt>Frame p50</dt><dd id="fps">—</dd>
+    </dl>
+    <p class="note">One continuous 4-second phrase at 120 BPM. The sleeves bend from the shoulder and the hands follow. The feet stay on the planted rest pose. Compare with <a href="./b.html">B, the stepped 4-second groove</a>.</p>
+  </section>
+  <script type="module">
+    import { mountSmooth } from './smooth.mjs';
+    const preview = mountSmooth(document.getElementById('stage'));
+    setInterval(() => {
+      const state = window.PREVIEW;
+      if (!state) return;
+      document.getElementById('phase').textContent = state.phase;
+      document.getElementById('pose').textContent = state.pose;
+      document.getElementById('loop').textContent = `${state.loopU} · sway ${state.sway}`;
+      document.getElementById('camera').textContent = `${state.camera} ×${state.cameraScale}`;
+      document.getElementById('world').textContent = state.worldMode;
+      document.getElementById('portrait').textContent = state.portrait;
+      document.getElementById('fps').textContent = state.frameMs ? `${state.frameMs.p50} ms` : '—';
+    }, 200);
+    await preview.boot;
+  </script>
+</body>
+</html>

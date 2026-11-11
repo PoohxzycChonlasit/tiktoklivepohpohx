@@ -1,0 +1,296 @@
+{
+  "variant": "b",
+  "loopSeconds": 4,
+  "shots": [
+    "b-01-loop-start.png",
+    "b-02-loop-end.png",
+    "b-03-loop-restart.png",
+    "b-04-solo-close.png",
+    "b-05-return.png"
+  ],
+  "videoBytes": 3099122,
+  "videoError": "",
+  "frameMs": {
+    "n": 360,
+    "p50": 16.7,
+    "p95": 16.9,
+    "max": 116.8
+  },
+  "poseLog": [
+    {
+      "t": 0,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 0.516,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.129,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 1,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.25,
+      "sway": 0,
+      "squash": 0
+    },
+    {
+      "t": 1.517,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.379,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 2.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.504,
+      "sway": 0.0048,
+      "squash": 0.0006
+    },
+    {
+      "t": 2.517,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.629,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 3.017,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.754,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 3.517,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.879,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 4.017,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.004,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 4.517,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.129,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 5.017,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.254,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 5.517,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.379,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 6.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.504,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 6.517,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.629,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 7.017,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.754,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 7.517,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.879,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 8.017,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.004,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 8.516,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.129,
+      "sway": -0.0046,
+      "squash": 0.0006
+    },
+    {
+      "t": 9.016,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.254,
+      "sway": 0.0046,
+      "squash": 0.0006
+    },
+    {
+      "t": 9.517,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.379,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 10.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.504,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 10.516,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.629,
+      "sway": -0.0046,
+      "squash": 0.0006
+    },
+    {
+      "t": 11.016,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.754,
+      "sway": 0.0046,
+      "squash": 0.0006
+    },
+    {
+      "t": 11.517,
+      "pose": "12-arms-in",
+      "index": 7,
+      "loopU": 0.879,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 12.017,
+      "pose": "01-rest",
+      "index": 0,
+      "loopU": 0.004,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 12.517,
+      "pose": "12-arms-in",
+      "index": 1,
+      "loopU": 0.129,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 13.016,
+      "pose": "02-wave-low",
+      "index": 2,
+      "loopU": 0.254,
+      "sway": 0.0046,
+      "squash": 0.0006
+    },
+    {
+      "t": 13.517,
+      "pose": "03-wave-mid",
+      "index": 3,
+      "loopU": 0.379,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 14.017,
+      "pose": "04-wave-high",
+      "index": 4,
+      "loopU": 0.504,
+      "sway": 0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 14.517,
+      "pose": "03-wave-mid",
+      "index": 5,
+      "loopU": 0.629,
+      "sway": -0.0047,
+      "squash": 0.0006
+    },
+    {
+      "t": 15.016,
+      "pose": "02-wave-low",
+      "index": 6,
+      "loopU": 0.754,
+      "sway": 0.0046,
+      "squash": 0.0006
+    }
+  ],
+  "log": [
+    {
+      "t": 0,
+      "text": "director started, world events deferred for this timed proof"
+    },
+    {
+      "t": 2.216499999999999,
+      "text": "mock JOIN คุณมิ้นท์"
+    },
+    {
+      "t": 4.616600000000005,
+      "text": "mock Gift solo"
+    }
+  ],
+  "phase": "return",
+  "pose": "02-wave-low",
+  "sceneTime": 15.216,
+  "worldMode": "CLUB: GROOVING",
+  "giftCount": 1,
+  "characters": 20,
+  "portrait": "guest",
+  "cameraScale": 1,
+  "capture": {
+    "window": "1280x1100",
+    "canvas": "1080x1920",
+    "recorderFps": 30
+  }
+}

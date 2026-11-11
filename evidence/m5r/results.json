@@ -1,0 +1,91 @@
+{
+  "webSocketCreated": 0,
+  "adapterChecked": false,
+  "danceChanged": true,
+  "idleFrozen": true,
+  "dance": {
+    "bytes": 1955270,
+    "sha256": "59715da8aee9f52331ae70afa64f2f606375dcb1520d573557477f818369638d"
+  },
+  "idle": {
+    "bytes": 1976074,
+    "sha256": "1a1e6974ba4c5ff0ec20af66225cd2c645a44595e5a3efbbf8cb560380b9bdd1"
+  },
+  "liveA": {
+    "hash": 482870517,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    },
+    "state": {
+      "state": "running",
+      "giftCount": 0,
+      "chaosCount": 0,
+      "subtitle": "เอ้า! NO CHILL CLUB เปิดแล้ว ใครจะเต้นมั่วก่อนวะเนี่ย!",
+      "worldMode": "CLUB: GROOVING",
+      "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+      "characters": 20,
+      "programLocal": false,
+      "audioEnabled": false,
+      "audioState": "suspended"
+    }
+  },
+  "liveB": {
+    "hash": 8653410,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    },
+    "state": {
+      "state": "running",
+      "giftCount": 0,
+      "chaosCount": 0,
+      "subtitle": "เอ้า! NO CHILL CLUB เปิดแล้ว ใครจะเต้นมั่วก่อนวะเนี่ย!",
+      "worldMode": "CLUB: GROOVING",
+      "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+      "characters": 20,
+      "programLocal": false,
+      "audioEnabled": false,
+      "audioState": "suspended"
+    }
+  },
+  "stopA": {
+    "hash": 993800393,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    },
+    "state": {
+      "state": "stopped",
+      "giftCount": 0,
+      "chaosCount": 0,
+      "subtitle": "คลับพักก่อน กด START เมื่ออยากป่วนต่อ",
+      "worldMode": "AUTOPILOT: STANDBY",
+      "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+      "characters": 20,
+      "programLocal": false,
+      "audioEnabled": false,
+      "audioState": "none"
+    }
+  },
+  "stopB": {
+    "hash": 993800393,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    },
+    "state": {
+      "state": "stopped",
+      "giftCount": 0,
+      "chaosCount": 0,
+      "subtitle": "คลับพักก่อน กด START เมื่ออยากป่วนต่อ",
+      "worldMode": "AUTOPILOT: STANDBY",
+      "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+      "characters": 20,
+      "programLocal": false,
+      "audioEnabled": false,
+      "audioState": "none"
+    }
+  },
+  "exceptions": []
+}

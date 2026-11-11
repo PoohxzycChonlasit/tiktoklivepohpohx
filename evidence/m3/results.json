@@ -1,0 +1,166 @@
+{
+  "baselineSha256": "B330F78D3FC8D0E5FECADBFB65D6ACE692265F0C84B3EA1BB24D81543857FE45",
+  "checks": [
+    {
+      "name": "owner controls preserved",
+      "ok": true,
+      "detail": "{\"buttons\":true,\"gifts\":4,\"comments\":5,\"overlayControls\":null}"
+    },
+    {
+      "name": "overlay has no controls",
+      "ok": true,
+      "detail": "controls=0"
+    },
+    {
+      "name": "separate browser profiles booted",
+      "ok": true,
+      "detail": "d7caa5bc-78e2-400d-9e12-98440314cfe8"
+    },
+    {
+      "name": "start reaches overlay",
+      "ok": true,
+      "detail": "gifts=0 cast=20"
+    },
+    {
+      "name": "pause reaches overlay",
+      "ok": true,
+      "detail": "AUTOPILOT: STANDBY"
+    },
+    {
+      "name": "resume reaches overlay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mock gift reaches overlay once",
+      "ok": true,
+      "detail": "chaos=1"
+    },
+    {
+      "name": "mock chat still accepted",
+      "ok": true,
+      "detail": "comments=1"
+    },
+    {
+      "name": "audio plays on one output",
+      "ok": true,
+      "detail": "{\"route\":\"overlay\",\"consoleEnabled\":false,\"consoleLocal\":false,\"overlayEnabled\":true,\"overlayState\":\"running\"}"
+    },
+    {
+      "name": "frame is 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "canvas backing store is 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "subtitle is readable",
+      "ok": true,
+      "detail": "font=37.5 width=730.5"
+    },
+    {
+      "name": "score is readable",
+      "ok": true,
+      "detail": "font=55"
+    },
+    {
+      "name": "title is readable",
+      "ok": true,
+      "detail": "font=35"
+    },
+    {
+      "name": "title clears the top safe band",
+      "ok": true,
+      "detail": "y=145 safeTop=134.4"
+    },
+    {
+      "name": "subtitle sits above the lower safe band",
+      "ok": true,
+      "detail": "bottom=1487 safeBottom=1574.3999999999999"
+    },
+    {
+      "name": "subtitle stays left of the right-side band",
+      "ok": true,
+      "detail": "right=929 safeRight=972"
+    },
+    {
+      "name": "twenty characters remain",
+      "ok": true,
+      "detail": "cast=20"
+    },
+    {
+      "name": "burst stays capped and matches overlay",
+      "ok": true,
+      "detail": "{\"depth\":80,\"gifts\":51,\"rejected\":11,\"displaced\":10,\"dropped\":21}"
+    },
+    {
+      "name": "refresh restores the snapshot once",
+      "ok": true,
+      "detail": "gifts=51"
+    },
+    {
+      "name": "reconnect does not duplicate gifts",
+      "ok": true,
+      "detail": "overlay=51 console=51"
+    },
+    {
+      "name": "stop clears queue, gameplay, and both audio outputs",
+      "ok": true,
+      "detail": "{\"queue\":0,\"cancelledGifts\":50,\"consoleAudio\":false,\"overlayAudio\":false,\"overlayAudioState\":\"none\"}"
+    }
+  ],
+  "layout": {
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "bottom": 1920,
+      "right": 1080,
+      "fontSize": 16
+    },
+    "subtitle": {
+      "x": 198.5,
+      "y": 1382,
+      "width": 730.5,
+      "height": 105,
+      "bottom": 1487,
+      "right": 929,
+      "fontSize": 37.5
+    },
+    "score": {
+      "x": 304.90625,
+      "y": 227,
+      "width": 195.046875,
+      "height": 55,
+      "bottom": 282,
+      "right": 499.953125,
+      "fontSize": 55
+    },
+    "stamp": {
+      "x": 55,
+      "y": 145,
+      "width": 301.25,
+      "height": 47,
+      "bottom": 192,
+      "right": 356.25,
+      "fontSize": 35
+    },
+    "spotlight": {
+      "x": 274.0625,
+      "y": 345.59375,
+      "width": 531.875,
+      "height": 58,
+      "bottom": 403.59375,
+      "right": 805.9375,
+      "fontSize": 30
+    },
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    }
+  }
+}

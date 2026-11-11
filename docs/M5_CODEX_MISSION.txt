@@ -1,0 +1,27 @@
+PROJECT: NO CHILL CLUB
+ROOT: F:\Projects\tiktoklivepohpohx
+MISSION M5: APPROVED VISUAL TARGET — FIRST WORKING SLICE
+
+Read README.md, CHECKPOINT.md, relevant source and tests first.
+Use docs/VISUAL_LOCK.md and design/reference/no-chill-club-approved-concept.png as the owner-approved art direction.
+The image is concept art, not a literal screenshot or a texture to paste behind the app.
+
+OBJECTIVE
+Translate the locked 9:16 neon nightclub composition into a real, independently rendered public overlay while preserving the existing M4B event architecture and gameplay.
+
+DO
+1. Preserve the director, event lifecycle, loopback sync, mock mode and all existing tests.
+2. Build a layered 9:16 club stage: background, lights, disco ball, center spotlight, lower crowd, compact HUD and subtitle region. Keep performance reasonable on the current Windows PC.
+3. Create reusable blob character layers: body/eyes, shirt or hoodie, optional circular chest avatar badge, short name/handle and future accessory slot. Keep stylization close to the approved reference; do not recreate human-shaped characters.
+4. In MOCK mode, use clearly DEMO-labeled fake identities/images. Link one simulated Gift to a featured character with avatar-shirt treatment and spotlight action. Do not fake genuine TikTok events.
+5. Keep max 20 characters, 1–4 stage leads; preserve existing autonomous animation with no need for live events.
+6. No owner-only controls or false live viewer/revenue/gift prices on the broadcast overlay. Keep viewer photos optional; use placeholders if unavailable.
+7. Capture actual running screenshots at 1080x1920 and mobile scale; document reference-vs-implementation differences and any browser console errors.
+8. Run current node tests and focused visual/interaction smoke tests. Update CHECKPOINT.md with evidence and smallest next action.
+
+OUT OF SCOPE
+Do NOT design audio/music policy, AI responses, new interactions, hats, glasses, economy, Gift prices, OBS setup or TikTok LIVE Studio integration in this mission.
+Do NOT connect a TikTok account, enable TikFinity, open a livestream, send Gifts, install packages, stage/commit/push, merge or deploy without separate approval.
+
+SUCCESS
+A visible, interactive, phone-readable visual slice in the existing overlay that conveys the approved concept without pretending concept-image art has been implemented wholesale; legacy regression tests remain green; stop still cleans up, with screenshots and a clear checkpoint.

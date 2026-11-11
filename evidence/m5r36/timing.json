@@ -1,0 +1,441 @@
+{
+  "shots": [
+    "01-groove-club-wide.png",
+    "02-mock-join.png",
+    "03-solo-close.png",
+    "04-return-club-wide.png"
+  ],
+  "videoBytes": 4616790,
+  "videoError": "",
+  "frameMs": {
+    "n": 360,
+    "p50": 16.7,
+    "p95": 16.8,
+    "max": 50
+  },
+  "poseLog": [
+    {
+      "t": 8.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 8.517,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 8.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 8.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 8.767,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 8.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 8.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 9.017,
+      "pose": "01-rest",
+      "index": 0
+    },
+    {
+      "t": 9.1,
+      "pose": "02-wave-low",
+      "index": 1
+    },
+    {
+      "t": 9.183,
+      "pose": "03-wave-mid",
+      "index": 2
+    },
+    {
+      "t": 9.266,
+      "pose": "04-wave-high",
+      "index": 3
+    },
+    {
+      "t": 9.35,
+      "pose": "05-groove",
+      "index": 4
+    },
+    {
+      "t": 9.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 9.5,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 9.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 9.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 9.767,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 9.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 9.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 10.017,
+      "pose": "01-rest",
+      "index": 0
+    },
+    {
+      "t": 10.1,
+      "pose": "02-wave-low",
+      "index": 1
+    },
+    {
+      "t": 10.183,
+      "pose": "03-wave-mid",
+      "index": 2
+    },
+    {
+      "t": 10.267,
+      "pose": "04-wave-high",
+      "index": 3
+    },
+    {
+      "t": 10.35,
+      "pose": "05-groove",
+      "index": 4
+    },
+    {
+      "t": 10.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 10.517,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 10.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 10.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 10.766,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 10.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 10.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 11.016,
+      "pose": "01-rest",
+      "index": 0
+    },
+    {
+      "t": 11.1,
+      "pose": "02-wave-low",
+      "index": 1
+    },
+    {
+      "t": 11.183,
+      "pose": "03-wave-mid",
+      "index": 2
+    },
+    {
+      "t": 11.267,
+      "pose": "04-wave-high",
+      "index": 3
+    },
+    {
+      "t": 11.35,
+      "pose": "05-groove",
+      "index": 4
+    },
+    {
+      "t": 11.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 11.517,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 11.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 11.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 11.766,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 11.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 11.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 12.016,
+      "pose": "01-rest",
+      "index": 0
+    },
+    {
+      "t": 12.1,
+      "pose": "02-wave-low",
+      "index": 1
+    },
+    {
+      "t": 12.183,
+      "pose": "03-wave-mid",
+      "index": 2
+    },
+    {
+      "t": 12.266,
+      "pose": "04-wave-high",
+      "index": 3
+    },
+    {
+      "t": 12.35,
+      "pose": "05-groove",
+      "index": 4
+    },
+    {
+      "t": 12.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 12.516,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 12.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 12.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 12.766,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 12.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 12.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 13.016,
+      "pose": "01-rest",
+      "index": 0
+    },
+    {
+      "t": 13.1,
+      "pose": "02-wave-low",
+      "index": 1
+    },
+    {
+      "t": 13.183,
+      "pose": "03-wave-mid",
+      "index": 2
+    },
+    {
+      "t": 13.266,
+      "pose": "04-wave-high",
+      "index": 3
+    },
+    {
+      "t": 13.35,
+      "pose": "05-groove",
+      "index": 4
+    },
+    {
+      "t": 13.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 13.516,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 13.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 13.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 13.766,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 13.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 13.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 14.017,
+      "pose": "01-rest",
+      "index": 0
+    },
+    {
+      "t": 14.1,
+      "pose": "02-wave-low",
+      "index": 1
+    },
+    {
+      "t": 14.183,
+      "pose": "03-wave-mid",
+      "index": 2
+    },
+    {
+      "t": 14.266,
+      "pose": "04-wave-high",
+      "index": 3
+    },
+    {
+      "t": 14.35,
+      "pose": "05-groove",
+      "index": 4
+    },
+    {
+      "t": 14.433,
+      "pose": "06-shoulders",
+      "index": 5
+    },
+    {
+      "t": 14.516,
+      "pose": "07-cheer",
+      "index": 6
+    },
+    {
+      "t": 14.6,
+      "pose": "08-arms-high",
+      "index": 7
+    },
+    {
+      "t": 14.683,
+      "pose": "09-arms-out",
+      "index": 8
+    },
+    {
+      "t": 14.766,
+      "pose": "10-hop",
+      "index": 9
+    },
+    {
+      "t": 14.85,
+      "pose": "11-jump",
+      "index": 10
+    },
+    {
+      "t": 14.933,
+      "pose": "12-arms-in",
+      "index": 11
+    },
+    {
+      "t": 15.016,
+      "pose": "01-rest",
+      "index": 0
+    }
+  ],
+  "log": [
+    {
+      "t": 0,
+      "text": "director started, world events deferred for this timed proof"
+    },
+    {
+      "t": 2.2164999999999977,
+      "text": "mock JOIN คุณมิ้นท์"
+    },
+    {
+      "t": 4.600100000000003,
+      "text": "mock Gift solo"
+    }
+  ],
+  "phase": "return",
+  "pose": "01-rest",
+  "sceneTime": 15.033,
+  "worldMode": "CLUB: GROOVING",
+  "giftCount": 1,
+  "characters": 20,
+  "portrait": "guest",
+  "cameraScale": 1,
+  "note": "Art frames advance 12 per second, two beats at 120 BPM. Canvas records near 30 FPS. No pose crossfade."
+}

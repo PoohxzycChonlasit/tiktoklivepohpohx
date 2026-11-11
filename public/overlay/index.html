@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0e15" />
+  <meta name="description" content="NO CHILL CLUB public 9:16 live overlay. Local read-only game projection." />
+  <title>NO CHILL CLUB — Live Overlay</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+</head>
+<body class="overlay-page">
+  <main class="phone-frame overlay-frame" aria-label="NO CHILL CLUB live overlay">
+    <div class="live-screen overlay-live-screen">
+      <canvas id="gameCanvas" width="432" height="768" aria-label="เกมตัวละครเต้น 1 ตัวบนเวที"></canvas>
+      <div class="screen-overlay top-overlay">
+        <div class="screen-line">
+          <span class="live-stamp"><span class="live-pulse"></span> NO CHILL CLUB</span>
+          <span class="top-hint" id="gameStateLabel">CONSOLE OFFLINE</span>
+        </div>
+        <div class="mini-scoreline">
+          <div><strong id="screenActiveCount">1</strong><small>ON STAGE</small></div>
+          <div class="scoreline-sep"></div>
+          <div><strong id="screenGiftCount">0</strong><small>SPECIAL SHOWS</small></div>
+          <div class="scoreline-sep"></div>
+          <div><strong id="screenChaosCount">0</strong><small>WORLD CHAOS</small></div>
+        </div>
+      </div>
+      <div class="spotlight-tag" id="spotlightTag">✦ THE FLOOR IS YOURS ✦</div>
+      <div class="screen-overlay bottom-overlay">
+        <div class="subtitle-bubble">
+          <span class="dj-avatar"><i></i><i></i></span>
+          <div class="subtitle-body">
+            <div class="subtitle-top"><strong>DJ ปากแจ๋ว</strong><span class="subtitle-wave"><i></i><i></i><i></i><i></i></span></div>
+            <p id="subtitle" aria-live="polite">กำลังรอ Owner Console...</p>
+          </div>
+        </div>
+        <div class="bottom-strip"><span class="playing"><span>♫</span> ORIGINAL SYNTH LOOP</span><span id="worldModeText">CONSOLE OFFLINE</span></div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="../src/stage-renderer.mjs"></script>
+</body>
+</html>

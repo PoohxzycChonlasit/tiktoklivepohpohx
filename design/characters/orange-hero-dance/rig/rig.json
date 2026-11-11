@@ -1,0 +1,8 @@
+{
+  "canvas": [1200, 1500],
+  "hole": { "cx": 603, "cy": 1024, "r": 92 },
+  "footLine": 1360,
+  "left": { "pivot": [220, 1015], "pixels": 13753 },
+  "right": { "pivot": [943, 998], "pixels": 13269 },
+  "footDiff": 0
+}

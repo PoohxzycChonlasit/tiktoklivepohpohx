@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-10T16:47:54.135Z",
+  "port": 41732,
+  "sockets": [],
+  "checks": [
+    {
+      "name": "adapter off",
+      "ok": true,
+      "detail": "{\"toggle\":false,\"status\":\"ADAPTER OFF\",\"detail\":\"Off. No socket until this box is checked and the show is running.\",\"audit\":\"No TikFinity gifts yet. An acknowledgement is not playback.\",\"adapter\":\"disabled\"}"
+    },
+    {
+      "name": "failure copy is visible",
+      "ok": true,
+      "detail": "Off. No socket until this box is checked and the show is running. | No TikFinity gifts yet. An acknowledgement is not playback."
+    },
+    {
+      "name": "no socket on load",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "stop clears the show",
+      "ok": true,
+      "detail": "{\"show\":\"stopped\",\"queue\":0,\"audio\":false,\"adapter\":\"disabled\",\"received\":0}"
+    },
+    {
+      "name": "adapter stayed disabled",
+      "ok": true,
+      "detail": "{\"show\":\"stopped\",\"queue\":0,\"audio\":false,\"adapter\":\"disabled\",\"received\":0}"
+    },
+    {
+      "name": "no socket after start and stop",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}
