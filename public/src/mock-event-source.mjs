@@ -11,6 +11,7 @@ export class MockEventSource {
   #listeners = new Set();
   #counter = 0;
   #active = false;
+  #last = null;
 
   start() { this.#active = true; }
   stop() { this.#active = false; }
@@ -40,8 +41,14 @@ export class MockEventSource {
       for (const listener of this.#listeners) listener({ error });
       return { accepted: false, reason: 'invalid', error };
     }
+    this.#last = raw;
     for (const listener of this.#listeners) listener({ event });
     return { accepted: true, event };
+  }
+
+  repeatLast() {
+    if (!this.#last) return { accepted: false, reason: 'nothing-to-repeat' };
+    return this.emit(structuredClone(this.#last));
   }
 
   emitGift(effect, displayName) {

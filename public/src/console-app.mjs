@@ -1,5 +1,5 @@
 import { AudioDirector } from './audio-director.mjs';
-import { selectProgramOutput } from './audio-routing.mjs';
+import { selectProgramOverlayId } from './audio-routing.mjs';
 import { createLoopbackPublisher } from './loopback-client.mjs';
 import { MockEventSource } from './mock-event-source.mjs';
 import { TikFinityAdapter } from './tikfinity-adapter.mjs';
@@ -27,6 +27,7 @@ let overlayLastSeen = 0;
 let lastPublishedAt = 0;
 let lastRenderedState = '';
 let audioRoute = 'console';
+let audioTargetId = null;
 let armRevision = 0;
 let loopbackOverlays = [];
 
@@ -62,7 +63,7 @@ function detachSource() {
 }
 
 function publishProjection() {
-  const envelope = publisher.publish(director.projectStage(), audioSettings(), audioRoute);
+  const envelope = publisher.publish(director.projectStage(), audioSettings(), audioRoute, audioTargetId);
   if (channel) channel.postMessage(envelope);
   return envelope;
 }
@@ -74,9 +75,11 @@ function playConsoleIfArmed() {
 }
 
 function syncAudioRoute() {
-  const next = selectProgramOutput(loopbackOverlays);
-  if (next !== audioRoute) {
+  const nextTargetId = selectProgramOverlayId(loopbackOverlays);
+  const next = nextTargetId ? 'overlay' : 'console';
+  if (next !== audioRoute || nextTargetId !== audioTargetId) {
     audioRoute = next;
+    audioTargetId = nextTargetId;
     audio.setProgramLocal(false);
     const envelope = publishProjection();
     armRevision = next === 'console' ? envelope.revision : 0;
@@ -150,7 +153,67 @@ function renderConsole() {
   dom.tikfinityStats.textContent = `received ${counts.received} · queued ${counts.queued} · played ${counts.played} · coalesced ${counts.coalesced} · rejected ${counts.rejected} · cancelled ${counts.cancelled} · fallback ${counts.fallbackAcks}`;
   renderGiftAudit(adapterState.audit);
   renderFeed(projection.logs);
+  renderStudio(projection);
   lastRenderedState = state;
+}
+
+function overlayProbe() {
+  const frame = document.getElementById('publicOverlay');
+  try {
+    const win = frame?.contentWindow;
+    return {
+      timing: win?.NO_CHILL_OVERLAY?.getTiming?.() || null,
+      drawn: win?.document?.getElementById('screenActiveCount')?.textContent || null,
+    };
+  } catch {
+    return { timing: null, drawn: null };
+  }
+}
+
+function renderStudio(projection = director.project()) {
+  const mode = document.getElementById('studioMode');
+  if (!mode) return;
+  const queue = director.queueSnapshot();
+  const current = projection.current;
+  mode.textContent = projection.worldMode;
+  const event = document.getElementById('studioEvent');
+  event.textContent = current
+    ? `${current.label} · ${current.who || 'no viewer'} · ${current.type}${current.demo ? ' · DEMO' : ''}`
+    : 'none';
+  const duplicates = document.getElementById('studioDuplicates');
+  if (duplicates) duplicates.textContent = String(projection.stats.duplicates);
+  const list = document.getElementById('studioQueue');
+  const rows = document.createDocumentFragment();
+  if (!queue.length) {
+    const empty = document.createElement('li');
+    empty.textContent = 'queue empty';
+    rows.append(empty);
+  } else {
+    queue.slice(0, 8).forEach((item) => {
+      const row = document.createElement('li');
+      row.textContent = `${item.sequence} · ${item.source} · ${item.eventId || 'world'}${item.gift ? ' · GIFT' : ''}`;
+      rows.append(row);
+    });
+  }
+  list.replaceChildren(rows);
+  const probe = overlayProbe();
+  const timing = probe.timing;
+  const crowd = timing?.crowd;
+  document.getElementById('studioDancers').textContent = crowd
+    ? `${crowd.drawn} drawn · ${crowd.waiting} waiting · ${crowd.roster} roster`
+    : `${probe.drawn || '…'} drawn · ${projection.characters.length} roster`;
+  const camera = timing?.camera;
+  document.getElementById('studioCamera').textContent = camera
+    ? `scale ${Number(camera.scale).toFixed(2)} · x ${Math.round(camera.x)} · y ${Math.round(camera.y)}`
+    : 'waiting for overlay';
+  document.getElementById('studioAudio').textContent = timing
+    ? `${timing.audio} · ${timing.bpm} bpm · route ${audioRoute}`
+    : `route ${audioRoute}`;
+  const paints = timing?.paintMs || [];
+  const average = paints.length ? paints.reduce((sum, value) => sum + value, 0) / paints.length : 0;
+  document.getElementById('studioPacing').textContent = timing
+    ? `frame ${Number(timing.frameDt).toFixed(1)} ms · paint ${average.toFixed(2)} ms`
+    : 'waiting for overlay';
 }
 
 function adapterDetail(diag) {
@@ -228,9 +291,25 @@ function stopGame() {
   publishProjection();
 }
 
+function viewerEventsHeld() {
+  return Boolean(document.getElementById('demoNoViewer')?.checked);
+}
+
+function holdViewerEvent(kind) {
+  director.recordSystemNote(`DEMO no-viewer: ${kind} held`);
+  renderConsole();
+  publishProjection();
+}
+
 function emitChat(text) {
   if (!text.trim()) return;
+  if (viewerEventsHeld()) { holdViewerEvent('comment'); return; }
   mockSource.emitChat(text, currentName());
+}
+
+function emitGift(effect) {
+  if (viewerEventsHeld()) { holdViewerEvent('gift'); return; }
+  mockSource.emitGift(effect, currentName());
 }
 
 function renderCast() {
@@ -271,8 +350,45 @@ dom.start.addEventListener('click', startGame);
 dom.pause.addEventListener('click', pauseGame);
 dom.stop.addEventListener('click', stopGame);
 document.querySelectorAll('[data-gift]').forEach((button) => button.addEventListener('click', () => {
-  mockSource.emitGift(button.dataset.gift, currentName());
+  emitGift(button.dataset.gift);
 }));
+document.querySelectorAll('[data-crowd]').forEach((button) => button.addEventListener('click', () => {
+  const frame = document.getElementById('publicOverlay');
+  frame?.contentWindow?.NO_CHILL_OVERLAY?.setCrowdLimit?.(Number(button.dataset.crowd));
+  renderConsole();
+}));
+document.getElementById('demoDuplicate')?.addEventListener('click', () => {
+  if (viewerEventsHeld()) { holdViewerEvent('duplicate gift'); return; }
+  const result = mockSource.repeatLast();
+  if (!result.accepted) director.recordSystemNote(`DEMO duplicate: ${result.reason}`);
+  renderConsole();
+  publishProjection();
+});
+let demoSequence = null;
+document.getElementById('demoSequence')?.addEventListener('click', () => {
+  if (demoSequence) return;
+  const noViewer = document.getElementById('demoNoViewer');
+  if (noViewer?.checked) noViewer.checked = false;
+  if (director.state === 'stopped' || director.state === 'paused') startGame();
+  const steps = [
+    () => emitChat('JOIN'),
+    () => emitGift('solo'),
+    () => mockSource.repeatLast(),
+    () => pauseGame(),
+    () => startGame(),
+  ];
+  let index = 0;
+  demoSequence = setInterval(() => {
+    steps[index]?.();
+    renderConsole();
+    publishProjection();
+    index += 1;
+    if (index >= steps.length) {
+      clearInterval(demoSequence);
+      demoSequence = null;
+    }
+  }, 900);
+});
 dom.commentForm.addEventListener('submit', (event) => {
   event.preventDefault(); const text = dom.comment.value; dom.comment.value = ''; emitChat(text);
 });
@@ -321,6 +437,7 @@ window.NO_CHILL_CONSOLE = {
       cancelledGifts:projection.stats.cancelledGifts,
       lastProcessedSequence:projection.stats.lastProcessedSequence,
       audioRoute,
+      audioTargetId,
       programLocal:audio.programLocal,
       audioEnabled:audio.enabled,
       overlayCount:loopbackOverlays.length,
@@ -349,6 +466,8 @@ function tick() {
   if (director.state !== lastRenderedState || Math.floor(director.runSeconds) !== Math.floor(Number(dom.runtime.dataset.seconds || -1))) {
     dom.runtime.dataset.seconds = String(Math.floor(director.runSeconds));
     renderConsole();
+  } else if (document.getElementById('studioMode')) {
+    renderStudio();
   }
 }
 setInterval(tick, 32);

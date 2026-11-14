@@ -117,6 +117,13 @@ def store_snapshot(body):
         return None, "revision must be a positive integer"
     if body.get("audioRoute") not in ("console", "overlay"):
         return None, "audioRoute is invalid"
+    audio_target_id = body.get("audioTargetId")
+    if audio_target_id is not None and not _safe_token(audio_target_id):
+        return None, "audioTargetId is invalid"
+    if body["audioRoute"] == "overlay" and audio_target_id is None:
+        return None, "audioTargetId is required for overlay audio"
+    if body["audioRoute"] == "console" and audio_target_id is not None:
+        return None, "audioTargetId must be empty for console audio"
     audio = body.get("audio")
     if not isinstance(audio, dict):
         return None, "audio must be an object"
@@ -128,6 +135,7 @@ def store_snapshot(body):
         "sessionId": body["sessionId"],
         "revision": revision,
         "audioRoute": body["audioRoute"],
+        "audioTargetId": audio_target_id,
         "audio": {
             "music": bool(audio.get("music")),
             "voice": bool(audio.get("voice")),

@@ -68,12 +68,14 @@ test('loopback snapshots reach a second client without replaying or summing even
   const server = startServer();
   const { port, base } = await server.ready;
   const applied = [];
+  let audioTargetId = null;
   const applier = createSnapshotApplier();
   const subscriber = createLoopbackSubscriber({
     baseUrl:base,
     id:'overlay-obs-1',
     onEnvelope(envelope) {
       const result = applier.apply(envelope);
+      audioTargetId = envelope.audioTargetId;
       if (result.applied) applied.push(result.projection.giftCount);
     },
   });
@@ -93,7 +95,8 @@ test('loopback snapshots reach a second client without replaying or summing even
     const publisher = createLoopbackPublisher({ baseUrl:base, sessionId:'session-live-1' });
     for (let i = 1; i <= 20; i += 1) {
       source.emitGift('ping', `Viewer ${i}`);
-      publisher.publish(director.projectStage(), { music:true, voice:true, level:32 }, i < 20 ? 'console' : 'overlay');
+      const audioRoute = i < 20 ? 'console' : 'overlay';
+      publisher.publish(director.projectStage(), { music:true, voice:true, level:32 }, audioRoute, audioRoute === 'overlay' ? 'overlay-obs-1' : null);
     }
     await waitFor(async () => {
       const response = await fetch(`${base}/loopback/v1/snapshot?after=0&role=overlay&id=overlay-obs-1&ack=0&cue=0&audio=1&session=`);
@@ -104,12 +107,13 @@ test('loopback snapshots reach a second client without replaying or summing even
     await waitFor(() => applied.length >= 1);
     subscriber.stop();
     assert.deepEqual(applied, [20]);
+    assert.equal(audioTargetId, 'overlay-obs-1');
 
     const duplicate = await fetch(`${base}/loopback/v1/snapshot`, {
       method:'POST',
       headers:{ 'content-type':'application/json' },
       body:JSON.stringify({
-        kind:'projection', sessionId:'session-live-1', revision:20, audioRoute:'overlay',
+        kind:'projection', sessionId:'session-live-1', revision:20, audioRoute:'overlay', audioTargetId:'overlay-obs-1',
         audio:{ music:true, voice:true, level:32 }, projection:director.projectStage(),
       }),
     });
@@ -117,6 +121,15 @@ test('loopback snapshots reach a second client without replaying or summing even
 
     const blocked = await request(port, { path:'/loopback/v1/health', headers:{ Host:'evil.example' } });
     assert.equal(blocked.status, 403);
+    const unsafeAudioRoute = await fetch(`${base}/loopback/v1/snapshot`, {
+      method:'POST',
+      headers:{ 'content-type':'application/json' },
+      body:JSON.stringify({
+        kind:'projection', sessionId:'session-no-target', revision:1, audioRoute:'overlay', audioTargetId:null,
+        audio:{ music:true, voice:true, level:32 }, projection:director.projectStage(),
+      }),
+    });
+    assert.equal(unsafeAudioRoute.status, 400);
     const tooBig = await request(port, {
       method:'POST', path:'/loopback/v1/snapshot',
       headers:{ Host:'127.0.0.1', 'Content-Type':'application/json', 'Content-Length':'300000' },
@@ -128,7 +141,7 @@ test('loopback snapshots reach a second client without replaying or summing even
       method:'POST',
       headers:{ 'content-type':'application/json' },
       body:JSON.stringify({
-        kind:'projection', sessionId:'session-live-2', revision:1, audioRoute:'console',
+        kind:'projection', sessionId:'session-live-2', revision:1, audioRoute:'console', audioTargetId:null,
         audio:{ music:false, voice:false, level:0 },
         projection:{ ...director.projectStage(), state:'stopped', giftCount:0, cue:null },
       }),

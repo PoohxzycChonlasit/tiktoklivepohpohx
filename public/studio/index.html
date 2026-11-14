@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0e15" />
+  <meta name="description" content="NO CHILL CLUB local DEMO test studio. The public overlay stays read-only." />
+  <title>NO CHILL CLUB — Test Studio</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+</head>
+<body class="studio-page">
+  <main class="app-shell owner-console">
+    <header class="masthead">
+      <div class="brand">
+        <div class="brandmark" aria-hidden="true"><i></i><i></i></div>
+        <div class="brand-copy"><span>NO CHILL CLUB</span><small>LOCAL TEST STUDIO · DEMO</small></div>
+      </div>
+      <div class="masthead-right"><span class="chip chip-safe"><span class="mini-dot"></span> DEMO</span><a class="overlay-link" href="../console/">OWNER CONSOLE</a></div>
+    </header>
+
+    <div class="studio-layout">
+      <section class="studio-stage" aria-label="Public 9:16 overlay">
+        <p class="studio-kicker">PUBLIC OVERLAY · 9:16</p>
+        <iframe id="publicOverlay" title="Public 9:16 overlay" src="../overlay/"></iframe>
+      </section>
+
+      <section aria-label="DEMO test controls">
+        <p class="studio-note">Every button on this page is DEMO. It drives the existing World Director and the public overlay beside it. The stage draws DEMO avatars across the social lounge. Counts are the people actually drawn. Visual approval is not claimed.</p>
+
+        <section class="status-panel" aria-label="Show transport">
+          <div class="status-header">
+            <div><span class="status-indicator" id="statusLight"></span><strong id="runtimeText">STANDBY</strong><span class="status-sub" id="runtimeHint">พร้อมเริ่มเกม</span></div>
+            <span class="runtime-time" id="runTime">00:00</span>
+          </div>
+          <div class="transport-row">
+            <button class="btn btn-start" id="startBtn" type="button"><span class="play-symbol">▶</span> <span id="startLabel">START PARTY</span></button>
+            <button class="btn btn-outline" id="pauseBtn" type="button" disabled>Ⅱ PAUSE</button>
+            <button class="btn btn-outline stop-btn" id="stopBtn" type="button" disabled>■ STOP</button>
+          </div>
+          <div class="audio-controls">
+            <label class="toggle-label"><input type="checkbox" id="musicToggle" checked /><span class="toggle-switch"></span> Music</label>
+            <label class="toggle-label"><input type="checkbox" id="voiceToggle" checked /><span class="toggle-switch"></span> Voice TTS</label>
+            <label class="volume-control">VOL <input type="range" id="volumeSlider" min="0" max="100" value="32" aria-label="Music volume" /></label>
+          </div>
+        </section>
+
+        <div class="studio-actions" aria-label="DEMO interactions">
+          <button class="btn btn-outline" id="demoJoin" type="button" data-comment="JOIN">DEMO JOIN</button>
+          <button class="btn btn-outline" id="demoHype" type="button" data-comment="HYPE">DEMO HYPE</button>
+          <button class="btn btn-outline" type="button" data-gift="solo">DEMO GIFT</button>
+          <button class="btn btn-outline" id="demoDuplicate" type="button">DEMO DUPLICATE GIFT</button>
+          <button class="btn btn-outline" id="demoSequence" type="button">DEMO SEQUENCE</button>
+          <button class="btn btn-outline" type="button" data-crowd="5">CROWD 5</button>
+          <button class="btn btn-outline" type="button" data-crowd="10">CROWD 10</button>
+          <button class="btn btn-outline" type="button" data-crowd="20">CROWD 20</button>
+        </div>
+        <label class="settings-check"><input id="demoNoViewer" type="checkbox" /> DEMO no-viewer: hold JOIN, HYPE, and gifts</label>
+        <div class="user-field"><label for="viewerName">DEMO viewer</label><input id="viewerName" type="text" maxlength="22" value="คุณพลอย" autocomplete="off" /></div>
+        <form id="commentForm" class="comment-form"><input id="commentInput" type="text" maxlength="120" autocomplete="off" placeholder="DEMO comment" aria-label="DEMO comment" /><button type="submit" class="btn btn-send" aria-label="Send DEMO comment">↗</button></form>
+
+        <div class="studio-metrics" aria-label="Live diagnostics">
+          <div><small>MODE</small><strong id="studioMode">AUTOPILOT: STANDBY</strong></div>
+          <div><small>ACTIVE EVENT</small><strong id="studioEvent">none</strong></div>
+          <div><small>DUPLICATES</small><strong id="studioDuplicates">0</strong></div>
+          <div><small>DANCERS</small><strong id="studioDancers">… drawn · … waiting · 20 roster</strong></div>
+          <div><small>CAMERA</small><strong id="studioCamera">waiting for overlay</strong></div>
+          <div><small>AUDIO</small><strong id="studioAudio">waiting for overlay</strong></div>
+          <div><small>FRAME PACING</small><strong id="studioPacing">waiting for overlay</strong></div>
+        </div>
+        <ul id="studioQueue" class="studio-queue" aria-label="Event queue"><li>queue empty</li></ul>
+
+        <div class="diagnostics-grid" hidden>
+          <strong id="queueDepth">0 / 80</strong>
+          <strong id="receivedCount">0</strong>
+          <strong id="acceptedCount">0</strong>
+          <strong id="processedCount">0</strong>
+          <strong id="droppedCount">0 / 0</strong>
+          <strong id="invalidCount">0</strong>
+          <span id="overlayStatus">OVERLAY WAITING</span>
+          <span id="characterCount">20 / 20</span>
+        </div>
+
+        <details>
+          <summary>More DEMO gifts and the local feed</summary>
+          <div class="gift-grid">
+            <button type="button" class="gift-card gift-ping" data-gift="ping"><strong>HELLO SHOW</strong><small>DEMO</small></button>
+            <button type="button" class="gift-card gift-party" data-gift="party"><strong>PARTY MODE</strong><small>DEMO</small></button>
+            <button type="button" class="gift-card gift-chaos" data-gift="chaos"><strong>CHAOS DROP</strong><small>DEMO</small></button>
+          </div>
+          <div class="burst-row"><button class="btn btn-outline" id="burstBtn" type="button" disabled>SEND 100 MOCK EVENTS</button><span>DEMO</span></div>
+          <ul id="activityFeed" class="activity-feed" aria-live="polite"></ul>
+        </details>
+
+        <details>
+          <summary>Roster and adapter, left off</summary>
+          <div class="cast-grid" id="castGrid"></div>
+          <label class="settings-check"><input id="spicyToggle" type="checkbox" /> Spicy lines</label>
+          <label class="settings-check"><input id="chatSpeechToggle" type="checkbox" /> Read filtered chat</label>
+          <label class="settings-check"><input id="tikfinityToggle" type="checkbox" /> TikFinity adapter</label>
+          <input id="tikfinityPort" type="number" min="1" max="65535" value="21213" />
+          <span id="tikfinityStatus">ADAPTER OFF</span>
+          <p id="tikfinityDetail"></p>
+          <p id="tikfinityStats"></p>
+          <ul id="tikfinityAudit"></ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="../src/console-app.mjs"></script>
+</body>
+</html>

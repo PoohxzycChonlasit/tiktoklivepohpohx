@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "mission": "SIMS-SOFA-INTERACTION-01",
+  "directorActorId": 1,
+  "character": "Maya Vale",
+  "pose": "seated on VIP sofa",
+  "file": "sprites/npc-01-sofa.png",
+  "sourceAtlas": "source-atlases/npc-01-maya-vale-sofa-source.png",
+  "sourceBoundsPx": {
+    "x": 322,
+    "y": 82,
+    "width": 572,
+    "height": 1154
+  },
+  "frameSizePx": {
+    "width": 512,
+    "height": 896
+  },
+  "visibleBoundsPx": {
+    "x": 78,
+    "y": 155,
+    "width": 357,
+    "height": 720
+  },
+  "footAnchorPx": {
+    "x": 256,
+    "y": 875
+  },
+  "alphaThresholdApplied": 16
+}

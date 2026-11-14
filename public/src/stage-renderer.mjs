@@ -1,5 +1,7 @@
 import { AudioDirector } from './audio-director.mjs';
 import { createClubStage } from './club-stage.mjs';
+import { readClubParts } from './iso-club-draw.mjs';
+import { readPaintParts } from './party-dancer.mjs';
 import { createLoopbackSubscriber } from './loopback-client.mjs';
 import { createSnapshotApplier } from './snapshot-apply.mjs';
 import { createStandbyProjection, MAX_CHARACTERS, spotlightIds } from './world-director.mjs';
@@ -17,6 +19,13 @@ let staleStopped = false;
 const broadcastAudio = new AudioDirector();
 const applier = createSnapshotApplier();
 const club = createClubStage();
+const queryCrowd = new URLSearchParams(location.search).get('crowd');
+if (queryCrowd) club.setCrowdLimit(queryCrowd);
+
+function syncCrowdNote() {
+  const crowd = club.getCrowdStatus();
+  updateText('screenCrowdNote', `${crowd.waiting} waiting · ${crowd.roster} roster`);
+}
 
 function updateText(id, value) {
   const element = document.getElementById(id);
@@ -33,7 +42,7 @@ function setProjection(value) {
   };
   lastReceivedAt = performance.now();
   updateText('gameStateLabel', latest.state === 'running' ? 'AUTOPILOT ON' : latest.state === 'paused' ? 'PAUSED' : 'READY TO PLAY');
-  updateText('screenActiveCount', 1);
+  updateText('screenActiveCount', club.getDancerCount());
   updateText('screenGiftCount', latest.giftCount);
   updateText('screenChaosCount', latest.chaosCount);
   updateText('subtitle', latest.subtitle);
@@ -62,7 +71,7 @@ async function syncBroadcastAudio(envelope, speak) {
   }
   const unlocked = await broadcastAudio.probe() === 'running';
   noteApplied(envelope, unlocked);
-  if (!unlocked || envelope.audioRoute !== 'overlay') {
+  if (!unlocked || envelope.audioRoute !== 'overlay' || envelope.audioTargetId !== subscriber.id) {
     broadcastAudio.setProgramLocal(false);
     return;
   }
@@ -106,7 +115,7 @@ subscriber.start();
 function fitCanvas() {
   const frame = canvas.parentElement;
   const width = frame?.clientWidth || canvas.clientWidth || W;
-  const scale = Math.max(1, Math.min(3, width / W));
+  const scale = Math.max(0.75, Math.min(3, width / W));
   document.querySelector('.overlay-page')?.style.setProperty('--broadcast-scale', scale.toFixed(4));
   const nextW = Math.round(W * scale), nextH = Math.round(H * scale);
   if (canvas.width !== nextW || canvas.height !== nextH) {
@@ -167,33 +176,74 @@ function spotlightText() {
   return scene.focusLabel;
 }
 
+function placeGiftChip() {
+  const row = document.getElementById('nameRow');
+  const frame = canvas.parentElement;
+  if (!row || !frame) return;
+  const frameRect = frame.getBoundingClientRect();
+  const rowRect = row.getBoundingClientRect();
+  if (rowRect.height < 1) return;
+  const bottom = Math.max(0, frameRect.bottom - rowRect.top + 8);
+  frame.style.setProperty('--focus-bottom', `${bottom.toFixed(1)}px`);
+}
+
+function syncChrome(label) {
+  const shown = [...label].length > 16 ? `${[...label].slice(0, 14).join('')}…` : label;
+  updateText('stageNameplate', shown);
+  updateText('spotlightTag', spotlightText());
+  updateText('worldModeText', scene.worldMode);
+  const badge = document.getElementById('demoBadge');
+  if (badge) {
+    badge.textContent = 'DEMO';
+    badge.hidden = !scene.current?.demo;
+  }
+  const giftFocus = scene.current?.source === 'gift' && scene.current?.type === 'solo';
+  document.body.classList.toggle('gift-focus', giftFocus);
+  if (giftFocus) placeGiftChip();
+  syncLounge(label, giftFocus);
+}
+
+function syncLounge(label, giftFocus) {
+  const status = club.getCrowdStatus();
+  const roster = Math.max(0, status.roster || 0);
+  const drawn = Math.max(0, status.drawn || 0);
+  const participate = roster ? Math.round((drawn / roster) * 100) : 0;
+  const shows = Math.max(0, scene.giftCount || 0);
+  updateText('loungeParticipate', `${drawn} / ${roster} DEMO ON STAGE`);
+  updateText('loungeShows', `${shows} DEMO SHOWS`);
+  const participateBar = document.getElementById('loungeParticipateBar');
+  const showBar = document.getElementById('loungeShowBar');
+  if (participateBar) participateBar.style.width = `${participate}%`;
+  if (showBar) showBar.style.width = `${Math.min(100, shows * 12)}%`;
+  const rank = scene.current?.who || (scene.focusLabel?.includes('THE FLOOR IS YOURS') ? 'FLOOR OPEN' : label);
+  updateText('loungeRank', String(rank).slice(0, 18));
+  updateText('loungeGift', giftFocus ? `${scene.current.label || 'GIFT'} · ไม่มีราคา` : 'ไม่มีราคา');
+  updateText('loungeAction', scene.current?.label || 'รอ Studio');
+  updateText('loungeTicker', scene.subtitle || 'DEMO');
+  const card = document.getElementById('giftFeature');
+  if (card) card.hidden = !giftFocus;
+  if (!giftFocus) return;
+  updateText('giftName', scene.current.who || 'DEMO');
+  updateText('giftLabel', scene.current.label || 'GIFT');
+  const paint = document.getElementById('giftHead')?.getContext('2d');
+  const portrait = portraitFor(scene.current.who || 'DEMO');
+  if (paint && portrait) paint.drawImage(portrait, 0, 0, 184, 184);
+}
+
 function drawScene(time) {
   const scaleX = canvas.width / 1080;
   const scaleY = canvas.height / 1920;
   ctx.setTransform(scaleX, 0, 0, scaleY, 0, 0);
   const label = heroLabel();
   club.setProfileBadge(portraitFor(label));
-  updateText('spotlightTag', spotlightText());
+  club.setPortraitResolver(portraitFor);
+  const drawStart = performance.now();
   club.draw(ctx, scene, time);
-  ctx.textAlign = 'center';
-  ctx.font = '700 28px system-ui';
-  const shown = [...label].length > 16 ? `${[...label].slice(0, 14).join('')}…` : label;
-  const width = Math.min(360, ctx.measureText(shown).width + 28);
-  ctx.fillStyle = '#120c1eeb';
-  ctx.beginPath();
-  ctx.roundRect(540 - width / 2, 1572, width, 36, 18);
-  ctx.fill();
-  ctx.fillStyle = '#fff6e4';
-  ctx.fillText(shown, 540, 1598);
-  if (scene.current?.demo) {
-    ctx.font = '800 16px system-ui';
-    ctx.fillStyle = '#ff466e';
-    ctx.beginPath();
-    ctx.roundRect(498, 1616, 84, 24, 12);
-    ctx.fill();
-    ctx.fillStyle = '#fff';
-    ctx.fillText('DEMO', 540, 1633);
-  }
+  const drawOnly = performance.now() - drawStart;
+  updateText('screenActiveCount', club.getDancerCount());
+  syncCrowdNote();
+  syncChrome(label);
+  return drawOnly;
 }
 
 function measure(element) {
@@ -206,6 +256,8 @@ function measure(element) {
   };
 }
 const paintMs = [];
+const drawMs = [];
+const chromeMs = [];
 let lastFrameAt = 0;
 let frameDt = 0;
 function drawFrame(now) {
@@ -227,9 +279,24 @@ function drawFrame(now) {
   document.body.classList.toggle('show-running', scene.state === 'running');
   if (stale) updateText('gameStateLabel', 'READY TO PLAY');
   const paintStart = performance.now();
-  drawScene(scene.sceneTime);
-  paintMs.push(performance.now() - paintStart);
+  const drawOnly = drawScene(scene.sceneTime);
+  const paintEnd = performance.now();
+  paintMs.push(paintEnd - paintStart);
+  drawMs.push(drawOnly);
+  chromeMs.push(Math.max(0, paintEnd - paintStart - drawOnly));
   if (paintMs.length > 360) paintMs.shift();
+  if (drawMs.length > 360) drawMs.shift();
+  if (chromeMs.length > 360) chromeMs.shift();
+  if (globalThis.__NCC_PROFILE) {
+    const parts = readPaintParts(true);
+    const club = readClubParts(true);
+    const log = globalThis.__NCC_LOG || (globalThis.__NCC_LOG = []);
+    log.push({
+      dt: frameDt, plate: club.plate, queue: club.people, props: club.scene, kinds: club.kinds, blit: parts.blit, badge: parts.badge,
+      tint: parts.tint, shadow: parts.shadow, misses: parts.misses, hits: parts.hits, dancers: parts.dancers,
+    });
+    if (log.length > 200) log.splice(0, log.length - 200);
+  }
   requestAnimationFrame(drawFrame);
 }
 window.NO_CHILL_OVERLAY = {
@@ -247,6 +314,8 @@ window.NO_CHILL_OVERLAY = {
     canvas:{ width:canvas.width, height:canvas.height },
   }),
   setProfileBadge:(source) => club.setProfileBadge(source),
+  setCrowdLimit:(value) => club.setCrowdLimit(value),
+  setPainted:(on) => club.setPainted(on),
   getTiming:() => ({
     sceneTime:scene.sceneTime,
     state:scene.state,
@@ -256,11 +325,16 @@ window.NO_CHILL_OVERLAY = {
     worldMode:scene.worldMode,
     giftCount:scene.giftCount,
     characters:scene.characters?.length || 0,
+    dancers:club.getDancerCount(),
+    crowd:club.getCrowdStatus(),
+    party:club.getParty(),
     camera:club.getCamera(),
     motion:club.getMotion(),
     tee:club.tee.status(),
     frameDt,
     paintMs:paintMs.slice(),
+    drawMs:drawMs.slice(),
+    chromeMs:chromeMs.slice(),
     audio:broadcastAudio.ac?.state || 'none',
     bpm:broadcastAudio.bpm,
     programLocal:broadcastAudio.programLocal,

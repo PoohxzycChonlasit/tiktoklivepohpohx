@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NO CHILL CLUB · ISO ROOM</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #d4cdc2; color: #2b241e; font-family: system-ui, sans-serif; }
+    canvas { display: block; width: 100vw; height: 100vh; touch-action: none; }
+    .tools { position: fixed; right: 12px; bottom: 12px; display: flex; gap: 8px; flex-wrap: wrap; max-width: 280px; justify-content: flex-end; }
+    button { background: #2b241e; color: #f4efe6; border: 1px solid #8a6a3b; border-radius: 8px; padding: 8px 10px; font-weight: 700; }
+    a { position: fixed; left: 12px; bottom: 12px; color: #2b241e; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <canvas id="room"></canvas>
+  <a href="/studio/">Studio</a>
+  <div class="tools">
+    <button id="zoomOut" type="button">Zoom out</button>
+    <button id="zoomIn" type="button">Zoom in</button>
+    <button id="panLeft" type="button">Pan left</button>
+    <button id="panRight" type="button">Pan right</button>
+    <button id="reset" type="button">Fit corner</button>
+  </div>
+  <script type="module">
+    import { walkerAt } from '../src/iso-corner.mjs';
+    import { drawCorner, loadCornerArt } from '../src/iso-corner-draw.mjs';
+
+    const canvas = document.getElementById('room');
+    const ctx = canvas.getContext('2d');
+    const view = { zoom: 1, panX: 0, panY: 0, time: 0, last: performance.now() };
+    const paints = [];
+    let art = null;
+    loadCornerArt().then((loaded) => { art = loaded; }).catch((error) => { console.error(error); });
+
+    function resize() {
+      canvas.width = Math.max(1, window.innerWidth);
+      canvas.height = Math.max(1, window.innerHeight);
+    }
+
+    function paint(now) {
+      const dt = Math.min(0.05, (now - view.last) / 1000);
+      view.last = now;
+      view.time += dt;
+      const started = performance.now();
+      drawCorner(ctx, canvas.width, canvas.height, view.time, view, art);
+      paints.push(performance.now() - started);
+      if (paints.length > 240) paints.shift();
+      const sorted = paints.slice().sort((a, b) => a - b);
+      const pick = (p) => sorted[Math.min(sorted.length - 1, Math.floor(p * (sorted.length - 1)))] || 0;
+      const body = walkerAt(view.time);
+      window.__iso = {
+        time: view.time,
+        zoom: view.zoom,
+        panX: view.panX,
+        panY: view.panY,
+        ready: Boolean(art),
+        state: body.state,
+        gx: body.gx,
+        gy: body.gy,
+        paintN: paints.length,
+        paintP50: pick(0.5),
+        paintP95: pick(0.95),
+      };
+      window.__isoSeek = (time) => { view.time = Math.max(0, Number(time) || 0); };
+      requestAnimationFrame(paint);
+    }
+
+    document.getElementById('zoomIn').onclick = () => { view.zoom = Math.min(2.4, view.zoom * 1.2); };
+    document.getElementById('zoomOut').onclick = () => { view.zoom = Math.max(0.6, view.zoom / 1.2); };
+    document.getElementById('panLeft').onclick = () => { view.panX -= 48; };
+    document.getElementById('panRight').onclick = () => { view.panX += 48; };
+    document.getElementById('reset').onclick = () => { view.zoom = 1; view.panX = 0; view.panY = 0; };
+
+    let drag = null;
+    canvas.addEventListener('pointerdown', (event) => {
+      drag = { x: event.clientX, y: event.clientY, panX: view.panX, panY: view.panY };
+    });
+    canvas.addEventListener('pointermove', (event) => {
+      if (!drag) return;
+      view.panX = drag.panX + event.clientX - drag.x;
+      view.panY = drag.panY + event.clientY - drag.y;
+    });
+    canvas.addEventListener('pointerup', () => { drag = null; });
+
+    resize();
+    window.addEventListener('resize', resize);
+    requestAnimationFrame(paint);
+  </script>
+</body>
+</html>

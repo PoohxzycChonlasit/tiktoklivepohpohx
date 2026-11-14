@@ -45,9 +45,9 @@ export function createLoopbackPublisher({ baseUrl = '', fetchImpl = globalThis.f
     sessionId,
     get revision() { return revision; },
     get overlays() { return overlays; },
-    publish(projection, audio, audioRoute) {
+    publish(projection, audio, audioRoute, audioTargetId = null) {
       revision += 1;
-      latest = { kind: 'projection', sessionId, revision, audioRoute, audio, projection };
+      latest = { kind: 'projection', sessionId, revision, audioRoute, audioTargetId, audio, projection };
       if (sending) dirty = true;
       else void flush();
       return latest;

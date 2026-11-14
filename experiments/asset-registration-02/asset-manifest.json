@@ -1,0 +1,1527 @@
+{
+  "mission": "ASSET-REGISTRATION-02",
+  "status": "registered preview proof; not production approved",
+  "reference": "Owner-approved 01_FULL_CLUB_VISUAL_MASTER.png; the existing empty environment remains the scene master.",
+  "coordinateSystem": {
+    "canvasPx": [
+      1080,
+      1920
+    ],
+    "world": "The existing director preview's 16x16 cell grid; no new navigation simulation.",
+    "projectionSource": "experiments/full-2d-isometric-club-01/scene-geometry.mjs#project",
+    "projection": {
+      "x": "540 + (worldX - worldY) * 47",
+      "y": "640 + (worldX + worldY) * 23.5"
+    },
+    "basisPx": {
+      "worldX": [
+        47,
+        23.5
+      ],
+      "worldY": [
+        -47,
+        23.5
+      ]
+    },
+    "pixelDensity": "Existing scene asset transforms are preserved; object anchors are inverse-projected into the same director grid."
+  },
+  "objects": {
+    "bar": {
+      "sourceSizePx": [
+        1439,
+        1093
+      ],
+      "render": {
+        "referenceRect": [
+          664,
+          510,
+          440,
+          334
+        ],
+        "originScreenPx": [
+          762.083,
+          585.646
+        ],
+        "sourceScale": [
+          0.350934,
+          0.350906
+        ],
+        "groundAnchorSourcePx": [
+          150,
+          550
+        ],
+        "groundAnchorWorld": [
+          5.8725,
+          0.0273
+        ],
+        "groundAnchorScreenPx": [
+          814.723,
+          778.644
+        ]
+      },
+      "subLayers": [
+        {
+          "id": "shelves-back",
+          "file": "assets/bar-shelves.png",
+          "depth": "behind actors"
+        },
+        {
+          "id": "counter-surface",
+          "file": "assets/bar-counter-top.png",
+          "depth": "behind actors"
+        },
+        {
+          "id": "counter-front",
+          "file": "assets/bar-fascia.png",
+          "depth": "24 screen-x clips sorted by the fascia foot edge"
+        },
+        {
+          "id": "independent-stools",
+          "filePattern": "assets/bar-stool-NN.png",
+          "depth": "per-stool foot sorted",
+          "sourceSizePx": [
+            80,
+            158
+          ],
+          "instances": [
+            {
+              "id": "stool-1",
+              "file": "assets/bar-stool-01.png",
+              "sourceRectPx": [
+                119,
+                377
+              ],
+              "sourceFootPx": [
+                159,
+                535
+              ],
+              "world": [
+                5.7941,
+                -0.1183
+              ],
+              "screenPx": [
+                817.88,
+                773.38
+              ]
+            },
+            {
+              "id": "stool-2",
+              "file": "assets/bar-stool-02.png",
+              "sourceRectPx": [
+                201,
+                434
+              ],
+              "sourceFootPx": [
+                241,
+                592
+              ],
+              "world": [
+                6.5258,
+                0.0011
+              ],
+              "screenPx": [
+                846.66,
+                793.38
+              ]
+            },
+            {
+              "id": "stool-3",
+              "file": "assets/bar-stool-03.png",
+              "sourceRectPx": [
+                298,
+                488
+              ],
+              "sourceFootPx": [
+                338,
+                646
+              ],
+              "world": [
+                7.2911,
+                0.0422
+              ],
+              "screenPx": [
+                880.7,
+                812.33
+              ]
+            },
+            {
+              "id": "stool-4",
+              "file": "assets/bar-stool-04.png",
+              "sourceRectPx": [
+                398,
+                542
+              ],
+              "sourceFootPx": [
+                438,
+                700
+              ],
+              "world": [
+                8.0676,
+                0.072
+              ],
+              "screenPx": [
+                915.79,
+                831.28
+              ]
+            },
+            {
+              "id": "stool-5",
+              "file": "assets/bar-stool-05.png",
+              "sourceRectPx": [
+                500,
+                597
+              ],
+              "sourceFootPx": [
+                540,
+                755
+              ],
+              "world": [
+                8.859,
+                0.1018
+              ],
+              "screenPx": [
+                951.59,
+                850.58
+              ]
+            },
+            {
+              "id": "stool-6",
+              "file": "assets/bar-stool-06.png",
+              "sourceRectPx": [
+                607,
+                652
+              ],
+              "sourceFootPx": [
+                647,
+                810
+              ],
+              "world": [
+                9.6691,
+                0.113
+              ],
+              "screenPx": [
+                989.14,
+                869.88
+              ]
+            },
+            {
+              "id": "stool-7",
+              "file": "assets/bar-stool-07.png",
+              "sourceRectPx": [
+                716,
+                707
+              ],
+              "sourceFootPx": [
+                756,
+                865
+              ],
+              "world": [
+                10.4867,
+                0.1167
+              ],
+              "screenPx": [
+                1027.39,
+                889.18
+              ]
+            },
+            {
+              "id": "stool-8",
+              "file": "assets/bar-stool-08.png",
+              "sourceRectPx": [
+                829,
+                762
+              ],
+              "sourceFootPx": [
+                869,
+                920
+              ],
+              "world": [
+                11.3192,
+                0.1055
+              ],
+              "screenPx": [
+                1067.04,
+                908.48
+              ]
+            },
+            {
+              "id": "stool-9",
+              "file": "assets/bar-stool-09.png",
+              "sourceRectPx": [
+                951,
+                818
+              ],
+              "sourceFootPx": [
+                991,
+                976
+              ],
+              "world": [
+                12.1928,
+                0.0681
+              ],
+              "screenPx": [
+                1109.86,
+                928.13
+              ]
+            },
+            {
+              "id": "stool-10",
+              "file": "assets/bar-stool-10.png",
+              "sourceRectPx": [
+                1087,
+                877
+              ],
+              "sourceFootPx": [
+                1127,
+                1035
+              ],
+              "world": [
+                13.141,
+                0.0009
+              ],
+              "screenPx": [
+                1157.59,
+                948.83
+              ]
+            }
+          ]
+        }
+      ],
+      "interactionAnchor": {
+        "purpose": "service edge",
+        "world": [
+          12.5,
+          0.5
+        ],
+        "sourcePx": [
+          974.3,
+          1025.5
+        ],
+        "screenPx": [
+          1104.0,
+          945.5
+        ]
+      },
+      "approach": {
+        "world": [
+          12,
+          3
+        ],
+        "screenPx": [
+          963,
+          992.5
+        ],
+        "distanceToFootprintWorldUnits": 2.7523
+      },
+      "collision": {
+        "type": "registered fascia-foot centerline with 0.48-world-unit half-width",
+        "centerlineWorld": [
+          [
+            5.7661,
+            -0.0754
+          ],
+          [
+            6.1543,
+            -0.1351
+          ],
+          [
+            6.6844,
+            -0.053
+          ],
+          [
+            7.3041,
+            0.1187
+          ],
+          [
+            7.5431,
+            -0.0904
+          ],
+          [
+            8.1553,
+            0.0739
+          ],
+          [
+            8.3942,
+            -0.1352
+          ],
+          [
+            8.999,
+            0.0216
+          ],
+          [
+            9.6561,
+            0.2306
+          ],
+          [
+            9.8875,
+            0.0141
+          ],
+          [
+            10.5296,
+            0.2082
+          ],
+          [
+            11.0224,
+            0.2529
+          ],
+          [
+            11.4256,
+            0.2081
+          ],
+          [
+            11.6496,
+            -0.0159
+          ],
+          [
+            12.3888,
+            0.2753
+          ],
+          [
+            12.6053,
+            0.0438
+          ],
+          [
+            13.113,
+            0.1035
+          ],
+          [
+            13.3519,
+            -0.1055
+          ],
+          [
+            13.5013,
+            -0.4042
+          ],
+          [
+            13.6805,
+            -0.673
+          ],
+          [
+            13.785,
+            -1.0164
+          ]
+        ],
+        "directorBlockedCells": [
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 8,
+            "y": 0
+          },
+          {
+            "x": 9,
+            "y": 0
+          },
+          {
+            "x": 10,
+            "y": 0
+          },
+          {
+            "x": 11,
+            "y": 0
+          },
+          {
+            "x": 12,
+            "y": 0
+          },
+          {
+            "x": 13,
+            "y": 0
+          }
+        ]
+      },
+      "directorLayout": {
+        "width": 16,
+        "height": 16,
+        "approach": {
+          "x": 12,
+          "y": 3
+        },
+        "blocked": [
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 8,
+            "y": 0
+          },
+          {
+            "x": 9,
+            "y": 0
+          },
+          {
+            "x": 10,
+            "y": 0
+          },
+          {
+            "x": 11,
+            "y": 0
+          },
+          {
+            "x": 12,
+            "y": 0
+          },
+          {
+            "x": 13,
+            "y": 0
+          }
+        ],
+        "speed": 3,
+        "interactionSeconds": 2
+      },
+      "fasciaDepthBands": [
+        {
+          "id": 2,
+          "sourceX": [
+            120,
+            180
+          ],
+          "depthScreenY": 773.732,
+          "edgeSourcePx": [
+            149.5,
+            536
+          ]
+        },
+        {
+          "id": 3,
+          "sourceX": [
+            180,
+            240
+          ],
+          "depthScreenY": 781.452,
+          "edgeSourcePx": [
+            209.5,
+            558
+          ]
+        },
+        {
+          "id": 4,
+          "sourceX": [
+            240,
+            300
+          ],
+          "depthScreenY": 795.839,
+          "edgeSourcePx": [
+            269.5,
+            599
+          ]
+        },
+        {
+          "id": 5,
+          "sourceX": [
+            300,
+            360
+          ],
+          "depthScreenY": 814.437,
+          "edgeSourcePx": [
+            329.5,
+            652
+          ]
+        },
+        {
+          "id": 6,
+          "sourceX": [
+            360,
+            420
+          ],
+          "depthScreenY": 815.139,
+          "edgeSourcePx": [
+            389.5,
+            654
+          ]
+        },
+        {
+          "id": 7,
+          "sourceX": [
+            420,
+            480
+          ],
+          "depthScreenY": 833.386,
+          "edgeSourcePx": [
+            449.5,
+            706
+          ]
+        },
+        {
+          "id": 8,
+          "sourceX": [
+            480,
+            540
+          ],
+          "depthScreenY": 834.088,
+          "edgeSourcePx": [
+            509.5,
+            708
+          ]
+        },
+        {
+          "id": 9,
+          "sourceX": [
+            540,
+            600
+          ],
+          "depthScreenY": 851.984,
+          "edgeSourcePx": [
+            569.5,
+            759
+          ]
+        },
+        {
+          "id": 10,
+          "sourceX": [
+            600,
+            660
+          ],
+          "depthScreenY": 872.336,
+          "edgeSourcePx": [
+            629.5,
+            817
+          ]
+        },
+        {
+          "id": 11,
+          "sourceX": [
+            660,
+            720
+          ],
+          "depthScreenY": 872.687,
+          "edgeSourcePx": [
+            689.5,
+            818
+          ]
+        },
+        {
+          "id": 12,
+          "sourceX": [
+            720,
+            780
+          ],
+          "depthScreenY": 892.338,
+          "edgeSourcePx": [
+            749.5,
+            874
+          ]
+        },
+        {
+          "id": 13,
+          "sourceX": [
+            780,
+            840
+          ],
+          "depthScreenY": 904.971,
+          "edgeSourcePx": [
+            809.5,
+            910
+          ]
+        },
+        {
+          "id": 14,
+          "sourceX": [
+            840,
+            900
+          ],
+          "depthScreenY": 913.392,
+          "edgeSourcePx": [
+            869.5,
+            934
+          ]
+        },
+        {
+          "id": 15,
+          "sourceX": [
+            900,
+            960
+          ],
+          "depthScreenY": 913.392,
+          "edgeSourcePx": [
+            929.5,
+            934
+          ]
+        },
+        {
+          "id": 16,
+          "sourceX": [
+            960,
+            1020
+          ],
+          "depthScreenY": 937.605,
+          "edgeSourcePx": [
+            989.5,
+            1003
+          ]
+        },
+        {
+          "id": 17,
+          "sourceX": [
+            1020,
+            1080
+          ],
+          "depthScreenY": 937.254,
+          "edgeSourcePx": [
+            1049.5,
+            1002
+          ]
+        },
+        {
+          "id": 18,
+          "sourceX": [
+            1080,
+            1140
+          ],
+          "depthScreenY": 950.589,
+          "edgeSourcePx": [
+            1109.5,
+            1040
+          ]
+        },
+        {
+          "id": 19,
+          "sourceX": [
+            1140,
+            1200
+          ],
+          "depthScreenY": 951.29,
+          "edgeSourcePx": [
+            1169.5,
+            1042
+          ]
+        },
+        {
+          "id": 20,
+          "sourceX": [
+            1200,
+            1260
+          ],
+          "depthScreenY": 947.781,
+          "edgeSourcePx": [
+            1229.5,
+            1032
+          ]
+        },
+        {
+          "id": 21,
+          "sourceX": [
+            1260,
+            1320
+          ],
+          "depthScreenY": 945.676,
+          "edgeSourcePx": [
+            1289.5,
+            1026
+          ]
+        },
+        {
+          "id": 22,
+          "sourceX": [
+            1320,
+            1380
+          ],
+          "depthScreenY": 940.061,
+          "edgeSourcePx": [
+            1349.5,
+            1010
+          ]
+        }
+      ],
+      "counterSurfaceDepthBands": [
+        {
+          "id": 2,
+          "sourceX": [
+            120,
+            180
+          ],
+          "depthScreenY": 700.041,
+          "edgeSourcePx": [
+            149.5,
+            326
+          ]
+        },
+        {
+          "id": 3,
+          "sourceX": [
+            180,
+            240
+          ],
+          "depthScreenY": 712.323,
+          "edgeSourcePx": [
+            209.5,
+            361
+          ]
+        },
+        {
+          "id": 4,
+          "sourceX": [
+            240,
+            300
+          ],
+          "depthScreenY": 724.956,
+          "edgeSourcePx": [
+            269.5,
+            397
+          ]
+        },
+        {
+          "id": 5,
+          "sourceX": [
+            300,
+            360
+          ],
+          "depthScreenY": 733.728,
+          "edgeSourcePx": [
+            329.5,
+            422
+          ]
+        },
+        {
+          "id": 6,
+          "sourceX": [
+            360,
+            420
+          ],
+          "depthScreenY": 743.554,
+          "edgeSourcePx": [
+            389.5,
+            450
+          ]
+        },
+        {
+          "id": 7,
+          "sourceX": [
+            420,
+            480
+          ],
+          "depthScreenY": 756.186,
+          "edgeSourcePx": [
+            449.5,
+            486
+          ]
+        },
+        {
+          "id": 8,
+          "sourceX": [
+            480,
+            540
+          ],
+          "depthScreenY": 765.661,
+          "edgeSourcePx": [
+            509.5,
+            513
+          ]
+        },
+        {
+          "id": 9,
+          "sourceX": [
+            540,
+            600
+          ],
+          "depthScreenY": 776.188,
+          "edgeSourcePx": [
+            569.5,
+            543
+          ]
+        },
+        {
+          "id": 10,
+          "sourceX": [
+            600,
+            660
+          ],
+          "depthScreenY": 786.364,
+          "edgeSourcePx": [
+            629.5,
+            572
+          ]
+        },
+        {
+          "id": 11,
+          "sourceX": [
+            660,
+            720
+          ],
+          "depthScreenY": 796.541,
+          "edgeSourcePx": [
+            689.5,
+            601
+          ]
+        },
+        {
+          "id": 12,
+          "sourceX": [
+            720,
+            780
+          ],
+          "depthScreenY": 805.313,
+          "edgeSourcePx": [
+            749.5,
+            626
+          ]
+        },
+        {
+          "id": 13,
+          "sourceX": [
+            780,
+            840
+          ],
+          "depthScreenY": 815.841,
+          "edgeSourcePx": [
+            809.5,
+            656
+          ]
+        },
+        {
+          "id": 14,
+          "sourceX": [
+            840,
+            900
+          ],
+          "depthScreenY": 826.368,
+          "edgeSourcePx": [
+            869.5,
+            686
+          ]
+        },
+        {
+          "id": 15,
+          "sourceX": [
+            900,
+            960
+          ],
+          "depthScreenY": 835.842,
+          "edgeSourcePx": [
+            929.5,
+            713
+          ]
+        },
+        {
+          "id": 16,
+          "sourceX": [
+            960,
+            1020
+          ],
+          "depthScreenY": 846.72,
+          "edgeSourcePx": [
+            989.5,
+            744
+          ]
+        },
+        {
+          "id": 17,
+          "sourceX": [
+            1020,
+            1080
+          ],
+          "depthScreenY": 857.598,
+          "edgeSourcePx": [
+            1049.5,
+            775
+          ]
+        },
+        {
+          "id": 18,
+          "sourceX": [
+            1080,
+            1140
+          ],
+          "depthScreenY": 860.406,
+          "edgeSourcePx": [
+            1109.5,
+            783
+          ]
+        },
+        {
+          "id": 19,
+          "sourceX": [
+            1140,
+            1200
+          ],
+          "depthScreenY": 862.862,
+          "edgeSourcePx": [
+            1169.5,
+            790
+          ]
+        },
+        {
+          "id": 20,
+          "sourceX": [
+            1200,
+            1260
+          ],
+          "depthScreenY": 863.213,
+          "edgeSourcePx": [
+            1229.5,
+            791
+          ]
+        },
+        {
+          "id": 21,
+          "sourceX": [
+            1260,
+            1320
+          ],
+          "depthScreenY": 861.107,
+          "edgeSourcePx": [
+            1289.5,
+            785
+          ]
+        },
+        {
+          "id": 22,
+          "sourceX": [
+            1320,
+            1380
+          ],
+          "depthScreenY": 850.58,
+          "edgeSourcePx": [
+            1349.5,
+            755
+          ]
+        }
+      ]
+    },
+    "vipSofa": {
+      "sourceSizePx": [
+        300,
+        230
+      ],
+      "sourceCropInVipLayerPx": [
+        0,
+        510,
+        300,
+        740
+      ],
+      "renderOriginReferencePx": [
+        0,
+        510
+      ],
+      "seatAnchor": {
+        "world": [
+          0,
+          7
+        ],
+        "sourceLocalPx": [
+          184,
+          191
+        ],
+        "screenPx": [
+          211,
+          804.5
+        ]
+      },
+      "approach": {
+        "world": [
+          3,
+          7
+        ],
+        "screenPx": [
+          352,
+          875.0
+        ]
+      },
+      "collision": {
+        "type": "hand-traced seat-body footprint from the original isolated lounge silhouette",
+        "polygonLocalSourcePx": [
+          [
+            20,
+            134
+          ],
+          [
+            28,
+            122
+          ],
+          [
+            47,
+            112
+          ],
+          [
+            82,
+            109
+          ],
+          [
+            117,
+            113
+          ],
+          [
+            148,
+            122
+          ],
+          [
+            172,
+            138
+          ],
+          [
+            184,
+            159
+          ],
+          [
+            184,
+            187
+          ],
+          [
+            188,
+            193
+          ],
+          [
+            169,
+            207
+          ],
+          [
+            148,
+            221
+          ],
+          [
+            122,
+            230
+          ],
+          [
+            88,
+            230
+          ],
+          [
+            58,
+            221
+          ],
+          [
+            37,
+            205
+          ],
+          [
+            25,
+            185
+          ],
+          [
+            19,
+            163
+          ]
+        ],
+        "polygonWorld": [
+          [
+            -3.383,
+            7.618
+          ],
+          [
+            -3.5785,
+            7.2271
+          ],
+          [
+            -3.5909,
+            6.7508
+          ],
+          [
+            -3.2368,
+            6.2502
+          ],
+          [
+            -2.7117,
+            5.9205
+          ],
+          [
+            -2.1133,
+            5.7619
+          ],
+          [
+            -1.4294,
+            5.8598
+          ],
+          [
+            -0.7698,
+            6.2264
+          ],
+          [
+            -0.0857,
+            6.9105
+          ],
+          [
+            0.1097,
+            7.0082
+          ],
+          [
+            0.2198,
+            7.5823
+          ],
+          [
+            0.3055,
+            8.1807
+          ],
+          [
+            0.2079,
+            8.7181
+          ],
+          [
+            -0.2072,
+            9.1332
+          ],
+          [
+            -0.7934,
+            9.2796
+          ],
+          [
+            -1.4407,
+            9.1451
+          ],
+          [
+            -2.0759,
+            8.803
+          ],
+          [
+            -2.6867,
+            8.3387
+          ]
+        ]
+      },
+      "subLayers": [
+        {
+          "id": "sofa-seat-back",
+          "file": "assets/vip-sofa-back-seat.png",
+          "depth": "behind seated pose"
+        },
+        {
+          "id": "sofa-foreground-occluder",
+          "file": "assets/vip-sofa-foreground-occluder.png",
+          "depth": "behind seated pose except source rows 198–229, which occlude the lower sofa edge"
+        }
+      ],
+      "seatedPose": {
+        "foregroundOcclusionStartSourceY": 198,
+      "cushionContactSourcePx": [
+        207,
+        126
+      ],
+      "cushionContactRole": "viewer hip contact on the registered inner-right sofa cushion",
+        "viewerBody": {
+          "source": "existing body-sheet-bar-v2.png frame 4",
+          "sourceRectPx": [
+            1448,
+            0,
+            362,
+            724
+          ],
+        "hipAnchorPx": [
+          145,
+          470
+        ],
+        "footAnchorPx": [
+          276,
+          550
+          ],
+          "neckAnchorPx": [
+          113,
+          304
+          ]
+        },
+        "autonomousNpcManifest": "../full-environment-asset-rebuild-01/assets/npc-art-correction-01/sofa-pose-manifest.json"
+      },
+      "smartObject": {
+        "id": "vip-sofa",
+        "kind": "seat",
+        "capacity": 1,
+        "entryAnchor": {
+          "world": [
+            1,
+            7
+          ]
+        },
+        "resumeAnchor": {
+          "world": [
+            0,
+            3
+          ]
+        },
+        "autonomousResumeAnchor": {
+          "world": [
+            6,
+            8
+          ]
+        },
+        "sitSeconds": [
+          4,
+          6
+        ],
+        "standSeconds": 0.6,
+        "navigationTimeoutSeconds": 30
+      }
+    }
+  },
+  "alphaAudit": {
+    "bar-counter-top.png": {
+      "size": [
+        1439,
+        1093
+      ],
+      "alphaZeroPixels": 1426225,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 146585,
+      "opaquePixels": 17,
+      "nonzeroBounds": [
+        147,
+        197,
+        1360,
+        792
+      ]
+    },
+    "bar-fascia.png": {
+      "size": [
+        1439,
+        1093
+      ],
+      "alphaZeroPixels": 1377579,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 195004,
+      "opaquePixels": 244,
+      "nonzeroBounds": [
+        138,
+        293,
+        1373,
+        1043
+      ]
+    },
+    "bar-shelves.png": {
+      "size": [
+        1439,
+        1093
+      ],
+      "alphaZeroPixels": 1205400,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 367361,
+      "opaquePixels": 66,
+      "nonzeroBounds": [
+        116,
+        15,
+        1279,
+        1066
+      ]
+    },
+    "bar-stool-01.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4256,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8378,
+      "opaquePixels": 6,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-02.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4220,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8409,
+      "opaquePixels": 11,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-03.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4193,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8433,
+      "opaquePixels": 14,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-04.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4151,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8488,
+      "opaquePixels": 1,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-05.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4118,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8515,
+      "opaquePixels": 7,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-06.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4168,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8469,
+      "opaquePixels": 3,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-07.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4100,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8540,
+      "opaquePixels": 0,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-08.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4168,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8472,
+      "opaquePixels": 0,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-09.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4480,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8135,
+      "opaquePixels": 25,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "bar-stool-10.png": {
+      "size": [
+        80,
+        158
+      ],
+      "alphaZeroPixels": 4368,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8255,
+      "opaquePixels": 17,
+      "nonzeroBounds": [
+        0,
+        0,
+        80,
+        158
+      ]
+    },
+    "vip-layer-registered-base.png": {
+      "size": [
+        941,
+        1671
+      ],
+      "alphaZeroPixels": 1460917,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 111459,
+      "opaquePixels": 35,
+      "nonzeroBounds": [
+        0,
+        740,
+        374,
+        1268
+      ]
+    },
+    "vip-sofa-back-seat.png": {
+      "size": [
+        300,
+        230
+      ],
+      "alphaZeroPixels": 38224,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 30743,
+      "opaquePixels": 33,
+      "nonzeroBounds": [
+        0,
+        17,
+        289,
+        230
+      ]
+    },
+    "vip-sofa-foreground-occluder.png": {
+      "size": [
+        300,
+        230
+      ],
+      "alphaZeroPixels": 60586,
+      "alphaOnePixels": 0,
+      "alphaTwoTo254Pixels": 8414,
+      "opaquePixels": 0,
+      "nonzeroBounds": [
+        27,
+        135,
+        196,
+        230
+      ]
+    }
+  },
+  "sourceComparisons": {
+    "barGroupedVsSeparated": {
+      "changedVisiblePixels": 0,
+      "changedAlphaPixels": 0,
+      "transparentRgbOnlyBytes": 7475,
+      "sofaDepthSplitChangedChannelBytes": 0
+    }
+  },
+  "knownLimits": [
+    "The source bar is partitioned with semantic alpha masks from the prior separated layers; each masked layer retains original source pixels and still requires owner visual approval.",
+    "The sofa collision outline is a hand-traced footprint around a raster object, not per-pixel dynamic physics.",
+    "The sofa pose is an explicitly read-only rendering fixture; VIP seat reservation/gameplay is not implemented.",
+    "Owner approval of the actual browser render is still required before production use."
+  ]
+}

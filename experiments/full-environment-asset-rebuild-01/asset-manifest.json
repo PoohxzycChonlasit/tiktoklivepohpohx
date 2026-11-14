@@ -1,0 +1,17 @@
+{
+  "mission": "FULL-ENVIRONMENT-ASSET-REBUILD-01",
+  "status": "candidate; not visually accepted or production ready",
+  "reference": "owner-approved 01_FULL_CLUB_VISUAL_MASTER.png (2026-11-14)",
+  "canvas": {"referenceWidth": 941, "referenceHeight": 1672, "targetAspect": "9:16", "coordinates": "reference pixels; world coordinates not yet calibrated"},
+  "assets": [
+    {"id":"empty-source", "file":"assets/empty-source.png", "pixels":[941,1672], "role":"edited empty composition source; not drawn by runtime", "layer":"source", "alpha":false, "provenance":"built-in image generator edit of owner-approved reference; 2026-11-14", "editable":"flattened raster only", "anchor":[0,0]},
+    {"id":"shell-floor", "file":"assets/shell-floor.png", "pixels":[941,1671], "role":"intermediate reconstructed connected shell and floor; not drawn by runtime", "layer":"source", "alpha":false, "provenance":"built-in image generator edit of empty-source; 2026-11-14", "editable":"flattened raster only", "anchor":[0,0]},
+    {"id":"floor", "file":"assets/floor-base.png", "pixels":[941,1671], "role":"continuous dance floor and underlying dark background", "layer":"background", "alpha":false, "provenance":"built-in image generator edit of shell-floor; 2026-11-14", "editable":"flattened raster only", "anchor":[0,0], "occlusion":"painted light reflections and inlay are baked into floor"},
+    {"id":"architecture", "file":"assets/architecture-layer.png", "pixels":[941,1670], "role":"connected DJ stage and balcony wings", "layer":"architecture", "alpha":true, "provenance":"built-in image generator extraction from shell-floor; 2026-11-14", "editable":"flattened raster only", "anchor":[0,0], "occlusion":"balcony rails are not yet independently split"},
+    {"id":"vip", "file":"assets/vip-layer.png", "pixels":[941,1671], "role":"three left lounge areas and VIP sign", "layer":"furniture", "alpha":true, "provenance":"built-in image generator extraction from empty-source; 2026-11-14", "editable":"flattened multi-object raster only", "anchor":[0,0], "occlusion":"not split per sofa or front/back"},
+    {"id":"bar", "file":"assets/continuous-bar.png", "pixels":[1439,1093], "role":"single long bar, shelves and stools", "layer":"furniture", "alpha":true, "provenance":"built-in image generator reconstruction from owner master; 2026-11-14", "editable":"flattened raster only", "anchor":[664,510], "renderSize":[440,334], "occlusion":"counter/shelves/stools not independently split"},
+    {"id":"vegetation", "file":"assets/vegetation-layer.png", "pixels":[941,1671], "role":"stage, balcony and side palms", "layer":"decor", "alpha":true, "provenance":"built-in image generator extraction from empty-source; 2026-11-14", "editable":"flattened multi-plant raster only", "anchor":[0,0], "occlusion":"independent plant and front/back splits are pending"},
+    {"id":"entrance", "file":"assets/entrance-foreground.png", "pixels":[941,1672], "role":"connected entrance facade, vegetation and carpet", "layer":"foreground", "alpha":true, "provenance":"built-in image generator extraction from empty-source; 2026-11-14", "editable":"flattened raster only", "anchor":[0,0], "occlusion":"foreground rendered after furniture; split still needed for dynamic actors"}
+  ],
+  "limits": ["Screen anchors are visual estimates, not calibrated 2:1 world coordinates.", "No walkability map, correct actor occlusion validation, or real actor interaction is claimed.", "All images are raster sources; no layered editable master was generated."]
+}

@@ -1,0 +1,27 @@
+{
+  "projection": "2:1",
+  "unitPx": 32,
+  "method": "painted-isometric",
+  "author": "NO CHILL CLUB painted sprites from the Method A lineup",
+  "assets": [
+    {"id": "sofa", "file": "sofa.png", "width": 212, "height": 176, "anchorX": 64.49, "anchorY": 174.00, "pixelScale": 0.58},
+    {"id": "sofa-back", "file": "sofa-back.png", "width": 212, "height": 176, "anchorX": 64.49, "anchorY": 174.00, "pixelScale": 0.58},
+    {"id": "sofa-base", "file": "sofa-base.png", "width": 212, "height": 176, "anchorX": 64.49, "anchorY": 174.00, "pixelScale": 0.58},
+    {"id": "sofa-front", "file": "sofa-front.png", "width": 212, "height": 176, "anchorX": 64.49, "anchorY": 174.00, "pixelScale": 0.58},
+    {"id": "chair", "file": "chair.png", "width": 86, "height": 144, "anchorX": 45.05, "anchorY": 142.00, "pixelScale": 0.58},
+    {"id": "table", "file": "table.png", "width": 118, "height": 132, "anchorX": 66.57, "anchorY": 131.00, "pixelScale": 0.58},
+    {"id": "avatar-stand", "file": "avatar-stand.png", "width": 45, "height": 132, "anchorX": 23.70, "anchorY": 130.00, "pixelScale": 0.58},
+    {"id": "avatar-walk", "file": "avatar-walk.png", "width": 45, "height": 132, "anchorX": 23.70, "anchorY": 130.00, "pixelScale": 0.58},
+    {"id": "avatar-sit", "file": "avatar-sit.png", "width": 58, "height": 114, "anchorX": 24.99, "anchorY": 113.00, "pixelScale": 0.58},
+    {"id": "shell", "file": "shell.png", "width": 331, "height": 335, "anchorX": 167.31, "anchorY": 332.00, "pixelScale": 1.00},
+    {"id": "shadow", "file": "shadow.png", "width": 180, "height": 64, "anchorX": 90.00, "anchorY": 35.20, "pixelScale": 1.00},
+    {"id": "floor-light", "file": "floor-light.png", "width": 65, "height": 33, "anchorX": 32.00, "anchorY": 0.00, "pixelScale": 1.00},
+    {"id": "floor-dark", "file": "floor-dark.png", "width": 65, "height": 33, "anchorX": 32.00, "anchorY": 0.00, "pixelScale": 1.00},
+    {"id": "wall-right", "file": "wall-right.png", "width": 40, "height": 118, "anchorX": 2.00, "anchorY": 96.00, "pixelScale": 1.00},
+    {"id": "wall-left", "file": "wall-left.png", "width": 40, "height": 118, "anchorX": 37.00, "anchorY": 96.00, "pixelScale": 1.00},
+    {"id": "wall-corner", "file": "wall-corner.png", "width": 16, "height": 102, "anchorX": 8.00, "anchorY": 96.00, "pixelScale": 1.00},
+    {"id": "trim-right", "file": "trim-right.png", "width": 40, "height": 118, "anchorX": 2.00, "anchorY": 96.00, "pixelScale": 1.00},
+    {"id": "trim-left", "file": "trim-left.png", "width": 40, "height": 118, "anchorX": 37.00, "anchorY": 96.00, "pixelScale": 1.00},
+    {"id": "trim-corner", "file": "trim-corner.png", "width": 16, "height": 102, "anchorX": 8.00, "anchorY": 96.00, "pixelScale": 1.00}
+  ]
+}

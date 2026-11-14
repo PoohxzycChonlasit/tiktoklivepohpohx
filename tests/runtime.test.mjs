@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { AudioDirector } from '../public/src/audio-director.mjs';
 import { normalizeLiveEvent } from '../public/src/event-normalizer.mjs';
 import { MockEventSource } from '../public/src/mock-event-source.mjs';
-import { selectProgramOutput } from '../public/src/audio-routing.mjs';
+import { selectProgramOverlayId, selectProgramOutput } from '../public/src/audio-routing.mjs';
 import { createSnapshotApplier } from '../public/src/snapshot-apply.mjs';
 import { GAME_RULES, MAX_CHARACTERS, MAX_PENDING_EVENTS, QUEUE_POLICY, WorldDirector, characterCount, spotlightIds } from '../public/src/world-director.mjs';
 
@@ -170,6 +170,8 @@ function mockGift(id) {
 
 test('accepted gifts are acknowledged in order and are never the overflow victim', () => {
   assert.equal(QUEUE_POLICY.capacity, 80);
+  assert.match(QUEUE_POLICY.deduplication, /queue-full events may retry/);
+  assert.match(QUEUE_POLICY.acknowledgment, /dequeue reports playback-started/);
   assert.match(QUEUE_POLICY.overflow, /accepted gift/);
   assert.match(QUEUE_POLICY.displacement, /non-gift/);
   const director = new WorldDirector({ random:() => 0.2 });
@@ -203,6 +205,24 @@ test('accepted gifts are acknowledged in order and are never the overflow victim
   assert.equal(director.project().stats.cancelledGifts, pending);
 });
 
+test('a queue-full Gift can retry with its same event ID after capacity frees', () => {
+  const director = new WorldDirector({ random:() => 0.2 });
+  director.start();
+  for (let id = 1; id <= MAX_PENDING_EVENTS; id += 1) {
+    assert.equal(director.ingest(mockGift(id)).accepted, true);
+  }
+  const retryEvent = { ...mockGift(81), eventId:'gift-retry' };
+  const refused = director.ingest(retryEvent);
+  assert.equal(refused.accepted, false);
+  assert.equal(refused.reason, 'queue-full');
+  director.advance(0.1);
+  const retried = director.ingest(retryEvent);
+  assert.equal(retried.accepted, true);
+  assert.equal(retried.eventId, 'gift-retry');
+  assert.equal(director.queueSnapshot().filter((item) => item.eventId === 'gift-retry').length, 1);
+  assert.equal(director.giftCount, MAX_PENDING_EVENTS + 1);
+});
+
 test('overlay snapshots replace state and do not replay gift counts or speech', () => {
   const applier = createSnapshotApplier();
   const base = {
@@ -228,6 +248,16 @@ test('overlay snapshots replace state and do not replay gift counts or speech', 
     projection:{ ...base, giftCount:5, cue:{ id:8, text:'next', urgent:true } },
   });
   assert.equal(sameLine.speak, false);
+  const consoleCue = applier.apply({
+    kind:'projection', sessionId:'session-1', revision:7, audioRoute:'console',
+    projection:{ ...base, giftCount:5, cue:{ id:9, text:'route handoff', urgent:true } },
+  });
+  assert.equal(consoleCue.speak, false);
+  const handedOff = applier.apply({
+    kind:'projection', sessionId:'session-1', revision:8, audioRoute:'overlay',
+    projection:{ ...base, giftCount:5, cue:{ id:9, text:'route handoff', urgent:true } },
+  });
+  assert.equal(handedOff.speak, false);
   const restarted = createSnapshotApplier();
   const standby = restarted.apply({
     kind:'projection', sessionId:'session-1', revision:1, audioRoute:'overlay',
@@ -238,9 +268,16 @@ test('overlay snapshots replace state and do not replay gift counts or speech', 
     kind:'projection', sessionId:'session-1', revision:2, audioRoute:'overlay', projection:base,
   });
   assert.equal(started.speak, true);
-  assert.equal(selectProgramOutput([{ audioUnlocked:false, ageMs:100 }]), 'console');
-  assert.equal(selectProgramOutput([{ audioUnlocked:true, ageMs:1000 }]), 'overlay');
-  assert.equal(selectProgramOutput([{ audioUnlocked:true, ageMs:4000 }]), 'console');
+  assert.equal(selectProgramOutput([{ id:'overlay-1', audioUnlocked:false, ageMs:100 }]), 'console');
+  assert.equal(selectProgramOutput([{ id:'overlay-1', audioUnlocked:true, ageMs:1000 }]), 'overlay');
+  assert.equal(selectProgramOverlayId([{ id:'overlay-1', audioUnlocked:true, ageMs:1000 }]), 'overlay-1');
+  assert.equal(selectProgramOutput([{ id:'overlay-1', audioUnlocked:true, ageMs:4000 }]), 'console');
+  const duplicateOutputs = [
+    { id:'overlay-1', audioUnlocked:true, ageMs:100 },
+    { id:'overlay-2', audioUnlocked:true, ageMs:200 },
+  ];
+  assert.equal(selectProgramOutput(duplicateOutputs), 'console');
+  assert.equal(selectProgramOverlayId(duplicateOutputs), null);
 });
 
 test('DJ speech stays on the selected program output and the same cue plays once', () => {
@@ -279,7 +316,9 @@ test('public overlay has only stage elements; transport and audio controls live 
     readFile(new URL('../public/styles.css', import.meta.url), 'utf8'),
   ]);
   assert.match(stage, /createLoopbackSubscriber/);
+  assert.match(stage, /envelope\.audioTargetId !== subscriber\.id/);
   assert.match(consoleApp, /createLoopbackPublisher/);
+  assert.match(consoleApp, /selectProgramOverlayId/);
   assert.match(css, /\.overlay-page \.overlay-frame\{width:min\(100vw,calc\(100vh \* 9 \/ 16\)\);height:min\(100vh,calc\(100vw \* 16 \/ 9\)\);max-width:none/);
   assert.match(css, /--broadcast-scale/);
   const publicProjection = new WorldDirector().projectStage();

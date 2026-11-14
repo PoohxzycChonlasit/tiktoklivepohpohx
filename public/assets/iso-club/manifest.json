@@ -1,0 +1,15 @@
+{
+  "id": "iso-club",
+  "projection": "2:1",
+  "assets": [
+    {"id": "dj-booth", "file": "dj-booth.png", "anchorX": 460.5, "anchorY": 914, "scale": 0.2, "sourceY": 430},
+    {"id": "bar", "file": "bar.png", "anchorX": 504, "anchorY": 898, "scale": 0.24},
+    {"id": "stool", "file": "stool.png", "anchorX": 273.5, "anchorY": 996, "scale": 0.08},
+    {"id": "stanchion", "file": "stanchion.png", "anchorX": 243, "anchorY": 1096, "scale": 0.05},
+    {"id": "rope", "file": "rope.png", "anchorX": 509.5, "anchorY": 754, "scale": 0.18},
+    {"id": "plant", "file": "plant.png", "anchorX": 489, "anchorY": 879, "scale": 0.14},
+    {"id": "sofa", "file": "../iso-painted/sofa.png", "anchorX": 64.49, "anchorY": 174, "scale": 1.05},
+    {"id": "chair", "file": "../iso-painted/chair.png", "anchorX": 45.05, "anchorY": 142, "scale": 0.95},
+    {"id": "table", "file": "../iso-painted/table.png", "anchorX": 66.57, "anchorY": 131, "scale": 0.9}
+  ]
+}

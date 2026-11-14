@@ -1,4 +1,9 @@
-import { cameraTarget, createTeeDancer, glideCamera } from './tee-groove.mjs';
+import { crowdStatus, drawForegroundLights, normalizeCrowdLimit } from './party-crowd.mjs';
+import { danceStyleAt, drawDancer, loadAvatarFrames, poseFor, setAvatarFrames } from './party-dancer.mjs';
+import { drawIsoClub, loadClubArt } from './iso-club-draw.mjs';
+import { drawLoungeBubbles, drawLoungeHead, loungeLines } from './social-lounge.mjs';
+import { cameraTarget, createTeeDancer, glideCamera, grooveAt } from './tee-groove.mjs';
+import { spotlightIds } from './world-director.mjs';
 
 const ROOT = new URL('../assets/club/', import.meta.url);
 
@@ -52,6 +57,21 @@ function drawPlate(ctx, image, part, pose = {}) {
   ctx.restore();
 }
 
+/**
+ * Solo gift locks onto the sender and shifts them left of the side card.
+ * Other shots keep a partial pull so the wide club stays readable.
+ */
+export function aimClubCamera(type, hero, base) {
+  if (!hero || type == null) return base;
+  if (type === 'solo') return { scale: base.scale, x: hero.x + 36, y: hero.y - 24 };
+  const pull = type === 'join' ? 0.42 : 0.28;
+  return {
+    scale: base.scale,
+    x: base.x + (hero.x - base.x) * pull,
+    y: base.y + (hero.y - base.y) * pull,
+  };
+}
+
 /** Layered nightclub. One orange hero. The profile disc is replaceable. */
 export function createClubStage() {
   let manifest = null;
@@ -62,6 +82,13 @@ export function createClubStage() {
   let camera = cameraTarget(null);
   let lastSceneTime = null;
   let lastMotion = null;
+  let dancerCount = 0;
+  let crowdLimit = normalizeCrowdLimit(20);
+  let lastCrowd = { drawn: 0, roster: 0, waiting: 0, limit: crowdLimit, waitingIds: [] };
+  let portraitResolver = () => null;
+  let lastParty = [];
+  let clubArt = null;
+  let paintedFrames = [];
 
   const ready = (async () => {
     try {
@@ -72,6 +99,13 @@ export function createClubStage() {
       for (const layer of manifest.environment) sources.add(layer.src);
       for (const part of manifest.hero.parts) if (part.src) sources.add(part.src);
       await Promise.all([...sources].map(async (src) => images.set(src, await loadImage(src))));
+      clubArt = await loadClubArt();
+      try {
+        paintedFrames = await loadAvatarFrames();
+        setAvatarFrames(paintedFrames);
+      } catch (error) {
+        console.error(error);
+      }
     } catch (error) {
       failed = true;
       console.error(error);
@@ -122,19 +156,29 @@ export function createClubStage() {
     ctx.drawImage(image, 0, 0, image.width, ballTop, layer.x + layer.w * 0.42, layer.y, layer.w * 0.16, layer.h * 0.16);
   }
 
+  function paintLayer(ctx, layer) {
+    const image = images.get(layer.src);
+    if (!image) return;
+    ctx.save();
+    if (layer.blend) ctx.globalCompositeOperation = layer.blend;
+    ctx.globalAlpha = layer.alpha ?? 1;
+    ctx.drawImage(image, layer.x, layer.y, layer.w, layer.h);
+    ctx.restore();
+  }
+
   function drawEnvironment(ctx, time, running) {
+    const glow = 0.08 + Math.sin((Number(time) || 0) * 0.7) * 0.03;
+    const sky = ctx.createLinearGradient(0, 0, 0, 1920);
+    sky.addColorStop(0, '#1a0c32');
+    sky.addColorStop(0.45, '#120818');
+    sky.addColorStop(1, '#07040e');
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, 1080, 1920);
+    ctx.fillStyle = `rgba(120, 40, 180, ${running ? glow : 0.04})`;
+    ctx.fillRect(0, 0, 1080, 520);
     for (const layer of manifest.environment) {
-      if (layer.id === 'disco') {
-        drawDisco(ctx, layer, time, running);
-        continue;
-      }
-      const image = images.get(layer.src);
-      if (!image) continue;
-      ctx.save();
-      if (layer.blend) ctx.globalCompositeOperation = layer.blend;
-      ctx.globalAlpha = layer.alpha ?? 1;
-      ctx.drawImage(image, layer.x, layer.y, layer.w, layer.h);
-      ctx.restore();
+      if (layer.id !== 'beams') continue;
+      paintLayer(ctx, layer);
     }
   }
 
@@ -165,8 +209,13 @@ export function createClubStage() {
     }
   }
 
-  function stepCamera(scene) {
-    const target = cameraTarget(scene.state === 'stopped' ? null : scene.current?.type);
+  function aimCamera(scene, hero) {
+    const type = scene.state === 'stopped' ? null : scene.current?.type;
+    const base = cameraTarget(type);
+    return aimClubCamera(type, hero, base);
+  }
+
+  function stepCamera(scene, target) {
     const sceneTime = scene.sceneTime || 0;
     if (lastSceneTime == null) {
       lastSceneTime = sceneTime;
@@ -187,6 +236,18 @@ export function createClubStage() {
     tee,
     getCamera: () => ({ ...camera }),
     getMotion: () => lastMotion || tee.motion(),
+    getDancerCount: () => dancerCount,
+    getCrowdStatus: () => ({ ...lastCrowd, waitingIds: [...(lastCrowd.waitingIds || [])] }),
+    setCrowdLimit(value) {
+      crowdLimit = normalizeCrowdLimit(value);
+    },
+    setPainted(on) {
+      setAvatarFrames(on ? paintedFrames : []);
+    },
+    getParty: () => lastParty.map((dancer) => ({ ...dancer })),
+    setPortraitResolver(resolve) {
+      portraitResolver = typeof resolve === 'function' ? resolve : () => null;
+    },
     setProfileBadge(source) {
       if (!source) { badge = null; return; }
       if (typeof source === 'string') {
@@ -201,23 +262,89 @@ export function createClubStage() {
       ctx.clearRect(0, 0, 1080, 1920);
       ctx.fillStyle = '#07060f';
       ctx.fillRect(0, 0, 1080, 1920);
-      if (!manifest || failed) return;
-      const running = scene.state === 'running';
-      const teeState = tee.status();
-      if (teeState.ready) {
-        const view = stepCamera(scene);
-        ctx.save();
-        ctx.translate(540, 960);
-        ctx.scale(view.scale, view.scale);
-        ctx.translate(-view.x, -view.y);
-        drawEnvironment(ctx, time, running);
-        tee.draw(ctx, time, badge);
-        lastMotion = tee.motion();
-        ctx.restore();
+      if (!manifest || failed) {
+        dancerCount = 0;
+        lastCrowd = { drawn: 0, roster: scene.characters?.length || 0, waiting: scene.characters?.length || 0, limit: crowdLimit, waitingIds: [] };
         return;
       }
-      drawEnvironment(ctx, time, running);
-      if (teeState.failed) drawHoodie(ctx, scene, time, running);
+      const running = scene.state === 'running';
+      const clock = scene.state === 'stopped' ? 0 : time;
+      const hero = spotlightIds(scene)[0];
+      const reactIds = [];
+      const current = scene.current;
+      if (current && (current.source === 'gift' || current.source === 'chat' || current.type === 'join' || current.type === 'chat')) {
+        reactIds.push(...(current.actors || []));
+      }
+      const status = crowdStatus(scene.characters, hero, { limit: crowdLimit, time: clock, reactIds });
+      const heroDancer = status.crowd.find((dancer) => dancer.id === hero) || null;
+      stepCamera(scene, aimCamera(scene, heroDancer));
+      ctx.save();
+      ctx.translate(540, 960);
+      ctx.scale(camera.scale, camera.scale);
+      ctx.translate(-camera.x, -camera.y);
+      drawEnvironment(ctx, clock, running);
+      const party = [];
+      const people = [];
+      const byDepth = [...status.crowd].sort((left, right) => right.y - left.y);
+      const styleOf = new Map(
+        [...byDepth.slice(0, 5)].sort((left, right) => left.id - right.id).map((dancer, index) => [dancer.id, index]),
+      );
+      for (const dancer of status.crowd) {
+        const traveling = dancer.poseKind === 'WALKING' || dancer.poseKind === 'ENTERING';
+        const pose = traveling
+          ? poseFor(dancer.poseKind, clock, dancer.phase, dancer.speed)
+          : (styleOf.has(dancer.id) || dancer.poseKind === 'DANCING')
+            ? danceStyleAt(clock, dancer.phase, styleOf.get(dancer.id) ?? (dancer.id % 5))
+            : poseFor(dancer.poseKind, clock, dancer.phase, dancer.speed);
+        const portrait = portraitResolver(dancer.label) || badge;
+        const seat = dancer.state === 'RESTING' ? 16 : 0;
+        const danceStyle = styleOf.has(dancer.id) || dancer.poseKind === 'DANCING'
+          ? (styleOf.get(dancer.id) ?? (dancer.id % 5))
+          : 0;
+        const drawn = { ...dancer, y: dancer.y - seat, danceStyle, ...(portrait ? { portrait } : {}) };
+        people.push({
+          y: dancer.y,
+          paint: () => {
+            drawDancer(ctx, drawn, pose);
+            drawLoungeHead(ctx, drawn);
+          },
+        });
+        party.push({
+          id: dancer.id,
+          label: dancer.label,
+          row: dancer.row,
+          zone: dancer.zone,
+          state: dancer.state,
+          facing: dancer.facing,
+          speed: dancer.speed,
+          x: dancer.x,
+          y: dancer.y,
+          scale: dancer.scale,
+          hair: dancer.look?.hair,
+          top: dancer.look?.top,
+          pants: dancer.look?.pants,
+          accessory: dancer.look?.accessory,
+          armL: pose.armL,
+          armR: pose.armR,
+          legL: pose.legL,
+          legR: pose.legR,
+          weight: pose.weight,
+        });
+      }
+      drawIsoClub(ctx, clock, people, clubArt, drawForegroundLights);
+      drawLoungeBubbles(ctx, status.crowd, loungeLines(status.crowd, scene, clock));
+      dancerCount = status.drawn;
+      lastCrowd = {
+        drawn: status.drawn,
+        roster: status.roster,
+        waiting: status.waiting,
+        limit: status.limit,
+        waitingIds: status.waitingIds,
+        zones: status.zones,
+      };
+      lastParty = party;
+      lastMotion = grooveAt(clock);
+      ctx.restore();
     },
   };
 }

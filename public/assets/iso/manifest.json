@@ -1,0 +1,89 @@
+{
+  "projection": "2:1",
+  "unitPx": 32,
+  "author": "NO CHILL CLUB original Blender meshes",
+  "license": "project original",
+  "assets": [
+    {
+      "id": "plate",
+      "file": "plate.png",
+      "width": 472,
+      "height": 355,
+      "anchorX": 220.0,
+      "anchorY": 133.19,
+      "unitPx": 32
+    },
+    {
+      "id": "sofa-back",
+      "file": "sofa-back.png",
+      "width": 214,
+      "height": 136,
+      "anchorX": 108.4,
+      "anchorY": 61.52,
+      "unitPx": 32
+    },
+    {
+      "id": "sofa-base",
+      "file": "sofa-base.png",
+      "width": 205,
+      "height": 98,
+      "anchorX": 108.4,
+      "anchorY": 25.68,
+      "unitPx": 32
+    },
+    {
+      "id": "sofa-front",
+      "file": "sofa-front.png",
+      "width": 172,
+      "height": 75,
+      "anchorX": 105.2,
+      "anchorY": 6.44,
+      "unitPx": 32
+    },
+    {
+      "id": "table",
+      "file": "table.png",
+      "width": 88,
+      "height": 88,
+      "anchorX": 52.0,
+      "anchorY": 41.2,
+      "unitPx": 32
+    },
+    {
+      "id": "chair",
+      "file": "chair.png",
+      "width": 46,
+      "height": 80,
+      "anchorX": 23.0,
+      "anchorY": 54.28,
+      "unitPx": 32
+    },
+    {
+      "id": "avatar-stand",
+      "file": "avatar-stand.png",
+      "width": 30,
+      "height": 81,
+      "anchorX": 15.0,
+      "anchorY": 64.35,
+      "unitPx": 32
+    },
+    {
+      "id": "avatar-walk",
+      "file": "avatar-walk.png",
+      "width": 30,
+      "height": 81,
+      "anchorX": 15.0,
+      "anchorY": 64.35,
+      "unitPx": 32
+    },
+    {
+      "id": "avatar-sit",
+      "file": "avatar-sit.png",
+      "width": 36,
+      "height": 73,
+      "anchorX": 15.0,
+      "anchorY": 56.6,
+      "unitPx": 32
+    }
+  ]
+}

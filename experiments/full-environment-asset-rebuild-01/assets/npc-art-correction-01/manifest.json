@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "mission": "NPC-ART-CORRECTION-01",
+  "sourceAuthority": "NO_CHILL_CLUB_APPROVED_MASTER_REFERENCE_AND_GAMEPLAY_PACK_2026-11-14",
+  "generationTool": "built-in image_gen",
+  "frameSizePx": {
+    "width": 512,
+    "height": 896
+  },
+  "visibleCharacterHeightPx": 840,
+  "renderHeightPx": 100,
+  "commonFootAnchorPx": {
+    "x": 256,
+    "y": 875
+  },
+  "sourceAlphaThreshold": 16,
+  "poseStates": [
+    "idle",
+    "walk",
+    "dance"
+  ],
+  "characters": [
+    {
+      "id": "npc-01",
+      "directorActorId": 1,
+      "name": "Maya Vale",
+      "design": "Deep-brown skin, high curly ponytail with magenta braid, plum satin jacket, black fitted top and tailored trousers.",
+      "face": "original illustrated face; no profile photograph",
+      "scaleHeightPx": 840,
+      "poses": {
+        "idle": {
+          "file": "sprites/npc-01-idle.png",
+          "sourceAtlas": "source-atlases/npc-01-maya-vale-atlas.png",
+          "sourceCell": 0,
+          "sourceBoundsPx": {
+            "x": 179,
+            "y": 18,
+            "width": 266,
+            "height": 843
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 124,
+            "y": 35,
+            "width": 265,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "walk": {
+          "file": "sprites/npc-01-walk.png",
+          "sourceAtlas": "source-atlases/npc-01-maya-vale-atlas.png",
+          "sourceCell": 1,
+          "sourceBoundsPx": {
+            "x": 687,
+            "y": 20,
+            "width": 401,
+            "height": 836
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 54,
+            "y": 35,
+            "width": 403,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "dance": {
+          "file": "sprites/npc-01-dance.png",
+          "sourceAtlas": "source-atlases/npc-01-maya-vale-atlas.png",
+          "sourceCell": 2,
+          "sourceBoundsPx": {
+            "x": 1300,
+            "y": 27,
+            "width": 363,
+            "height": 829
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 72,
+            "y": 35,
+            "width": 368,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        }
+      }
+    },
+    {
+      "id": "npc-02",
+      "directorActorId": 2,
+      "name": "Kenji Mori",
+      "design": "Warm East Asian complexion, side-parted undercut, midnight-indigo suit with cyan satin lapels and violet trousers.",
+      "face": "original illustrated face; no profile photograph",
+      "scaleHeightPx": 840,
+      "poses": {
+        "idle": {
+          "file": "sprites/npc-02-idle.png",
+          "sourceAtlas": "source-atlases/npc-02-kenji-mori-atlas.png",
+          "sourceCell": 0,
+          "sourceBoundsPx": {
+            "x": 160,
+            "y": 19,
+            "width": 264,
+            "height": 855
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 126,
+            "y": 35,
+            "width": 259,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "walk": {
+          "file": "sprites/npc-02-walk.png",
+          "sourceAtlas": "source-atlases/npc-02-kenji-mori-atlas.png",
+          "sourceCell": 1,
+          "sourceBoundsPx": {
+            "x": 659,
+            "y": 19,
+            "width": 436,
+            "height": 850
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 40,
+            "y": 35,
+            "width": 431,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "dance": {
+          "file": "sprites/npc-02-dance.png",
+          "sourceAtlas": "source-atlases/npc-02-kenji-mori-atlas.png",
+          "sourceCell": 2,
+          "sourceBoundsPx": {
+            "x": 1291,
+            "y": 31,
+            "width": 360,
+            "height": 841
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 76,
+            "y": 35,
+            "width": 360,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        }
+      }
+    },
+    {
+      "id": "npc-03",
+      "directorActorId": 3,
+      "name": "Zuri Kade",
+      "design": "Deep espresso skin, swept silver-lavender micro-braids, teal asymmetric jacket and violet wide-leg trousers.",
+      "face": "original illustrated face; no profile photograph",
+      "scaleHeightPx": 840,
+      "poses": {
+        "idle": {
+          "file": "sprites/npc-03-idle.png",
+          "sourceAtlas": "source-atlases/npc-03-zuri-kade-atlas.png",
+          "sourceCell": 0,
+          "sourceBoundsPx": {
+            "x": 158,
+            "y": 19,
+            "width": 266,
+            "height": 851
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 124,
+            "y": 35,
+            "width": 263,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "walk": {
+          "file": "sprites/npc-03-walk.png",
+          "sourceAtlas": "source-atlases/npc-03-zuri-kade-atlas.png",
+          "sourceCell": 1,
+          "sourceBoundsPx": {
+            "x": 659,
+            "y": 19,
+            "width": 415,
+            "height": 841
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 48,
+            "y": 35,
+            "width": 415,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "dance": {
+          "file": "sprites/npc-03-dance.png",
+          "sourceAtlas": "source-atlases/npc-03-zuri-kade-atlas.png",
+          "sourceCell": 2,
+          "sourceBoundsPx": {
+            "x": 1278,
+            "y": 24,
+            "width": 381,
+            "height": 845
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 66,
+            "y": 35,
+            "width": 379,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        }
+      }
+    },
+    {
+      "id": "npc-04",
+      "directorActorId": 4,
+      "name": "Malcolm Rey",
+      "design": "Deep umber skin, short coiled high-top and shaped beard, champagne satin bomber with violet panel and dark trousers.",
+      "face": "original illustrated face; no profile photograph",
+      "scaleHeightPx": 840,
+      "poses": {
+        "idle": {
+          "file": "sprites/npc-04-idle.png",
+          "sourceAtlas": "source-atlases/npc-04-malcolm-rey-atlas.png",
+          "sourceCell": 0,
+          "sourceBoundsPx": {
+            "x": 135,
+            "y": 14,
+            "width": 294,
+            "height": 862
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 113,
+            "y": 35,
+            "width": 286,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "walk": {
+          "file": "sprites/npc-04-walk.png",
+          "sourceAtlas": "source-atlases/npc-04-malcolm-rey-atlas.png",
+          "sourceCell": 1,
+          "sourceBoundsPx": {
+            "x": 649,
+            "y": 16,
+            "width": 442,
+            "height": 851
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 38,
+            "y": 35,
+            "width": 436,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "dance": {
+          "file": "sprites/npc-04-dance.png",
+          "sourceAtlas": "source-atlases/npc-04-malcolm-rey-atlas.png",
+          "sourceCell": 2,
+          "sourceBoundsPx": {
+            "x": 1287,
+            "y": 28,
+            "width": 383,
+            "height": 841
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 64,
+            "y": 35,
+            "width": 383,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        }
+      }
+    },
+    {
+      "id": "npc-05",
+      "directorActorId": 5,
+      "name": "Iris Sol",
+      "design": "Light olive skin, copper wavy bob and freckles, asymmetric plum cocktail dress, violet tights and gold-accented boots.",
+      "face": "original illustrated face; no profile photograph",
+      "scaleHeightPx": 840,
+      "poses": {
+        "idle": {
+          "file": "sprites/npc-05-idle.png",
+          "sourceAtlas": "source-atlases/npc-05-iris-sol-atlas.png",
+          "sourceCell": 0,
+          "sourceBoundsPx": {
+            "x": 145,
+            "y": 18,
+            "width": 276,
+            "height": 859
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 121,
+            "y": 35,
+            "width": 270,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "walk": {
+          "file": "sprites/npc-05-walk.png",
+          "sourceAtlas": "source-atlases/npc-05-iris-sol-atlas.png",
+          "sourceCell": 1,
+          "sourceBoundsPx": {
+            "x": 656,
+            "y": 23,
+            "width": 417,
+            "height": 848
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 50,
+            "y": 35,
+            "width": 413,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        },
+        "dance": {
+          "file": "sprites/npc-05-dance.png",
+          "sourceAtlas": "source-atlases/npc-05-iris-sol-atlas.png",
+          "sourceCell": 2,
+          "sourceBoundsPx": {
+            "x": 1328,
+            "y": 23,
+            "width": 334,
+            "height": 852
+          },
+          "frameSizePx": {
+            "width": 512,
+            "height": 896
+          },
+          "visibleBoundsPx": {
+            "x": 92,
+            "y": 35,
+            "width": 329,
+            "height": 840
+          },
+          "footAnchorPx": {
+            "x": 256,
+            "y": 875
+          },
+          "alphaThresholdApplied": 16
+        }
+      }
+    }
+  ]
+}

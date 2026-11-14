@@ -12,22 +12,51 @@
 <body class="overlay-page">
   <main class="phone-frame overlay-frame" aria-label="NO CHILL CLUB live overlay">
     <div class="live-screen overlay-live-screen">
-      <canvas id="gameCanvas" width="432" height="768" aria-label="เกมตัวละครเต้น 1 ตัวบนเวที"></canvas>
+      <canvas id="gameCanvas" width="432" height="768" aria-label="โซเชียลเลานจ์ NO CHILL CLUB"></canvas>
       <div class="screen-overlay top-overlay">
         <div class="screen-line">
           <span class="live-stamp"><span class="live-pulse"></span> NO CHILL CLUB</span>
           <span class="top-hint" id="gameStateLabel">CONSOLE OFFLINE</span>
         </div>
+        <div class="lounge-hud" id="loungeHud">
+          <p class="lounge-title">SOCIAL LOUNGE <small>DEMO</small></p>
+          <div class="lounge-meters">
+            <div><span id="loungeParticipate">0 / 0 DEMO ON STAGE</span><i id="loungeParticipateBar"></i></div>
+            <div><span id="loungeShows">0 DEMO SHOWS</span><i id="loungeShowBar"></i></div>
+          </div>
+          <div class="lounge-actions">
+            <span>JOIN · เข้าโซน</span>
+            <span>COMMENT · บับเบิล</span>
+            <span>GIFT · การ์ด</span>
+          </div>
+          <div class="lounge-cards">
+            <article><small>DEMO RANK</small><strong id="loungeRank">FLOOR OPEN</strong></article>
+            <article><small>DEMO GIFT</small><strong id="loungeGift">ไม่มีราคา</strong></article>
+            <article><small>DEMO ACTION</small><strong id="loungeAction">รอ Studio</strong></article>
+          </div>
+          <p class="lounge-ticker" id="loungeTicker">DEMO · กำลังรอ Owner Console</p>
+        </div>
         <div class="mini-scoreline">
-          <div><strong id="screenActiveCount">1</strong><small>ON STAGE</small></div>
+          <div><strong id="screenActiveCount">0</strong><small>ON STAGE</small></div>
           <div class="scoreline-sep"></div>
           <div><strong id="screenGiftCount">0</strong><small>SPECIAL SHOWS</small></div>
           <div class="scoreline-sep"></div>
           <div><strong id="screenChaosCount">0</strong><small>WORLD CHAOS</small></div>
         </div>
+        <p class="crowd-note" id="screenCrowdNote">0 waiting · 0 roster</p>
+        <div class="spotlight-tag" id="spotlightTag">✦ THE FLOOR IS YOURS ✦</div>
       </div>
-      <div class="spotlight-tag" id="spotlightTag">✦ THE FLOOR IS YOURS ✦</div>
+      <div class="gift-feature" id="giftFeature" hidden>
+        <p>DEMO · GIFT FOCUS</p>
+        <canvas id="giftHead" width="184" height="184"></canvas>
+        <strong id="giftName">DEMO</strong>
+        <span id="giftLabel">GIFT</span>
+      </div>
       <div class="screen-overlay bottom-overlay">
+        <div class="name-row" id="nameRow">
+          <span class="stage-nameplate" id="stageNameplate">ไอ้ส้มจี๊ด</span>
+          <span class="demo-pill" id="demoBadge" hidden>DEMO</span>
+        </div>
         <div class="subtitle-bubble">
           <span class="dj-avatar"><i></i><i></i></span>
           <div class="subtitle-body">
@@ -35,6 +64,7 @@
             <p id="subtitle" aria-live="polite">กำลังรอ Owner Console...</p>
           </div>
         </div>
+        <p class="lounge-instruction" id="loungeInstruction">DEMO · JOIN ส่งคนเข้าโซน · COMMENT เปิดบับเบิล · GIFT เปิดการ์ดชั่วคราว</p>
         <div class="bottom-strip"><span class="playing"><span>♫</span> ORIGINAL SYNTH LOOP</span><span id="worldModeText">CONSOLE OFFLINE</span></div>
       </div>
     </div>

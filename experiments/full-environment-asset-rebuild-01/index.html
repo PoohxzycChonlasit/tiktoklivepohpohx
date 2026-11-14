@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>No Chill Club — living 2D scene</title>
+  <style>
+    :root{color-scheme:dark;font:14px/1.45 system-ui,sans-serif;background:#10091b;color:#f9eaff}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#10091b}
+    main{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:16px;padding:0}
+    canvas{display:block;width:min(100vw,calc(100vh * 9 / 16));height:auto;aspect-ratio:9/16;background:#160923;image-rendering:auto}
+    aside{width:280px;max-width:calc(100vw - 24px);margin:12px;padding:14px;border:1px solid #633782;border-radius:14px;background:#1a1025;box-shadow:0 0 22px #54167866}
+    h1{font-size:18px;margin:0 0 4px}p{margin:8px 0;color:#e5d1ef}.flow{font-size:12px;color:#d1b6e2}
+    button,select{width:100%;margin:5px 0;padding:10px 12px;border:1px solid #8f57ad;border-radius:10px;background:#321340;color:#fff;font:inherit;cursor:pointer}
+    button.primary{border-color:#ffbd47;background:linear-gradient(110deg,#5d226a,#351540);font-weight:700}
+    button:hover,select:hover{filter:brightness(1.2)}label{display:block;margin:8px 0 2px;color:#d8c4e6}
+    #status{min-height:62px;padding:10px;border-radius:10px;background:#120b19;border:1px solid #443052;color:#fff}
+    #metrics{font-variant-numeric:tabular-nums;color:#ffd36c}small{color:#c6abda}
+    @media(max-width:700px){main{display:block}aside{margin:12px auto}}
+  </style>
+</head>
+<body>
+  <main>
+      <canvas width="1080" height="1920" aria-label="Approved nightclub environment with five autonomous director-owned NPCs and a mock viewer actor"></canvas>
+    <aside>
+      <h1>Living club preview</h1>
+      <p class="flow">Five autonomous NPCs run on the existing World Director clock. Mock comments can JOIN → BAR or JOIN → VIP SOFA → SIT → STAND → RESUME.</p>
+      <button class="primary" id="replay-vip">Replay JOIN → VIP SOFA → RESUME</button>
+      <button id="replay">Replay JOIN → BAR → RESUME</button>
+      <button id="join">Mock JOIN</button>
+      <button id="vip">Mock comment: vip</button>
+      <button id="bar">Mock BAR</button>
+      <button id="export-capture">Capture scene · 1080×1920</button>
+      <button id="export-capture-360">Capture scene · 360×640</button>
+      <button id="export-trace">Save motion trace JSON</button>
+      <label for="render-mode">Depth proof mode</label>
+      <select id="render-mode">
+        <option value="live">Director actor</option>
+        <option value="bar-back">Bar behind actor · read-only fixture</option>
+        <option value="bar-front">Bar in front of actor · read-only fixture</option>
+      </select>
+      <p id="status" role="status">Loading the approved scene and five autonomous actors…</p>
+      <p id="metrics">Frame interval ms: collecting…</p>
+      <small>BAR and VIP sofa actions share the existing World Director. The single sofa seat is reserved through approach, SIT, STAND and exit.</small>
+    </aside>
+  </main>
+  <script type="module" src="./scene.mjs?v=sofa-seated-sprite-cleanup-02"></script>
+</body>
+</html>

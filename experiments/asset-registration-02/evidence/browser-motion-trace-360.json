@@ -1,0 +1,1377 @@
+{
+  "mission": "ASSET-REGISTRATION-02",
+  "captureViewport": {
+    "width": 360,
+    "height": 640,
+    "devicePixelRatio": 1
+  },
+  "report": {
+    "state": "running",
+    "viewer": {
+      "id": 0,
+      "user": "Demo Viewer",
+      "alias": "ไอ้ส้มจี๊ด",
+      "trait": "ตัวป่วนประจำฟลอร์",
+      "color": "#FFAA25",
+      "shape": "bean",
+      "seed": 0.12871287128712872,
+      "pose": 0,
+      "mood": "happy",
+      "lastActive": 61.78280000000108,
+      "specialUntil": 0,
+      "speechText": "BAR",
+      "speechUntil": 64.58280000000109,
+      "speechDemo": false,
+      "identityKey": "id:asset-registration-demo",
+      "avatarRef": "assets/mock-portrait-v1.png",
+      "position": {
+        "x": 12,
+        "y": 3
+      },
+      "action": {
+        "eventId": "registration-02:2",
+        "state": "resumed",
+        "index": 12,
+        "remaining": -0.016599999999988877
+      },
+      "lastBarResult": {
+        "eventId": "registration-02:2",
+        "state": "completed",
+        "reason": null
+      }
+    },
+    "bar": {
+      "occupantId": null,
+      "approach": {
+        "x": 12,
+        "y": 3
+      }
+    },
+    "frameIntervalMs": {
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "n": 1200
+    },
+    "mode": "live",
+    "motionSamples": 94
+  },
+  "motionTrace": [
+    {
+      "sceneTime": 61.033,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.149,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.25,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.366,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.483,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.583,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.699,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "idle",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 61.799,
+      "actorId": 0,
+      "world": {
+        "x": 6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 446,
+        "y": 969
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 61.899,
+      "actorId": 0,
+      "world": {
+        "x": 6.3,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 460.1,
+        "y": 976
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 61.999,
+      "actorId": 0,
+      "world": {
+        "x": 6.6,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 474.2,
+        "y": 983.1
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.099,
+      "actorId": 0,
+      "world": {
+        "x": 6.9,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 488.3,
+        "y": 990.2
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.199,
+      "actorId": 0,
+      "world": {
+        "x": 7.2,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 502.4,
+        "y": 997.2
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.299,
+      "actorId": 0,
+      "world": {
+        "x": 7.5,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 516.5,
+        "y": 1004.3
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.4,
+      "actorId": 0,
+      "world": {
+        "x": 7.8,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 530.6,
+        "y": 1011.3
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.5,
+      "actorId": 0,
+      "world": {
+        "x": 8.1,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 544.7,
+        "y": 1018.4
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.6,
+      "actorId": 0,
+      "world": {
+        "x": 8.4,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 558.8,
+        "y": 1025.4
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.716,
+      "actorId": 0,
+      "world": {
+        "x": 8.75,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 575.3,
+        "y": 1033.6
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.816,
+      "actorId": 0,
+      "world": {
+        "x": 9.05,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 589.4,
+        "y": 1040.7
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 62.916,
+      "actorId": 0,
+      "world": {
+        "x": 9.35,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 603.5,
+        "y": 1047.7
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.033,
+      "actorId": 0,
+      "world": {
+        "x": 9.7,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 619.9,
+        "y": 1055.9
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.133,
+      "actorId": 0,
+      "world": {
+        "x": 10,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 634,
+        "y": 1063
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.249,
+      "actorId": 0,
+      "world": {
+        "x": 10.35,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 650.5,
+        "y": 1071.2
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.35,
+      "actorId": 0,
+      "world": {
+        "x": 10.65,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 664.6,
+        "y": 1078.3
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.466,
+      "actorId": 0,
+      "world": {
+        "x": 11,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 681,
+        "y": 1086.5
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.566,
+      "actorId": 0,
+      "world": {
+        "x": 11.3,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 695.1,
+        "y": 1093.6
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.683,
+      "actorId": 0,
+      "world": {
+        "x": 11.65,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 711.6,
+        "y": 1101.8
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.799,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 8
+      },
+      "screenPx": {
+        "x": 728,
+        "y": 1110
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 63.899,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 7.7
+      },
+      "screenPx": {
+        "x": 742.1,
+        "y": 1102.9
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 7.4
+      },
+      "screenPx": {
+        "x": 756.2,
+        "y": 1095.9
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.1,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 7.099
+      },
+      "screenPx": {
+        "x": 770.3,
+        "y": 1088.8
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.216,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 6.75
+      },
+      "screenPx": {
+        "x": 786.8,
+        "y": 1080.6
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.333,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 6.4
+      },
+      "screenPx": {
+        "x": 803.2,
+        "y": 1072.4
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.433,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 6.1
+      },
+      "screenPx": {
+        "x": 817.3,
+        "y": 1065.4
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.533,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 5.8
+      },
+      "screenPx": {
+        "x": 831.4,
+        "y": 1058.3
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.633,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 5.5
+      },
+      "screenPx": {
+        "x": 845.5,
+        "y": 1051.2
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.749,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 5.15
+      },
+      "screenPx": {
+        "x": 861.9,
+        "y": 1043
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.866,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 4.8
+      },
+      "screenPx": {
+        "x": 878.4,
+        "y": 1034.8
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 64.983,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 4.45
+      },
+      "screenPx": {
+        "x": 894.9,
+        "y": 1026.6
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.1,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 4.1
+      },
+      "screenPx": {
+        "x": 911.3,
+        "y": 1018.3
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.2,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3.8
+      },
+      "screenPx": {
+        "x": 925.4,
+        "y": 1011.3
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.3,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3.499
+      },
+      "screenPx": {
+        "x": 939.5,
+        "y": 1004.2
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.416,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3.15
+      },
+      "screenPx": {
+        "x": 956,
+        "y": 996
+      },
+      "action": "navigating",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.533,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.649,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.766,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.883,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 65.983,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.099,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.199,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.299,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.416,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.516,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.616,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.716,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.816,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 66.933,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 67.049,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 67.149,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 67.25,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 67.366,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "interacting",
+      "barOccupantId": 0
+    },
+    {
+      "sceneTime": 67.483,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "completed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 67.583,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 67.699,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 67.799,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 67.899,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 67.999,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.099,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.216,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.333,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.449,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.549,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.649,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.766,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.866,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 68.983,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.083,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.183,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.283,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.399,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.516,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.616,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.716,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.833,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 69.933,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.033,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.149,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.249,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.349,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.449,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.566,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.666,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.783,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.883,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    },
+    {
+      "sceneTime": 70.983,
+      "actorId": 0,
+      "world": {
+        "x": 12,
+        "y": 3
+      },
+      "screenPx": {
+        "x": 963,
+        "y": 992.5
+      },
+      "action": "resumed",
+      "barOccupantId": null
+    }
+  ]
+}

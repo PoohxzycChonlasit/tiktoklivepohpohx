@@ -34,7 +34,14 @@ function viewerOf(value) {
     : boundedString(value.providerUserId, 'viewer.providerUserId', 128);
   const displayName = boundedString(value.displayName, 'viewer.displayName', MAX_NAME)
     .replace(/[<>]/g, '') || 'Viewer';
-  return { providerUserId, displayName };
+  const viewer = { providerUserId, displayName };
+  if (value.avatarRef != null) {
+    const ref = boundedString(value.avatarRef, 'viewer.avatarRef', 256);
+    // Local assets only: no remote fetches, absolute paths, or directory traversal.
+    if (!/^assets\/[A-Za-z0-9_./-]+\.(?:png|jpe?g|webp)$/i.test(ref) || ref.split('/').includes('..')) throw new TypeError('viewer.avatarRef must be a local asset reference');
+    viewer.avatarRef = ref;
+  }
+  return viewer;
 }
 
 function commonFields(input) {

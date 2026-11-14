@@ -1,13 +1,13 @@
 /** Apply full scene snapshots. Replays and older revisions never create another event. */
 export function decideSpeech({ prior, audioRoute, next, lastSpokenCueId }) {
   const cue = next?.cue;
-  if (audioRoute !== 'overlay' || next?.state !== 'running' || !Number.isSafeInteger(cue?.id)) {
+  if (next?.state !== 'running' || !Number.isSafeInteger(cue?.id)) {
     return { speak: false, lastSpokenCueId };
   }
   if (cue.id === lastSpokenCueId) return { speak: false, lastSpokenCueId };
   // A mid-show join keeps the caption and waits for the next new line.
-  if (!prior) return { speak: false, lastSpokenCueId: cue.id };
-  return { speak: true, lastSpokenCueId: cue.id };
+  const speak = audioRoute === 'overlay' && Boolean(prior);
+  return { speak, lastSpokenCueId: cue.id };
 }
 
 export function createSnapshotApplier() {
