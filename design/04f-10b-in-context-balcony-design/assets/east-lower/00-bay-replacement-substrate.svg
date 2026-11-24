@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <title>East Lower bounded replacement substrate</title>
+  <desc>Design-only isometric cutout aligned below the East Upper railing and above the existing bar. It removes the old lower-bay duplicate pixels in this mockup.</desc>
+  <defs><linearGradient id="substrate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#170a29"/><stop offset=".56" stop-color="#24103c"/><stop offset="1" stop-color="#1a0a2c"/></linearGradient></defs>
+  <g id="bounded-replacement-substrate">
+    <path d="M684 352 941 403 941 516 684 465Z" fill="url(#substrate)"/>
+    <path d="M684 352 941 403 941 516 684 465Z" fill="none" stroke="#11081e" stroke-width="2"/>
+  </g>
+</svg>

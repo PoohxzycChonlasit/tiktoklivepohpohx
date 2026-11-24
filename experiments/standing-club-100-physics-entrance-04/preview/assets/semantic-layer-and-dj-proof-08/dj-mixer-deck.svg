@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <defs>
+    <linearGradient id="mixer-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#382044"/><stop offset=".55" stop-color="#171322"/><stop offset="1" stop-color="#08070f"/>
+    </linearGradient>
+    <radialGradient id="platter"><stop offset="0" stop-color="#2d1644"/><stop offset=".56" stop-color="#120c1d"/><stop offset=".78" stop-color="#fb49ed"/><stop offset=".9" stop-color="#ffd95b"/><stop offset="1" stop-color="#55216b"/></radialGradient>
+    <filter id="mixer-glow" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g id="independent-mixer-equipment" stroke-linejoin="round">
+    <path d="M371 430 Q381 414 403 412 L548 412 Q568 415 577 430 L568 449 L381 449 Z" fill="#1b1128" stroke="#08070f" stroke-width="3"/>
+    <path d="M376 429 Q386 418 404 417 L547 417 Q562 420 572 431 L565 443 L384 443 Z" fill="url(#mixer-top)" stroke="#ff5bea" stroke-width="1.8"/>
+    <ellipse cx="411" cy="430" rx="22" ry="9.5" fill="url(#platter)" stroke="#ffd95c" stroke-width="1.4"/>
+    <ellipse cx="537" cy="430" rx="22" ry="9.5" fill="url(#platter)" stroke="#ffd95c" stroke-width="1.4"/>
+    <circle cx="411" cy="430" r="2.5" fill="#fff4b0"/><circle cx="537" cy="430" r="2.5" fill="#fff4b0"/>
+    <path d="M449 418 L500 418 L509 443 L441 443 Z" fill="#110e1a" stroke="#57eaff" stroke-width="1"/>
+    <g fill="#ffd95c" stroke="#381444" stroke-width=".5">
+      <circle cx="453" cy="424" r="2.1"/><circle cx="466" cy="424" r="2.1"/><circle cx="479" cy="424" r="2.1"/><circle cx="492" cy="424" r="2.1"/>
+      <circle cx="457" cy="436" r="2.1"/><circle cx="471" cy="436" r="2.1"/><circle cx="485" cy="436" r="2.1"/><circle cx="498" cy="436" r="2.1"/>
+    </g>
+    <g fill="none" stroke="#fb4fe8" stroke-width="1.5" filter="url(#mixer-glow)">
+      <path d="M391 447 L562 447"/><path d="M397 450 L556 450" opacity=".55"/>
+    </g>
+  </g>
+</svg>

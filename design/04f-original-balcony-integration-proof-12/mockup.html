@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Original East Lower Balcony Proof</title>
+  <style>
+    :root{color-scheme:dark;font:15px/1.5 system-ui,Segoe UI,sans-serif;background:#0c0712;color:#f6efff}
+    *{box-sizing:border-box}body{margin:0 auto;padding:16px;max-width:1300px}h1,h2,p{margin:0 0 8px}h1{font-size:22px}h2{font-size:15px;color:#ffe08b}.meta{font-size:13px;color:#c9bbd7}
+    .notice,.facts,.card{padding:12px;border:1px solid #623576;border-radius:10px;background:#1a1022;margin:10px 0}.notice strong{color:#ffdc67}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}button{border:1px solid #a34bc5;border-radius:8px;background:#2d1740;color:white;padding:7px 10px;font:inherit;cursor:pointer}button[aria-pressed="true"]{background:#653275}.status{min-height:20px;color:#a8efff;font:12px ui-monospace,Consolas,monospace}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wide{grid-column:1/-1}.view{display:flex;justify-content:center;max-height:680px;overflow:auto;background:#050308;border-radius:8px}.view canvas{display:block;width:min(100%,420px);height:auto;image-rendering:auto}.view .large{width:min(100%,800px)}.facts{white-space:pre-wrap;font:12px/1.55 ui-monospace,Consolas,monospace}.gesture{display:flex;gap:8px;flex-wrap:wrap}
+    @media(max-width:720px){body{padding:9px}.pair{grid-template-columns:1fr}.wide{grid-column:auto}.view{max-height:620px}}
+  </style>
+</head>
+<body>
+  <h1>Original East Lower Balcony · Design-Only Proof</h1>
+  <p class="meta">Original 941×1672 source pixels · no replacement architecture · no runtime changes</p>
+  <div class="notice"><strong>MASK LIMIT:</strong> The source has no separate balcony/deck/rail layers. The editable mask copies the original front-rail band, including some fused pixels behind it. Review whether that original strip can credibly occlude the real guests.</div>
+  <div class="controls gesture" aria-label="Fixed-root gestures">
+    <button data-gesture="idle" aria-pressed="true">Idle</button><button data-gesture="sway" aria-pressed="false">Sway</button><button data-gesture="wave" aria-pressed="false">Wave</button><button data-gesture="clap" aria-pressed="false">Clap</button><button data-gesture="cheer" aria-pressed="false">Cheer</button>
+  </div>
+  <div class="controls">
+    <button data-capture="ncc-04f12-full-1080x1920.png">Save 1080×1920</button>
+    <button data-capture="ncc-04f12-mobile-360x640.png">Save 360×640</button>
+    <button data-capture="ncc-04f12-source-comparison-1882x1672.png">Save source comparison</button>
+    <button data-capture="ncc-04f12-east-lower-closeup-873x660.png">Save close-up</button>
+    <button data-capture="ncc-04f12-mask-diagnostic-873x660.png">Save diagnostics</button>
+    <button data-capture="ncc-04f12-original-rail-band-cutout-941x1672.png">Export source-pixel cutout</button>
+  </div>
+  <div id="status" class="status">Loading source and existing customers…</div>
+  <section class="pair">
+    <article class="card"><h2>Original source, unmodified</h2><div class="view"><canvas id="before" width="941" height="1672"></canvas></div></article>
+    <article class="card"><h2>Original source with actors behind the original rail band</h2><div class="view"><canvas id="after" width="941" height="1672"></canvas></div></article>
+    <article class="card wide"><h2>East Lower · matched source pixels</h2><div class="view"><canvas id="closeup" class="large" width="873" height="660"></canvas></div></article>
+    <article class="card wide"><h2>Separate anchor and mask diagnostic</h2><div class="view"><canvas id="diagnostic" class="large" width="873" height="660"></canvas></div></article>
+    <article class="card"><h2>Original full-club composition</h2><div class="view"><canvas id="full1080" width="1080" height="1920"></canvas></div></article>
+    <article class="card"><h2>Mobile composition · 360×640</h2><div class="view"><canvas id="mobile" width="360" height="640"></canvas></div></article>
+  </section>
+  <div id="facts" class="facts"></div>
+  <script type="module" src="./original-balcony-proof.mjs"></script>
+</body>
+</html>

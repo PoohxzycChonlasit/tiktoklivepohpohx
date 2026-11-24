@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12091c">
+  <title>No Chill Club · Standing Motion 02</title>
+  <style>
+    :root{color-scheme:dark;font:14px/1.45 system-ui,sans-serif;background:#10091b;color:#f8ecff}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#10091b}
+    main{display:flex;align-items:flex-start;justify-content:center;gap:16px;padding:10px}
+    .broadcast{position:relative;width:min(100vw,calc(100vh * 9 / 16));flex:none;aspect-ratio:9/16;background:#160923;overflow:hidden;border-radius:12px}
+    canvas#club{display:block;width:100%;height:100%;image-rendering:auto}
+    aside{width:330px;max-width:calc(100vw - 20px);padding:14px;border:1px solid #633782;border-radius:14px;background:#1a1025;box-shadow:0 0 22px #54167866}
+    h1{font-size:18px;margin:0 0 5px}p{margin:8px 0;color:#e5d1ef}.flow{font-size:12px;color:#d1b6e2}
+    button{margin:3px 2px;padding:8px 10px;border:1px solid #8f57ad;border-radius:10px;background:#321340;color:#fff;font:inherit;cursor:pointer}
+    button.primary{border-color:#ffbd47;background:linear-gradient(110deg,#5d226a,#351540);font-weight:700}
+    button:hover{filter:brightness(1.2)}.buttons{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0}
+    #status{min-height:64px;padding:9px;border-radius:10px;background:#120b19;border:1px solid #443052;color:#fff;font-variant-numeric:tabular-nums}
+    #metrics{font-variant-numeric:tabular-nums;color:#ffd36c}small{color:#c6abda}
+    #event-feed{min-height:58px;max-height:110px;overflow:auto;padding-left:22px;color:#f7dffc;font-size:12px}
+    #mobile-controls{display:none}
+    @media(max-width:760px){main{display:block;padding:0}.broadcast{width:min(100vw,calc(100dvh * 9 / 16));height:min(100dvh,calc(100vw * 16 / 9));margin:0 auto;aspect-ratio:9/16;border-radius:0}aside{margin:10px auto;width:calc(100vw - 20px)}#mobile-controls{position:absolute;display:flex;gap:3px;left:4px;right:4px;bottom:max(7px,env(safe-area-inset-bottom));justify-content:center;padding:5px;border:1px solid #c94bfa99;border-radius:18px;background:#190a2bd9;backdrop-filter:blur(8px)}#mobile-controls button{margin:0;padding:6px 8px;font-size:11px;white-space:nowrap}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="broadcast" aria-label="Standing-only No Chill Club mock broadcast">
+      <canvas id="club" width="1080" height="1920" aria-label="2D isometric neon nightclub with five animated Director NPCs and a mock viewer"></canvas>
+      <nav id="mobile-controls" aria-label="Local mock events">
+        <button id="mobile-replay" class="primary">JOIN → BAR</button><button id="mobile-join">JOIN</button><button id="mobile-bar">BAR</button><button id="mobile-gift">GIFT</button>
+      </nav>
+    </section>
+    <aside>
+      <h1>No Chill Club · standing motion</h1>
+      <p class="flow">Mock gateway → existing World Director → animated 2D actors. Every active actor stays standing; floor movement and interaction coordinates come from the Director.</p>
+      <div class="buttons"><button class="primary" id="replay">Replay JOIN → BAR → RESUME</button><button id="join">Mock JOIN</button><button id="bar">Mock BAR</button><button id="dance">Mock DANCE</button></div>
+      <div class="buttons"><button id="gift-solo">Mock Gift · Solo</button><button id="gift-party">Mock Gift · Party</button><button id="gift-chaos">Mock Gift · Chaos</button></div>
+      <div class="buttons"><button id="pause">Pause</button><button id="resume">Resume</button><button id="stop">Stop</button></div>
+      <div class="buttons"><button id="capture-360">Capture 360×640</button><button id="capture-1080">Capture 1080×1920</button><button id="record">Record 30s gameplay</button></div>
+      <div class="buttons"><button id="capture-contact">Capture motion contact sheet</button><button id="capture-trace">Capture trace + metrics</button></div>
+      <p id="status" role="status">Loading standing scene and existing World Director…</p>
+      <p id="metrics">Frame interval ms: collecting…</p><small id="evidence-status" role="status">Captures save under this preview’s evidence folder.</small>
+      <h2 style="font-size:14px;margin:12px 0 0">Mock event gateway</h2>
+      <ol id="event-feed" aria-live="polite"><li>Waiting for a local mock event.</li></ol>
+      <small>Five floor NPCs are real Director actors. Balcony figures are static approved artwork. Actor overlap is soft and nonblocking; tables and the bar remain solid navigation footprints. No LIVE connection is used.</small>
+    </aside>
+  </main>
+  <script type="module" src="./scene.mjs?v=standing-club-real-motion-02"></script>
+</body>
+</html>

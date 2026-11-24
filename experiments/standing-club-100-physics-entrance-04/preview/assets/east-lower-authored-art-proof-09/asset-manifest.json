@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "mission": "04F-EAST-LOWER-AUTHORED-ART-PROOF-09",
+  "visualAuthority": "Existing NO CHILL CLUB full-club reference; authored layers are a local candidate, not owner-approved.",
+  "sourceFrame": { "width": 1536, "height": 1024 },
+  "referenceFrame": { "width": 941, "height": 1672 },
+  "world": {
+    "surfaceId": "east-lower-balcony",
+    "elevation": 1,
+    "bounds": { "minX": 23.52, "maxX": 25.32, "minY": 18.5, "maxY": 23.5 },
+    "fixedDirectorActors": [
+      { "id": 8, "world": { "x": 25, "y": 19 } },
+      { "id": 12, "world": { "x": 25, "y": 22 } }
+    ]
+  },
+  "sourceTransform": { "x": 605.84, "y": 341.54, "scaleX": 0.25586, "scaleY": 0.16611 },
+  "renderOrder": ["source-cutout-and-substrate", "rear-wall-and-windows", "deck-and-structural-fascia", "fixed-director-guests", "single-integrated-foreground-rail"],
+  "layers": [
+    { "file": "source/east-lower-wall-substrate.svg", "classification": "static background / old flattened-pixel cutout", "editable": true, "notes": "Reference-space textured masonry registered to the upper bay sill; removes conflicting lower-bay pixels." },
+    { "file": "source/east-lower-wall-no-cap.png", "classification": "static background / rear wall and windows", "editable": true, "notes": "Transparent isolated authored wall layer, no roof cap." },
+    { "file": "source/east-lower-deck-fascia.png", "classification": "static background / standing surface and structural fascia", "editable": true, "notes": "Transparent independent deck plane with integrated fascia and neon edge." },
+    { "file": "source/east-lower-single-rail.png", "classification": "foreground occluder", "editable": true, "notes": "One connected L-shaped rail, drawn after the two fixed Director guests." },
+    { "file": "source/east-lower-bay-concept.png", "classification": "decorative non-interactive artwork / source design reference", "editable": false, "notes": "Whole-bay visual reference used to derive the separated layers; not rendered at runtime." }
+  ],
+  "interactions": [],
+  "collisionChanges": [],
+  "authoring": { "method": "Built-in image generation and localized transparent layer extraction from the approved architecture reference; substrate authored as editable SVG.", "approval": "Pending owner review." }
+}

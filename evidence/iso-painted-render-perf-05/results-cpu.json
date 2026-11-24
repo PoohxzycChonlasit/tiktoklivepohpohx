@@ -1,0 +1,481 @@
+{
+  "cpu1080": {
+    "painted5": {
+      "n": 40,
+      "paint": {
+        "p50": 1.3,
+        "p95": 2
+      },
+      "frame": {
+        "p50": 33.3,
+        "p95": 50
+      },
+      "draw": {
+        "p50": 1.2,
+        "p95": 1.9
+      },
+      "chrome": {
+        "p50": 0.1,
+        "p95": 0.3
+      },
+      "kinds": {
+        "vine": 0.05,
+        "sign": 0.12,
+        "dj-booth": 0.03,
+        "eq": 0.01,
+        "plant": 0.02,
+        "speakers": 0.02,
+        "person": 0.34,
+        "decks": 0.02,
+        "sofa": 0.01,
+        "word": 0.05,
+        "stool": 0.02,
+        "table": 0.02,
+        "bar": 0,
+        "chair": 0.02,
+        "rope": 0.04
+      },
+      "people": 0.34,
+      "blit": 0.04,
+      "dancers": 5,
+      "camera": {
+        "scale": 1,
+        "x": 540,
+        "y": 980
+      },
+      "mode": "CLUB: GROOVING",
+      "states": {
+        "SOCIALIZING": 2,
+        "DANCING": 2,
+        "RESTING": 1
+      },
+      "heap": 14423022,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "wallMs": 1404.9,
+      "cpuMs": 1395.2,
+      "jsHeap": 7116284
+    },
+    "painted10": {
+      "n": 40,
+      "paint": {
+        "p50": 1.1,
+        "p95": 2.1
+      },
+      "frame": {
+        "p50": 33.3,
+        "p95": 49.9
+      },
+      "draw": {
+        "p50": 1,
+        "p95": 1.9
+      },
+      "chrome": {
+        "p50": 0,
+        "p95": 0.2
+      },
+      "kinds": {
+        "vine": 0.04,
+        "sign": 0.06,
+        "dj-booth": 0.01,
+        "eq": 0.01,
+        "plant": 0.03,
+        "speakers": 0.04,
+        "person": 0.44,
+        "decks": 0.02,
+        "sofa": 0.01,
+        "word": 0.02,
+        "stool": 0.03,
+        "table": 0.01,
+        "bar": 0.01,
+        "chair": 0.01,
+        "rope": 0.04
+      },
+      "people": 0.44,
+      "blit": 0.06,
+      "dancers": 10,
+      "camera": {
+        "scale": 1,
+        "x": 540,
+        "y": 980
+      },
+      "mode": "CLUB: GROOVING",
+      "states": {
+        "SOCIALIZING": 7,
+        "WALKING": 1,
+        "RESTING": 2
+      },
+      "heap": 15167167,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "wallMs": 1086.1,
+      "cpuMs": 1081.3,
+      "jsHeap": 6419860
+    },
+    "painted20": {
+      "n": 40,
+      "paint": {
+        "p50": 1.6,
+        "p95": 3.9
+      },
+      "frame": {
+        "p50": 33.3,
+        "p95": 50
+      },
+      "draw": {
+        "p50": 1.5,
+        "p95": 3.8
+      },
+      "chrome": {
+        "p50": 0.1,
+        "p95": 0.2
+      },
+      "kinds": {
+        "vine": 0.04,
+        "sign": 0.08,
+        "dj-booth": 0.02,
+        "eq": 0.01,
+        "plant": 0.01,
+        "speakers": 0.02,
+        "person": 0.91,
+        "decks": 0.02,
+        "sofa": 0.02,
+        "word": 0.03,
+        "stool": 0.02,
+        "table": 0.02,
+        "bar": 0.01,
+        "chair": 0.01,
+        "rope": 0.02
+      },
+      "people": 0.91,
+      "blit": 0.13,
+      "dancers": 20,
+      "camera": {
+        "scale": 1,
+        "x": 506.76936399320317,
+        "y": 961.8716370192172
+      },
+      "mode": "AUTOPILOT: WORLD EVENT",
+      "states": {
+        "DANCING": 1,
+        "WALKING": 2,
+        "RESTING": 5,
+        "SOCIALIZING": 12
+      },
+      "heap": 13653452,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "wallMs": 1267.3,
+      "cpuMs": 1261.8,
+      "jsHeap": 4954352
+    }
+  },
+  "directRope": {
+    "n": 30,
+    "paint": {
+      "p50": 33.4,
+      "p95": 44.1
+    },
+    "frame": {
+      "p50": 33.4,
+      "p95": 50.1
+    },
+    "draw": {
+      "p50": 33.3,
+      "p95": 43.9
+    },
+    "chrome": {
+      "p50": 0,
+      "p95": 0.2
+    },
+    "kinds": {
+      "vine": 0.04,
+      "sign": 0.09,
+      "dj-booth": 0.02,
+      "eq": 0.02,
+      "plant": 0.03,
+      "speakers": 0.01,
+      "person": 0.99,
+      "decks": 0.01,
+      "sofa": 0.03,
+      "word": 0.02,
+      "stool": 0.02,
+      "table": 0.02,
+      "bar": 0.01,
+      "chair": 0.01,
+      "rope": 31.26
+    },
+    "people": 0.99,
+    "blit": 0.12,
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 457.9043039513189,
+      "y": 958.4091440931852
+    },
+    "mode": "AUTOPILOT: WORLD EVENT",
+    "states": {
+      "DANCING": 1,
+      "RESTING": 5,
+      "WALKING": 4,
+      "SOCIALIZING": 10
+    },
+    "heap": 20002243,
+    "canvas": [
+      1080,
+      1920
+    ],
+    "wallMs": 1151.8,
+    "cpuMs": 1147.8,
+    "jsHeap": 10396020
+  },
+  "cachedRope": {
+    "n": 40,
+    "paint": {
+      "p50": 1.5,
+      "p95": 2.4
+    },
+    "frame": {
+      "p50": 33.3,
+      "p95": 50
+    },
+    "draw": {
+      "p50": 1.5,
+      "p95": 2.3
+    },
+    "chrome": {
+      "p50": 0.1,
+      "p95": 0.2
+    },
+    "kinds": {
+      "vine": 0.04,
+      "sign": 0.08,
+      "dj-booth": 0.01,
+      "eq": 0.01,
+      "plant": 0.03,
+      "speakers": 0.01,
+      "person": 0.69,
+      "decks": 0.02,
+      "sofa": 0.02,
+      "word": 0.03,
+      "stool": 0.03,
+      "table": 0.01,
+      "bar": 0.01,
+      "chair": 0.01,
+      "rope": 0.02
+    },
+    "people": 0.69,
+    "blit": 0.09,
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 415.3286430834316,
+      "y": 957.5344956939481
+    },
+    "mode": "AUTOPILOT: WORLD EVENT",
+    "states": {
+      "DANCING": 1,
+      "RESTING": 5,
+      "SOCIALIZING": 11,
+      "WALKING": 3
+    },
+    "heap": 15485908,
+    "canvas": [
+      1080,
+      1920
+    ],
+    "wallMs": 1351.9,
+    "cpuMs": 1347,
+    "jsHeap": 5974848
+  },
+  "cpu360": {
+    "n": 30,
+    "paint": {
+      "p50": 1.7,
+      "p95": 2.5
+    },
+    "frame": {
+      "p50": 16.7,
+      "p95": 16.7
+    },
+    "draw": {
+      "p50": 1.6,
+      "p95": 2.4
+    },
+    "chrome": {
+      "p50": 0.1,
+      "p95": 0.2
+    },
+    "kinds": {
+      "vine": 0.04,
+      "sign": 0.06,
+      "dj-booth": 0.03,
+      "eq": 0.01,
+      "plant": 0.02,
+      "speakers": 0.01,
+      "person": 0.68,
+      "decks": 0.01,
+      "sofa": 0.03,
+      "word": 0.02,
+      "stool": 0.03,
+      "table": 0.02,
+      "bar": 0.01,
+      "chair": 0,
+      "rope": 0.03
+    },
+    "people": 0.68,
+    "blit": 0.07,
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 415.1805592416094,
+      "y": 957.4989493573471
+    },
+    "mode": "AUTOPILOT: WORLD EVENT",
+    "states": {
+      "WALKING": 5,
+      "RESTING": 5,
+      "SOCIALIZING": 10
+    },
+    "heap": 7553896,
+    "canvas": [
+      360,
+      640
+    ],
+    "wallMs": 491.8,
+    "cpuMs": 268.4,
+    "jsHeap": 4700772
+  },
+  "walk": "CLUB: GROOVING",
+  "gift": {
+    "n": 24,
+    "paint": {
+      "p50": 1.7,
+      "p95": 2.8
+    },
+    "frame": {
+      "p50": 33.3,
+      "p95": 50
+    },
+    "draw": {
+      "p50": 1.6,
+      "p95": 2.7
+    },
+    "chrome": {
+      "p50": 0.1,
+      "p95": 0.3
+    },
+    "kinds": {
+      "vine": 0.05,
+      "sign": 0.08,
+      "dj-booth": 0.02,
+      "eq": 0.01,
+      "plant": 0.03,
+      "speakers": 0.03,
+      "person": 0.8,
+      "decks": 0.03,
+      "sofa": 0.02,
+      "word": 0.01,
+      "stool": 0.02,
+      "table": 0.01,
+      "bar": 0,
+      "chair": 0.01,
+      "rope": 0.03
+    },
+    "people": 0.8,
+    "blit": 0.12,
+    "dancers": 20,
+    "camera": {
+      "scale": 1.8499554690120297,
+      "x": 395.88189167473524,
+      "y": 1337.0829892104518
+    },
+    "mode": "GIFT FOCUS",
+    "states": {
+      "WALKING": 7,
+      "SOCIALIZING": 10,
+      "ENTERING": 1,
+      "RESTING": 2
+    },
+    "heap": 8813958,
+    "canvas": [
+      1080,
+      1920
+    ],
+    "wallMs": 858,
+    "cpuMs": 854.9,
+    "jsHeap": 5570620
+  },
+  "giftCamera": {
+    "scale": 1.7154373315327704,
+    "x": 418.0760358542553,
+    "y": 1311.110145867884
+  },
+  "returned": "{\"mode\":\"CLUB: GROOVING\",\"camera\":{\"scale\":1.0173611742707658,\"x\":539.8475590649898,\"y\":980.0550135114006}}",
+  "captureWallMs": 6831.5,
+  "duringCapture": {
+    "n": 20,
+    "paint": {
+      "p50": 1.6,
+      "p95": 2.3
+    },
+    "frame": {
+      "p50": 33.3,
+      "p95": 50.1
+    },
+    "draw": {
+      "p50": 1.5,
+      "p95": 2.3
+    },
+    "chrome": {
+      "p50": 0.1,
+      "p95": 0.2
+    },
+    "kinds": {
+      "vine": 0.04,
+      "sign": 0.06,
+      "dj-booth": 0.03,
+      "eq": 0.01,
+      "plant": 0.04,
+      "person": 0.78,
+      "speakers": 0.01,
+      "decks": 0,
+      "sofa": 0.01,
+      "word": 0.03,
+      "stool": 0.01,
+      "table": 0.03,
+      "bar": 0.01,
+      "chair": 0.01,
+      "rope": 0.01
+    },
+    "people": 0.78,
+    "blit": 0.11,
+    "dancers": 20,
+    "camera": {
+      "scale": 1.0000000000000002,
+      "x": 539.9999999999999,
+      "y": 980.0000000000001
+    },
+    "mode": "CLUB: GROOVING",
+    "states": {
+      "SOCIALIZING": 8,
+      "DANCING": 1,
+      "RESTING": 6,
+      "WALKING": 5
+    },
+    "heap": 13664637,
+    "canvas": [
+      1080,
+      1920
+    ],
+    "wallMs": 590.8,
+    "cpuMs": 588.9,
+    "jsHeap": 10797188
+  }
+}

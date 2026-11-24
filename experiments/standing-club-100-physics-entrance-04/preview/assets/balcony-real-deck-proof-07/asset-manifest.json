@@ -1,0 +1,53 @@
+{
+  "mission": "04F-BALCONY-REAL-DECK-PROOF-07",
+  "scope": "east-lower-balcony-only",
+  "sourceFrame": { "width": 941, "height": 1672 },
+  "artLayers": [
+    {
+      "order": 1,
+      "id": "existing-rear-wall-and-windows",
+      "source": "approved flattened facade artwork",
+      "editable": false,
+      "treatment": "preserved above the deck rear joint; lower-bay baked facade and rail pixels are masked by the opaque deck polygon"
+    },
+    {
+      "order": 2,
+      "id": "deck-surface-and-mask",
+      "file": "east-lower-deck.svg",
+      "viewBox": "676 374 265 150",
+      "editable": true,
+      "groups": ["deck-surface-and-mask", "isometric-floor-tiles", "rear-wall-to-deck-joint", "structural-deck-edge"]
+    },
+    {
+      "order": 3,
+      "id": "director-owned-guests",
+      "actors": [8, 12],
+      "positionsChanged": false,
+      "motion": "existing fixed-anchor in-place animation"
+    },
+    {
+      "order": 4,
+      "id": "single-integrated-foreground-railing",
+      "file": "east-lower-front-rail.svg",
+      "viewBox": "676 420 270 100",
+      "editable": true,
+      "groups": ["east-lower-single-foreground-railing", "baluster-set", "railing-posts"],
+      "rendering": "the source layer masks the old baked rail; the sole restored rail follows the deck outer edge"
+    }
+  ],
+  "geometry": {
+    "deckPolygon": [[690,387],[941,437],[941,504],[690,454]],
+    "rearWallJoint": [[690,387],[941,437]],
+    "structuralFrontEdge": [[690,454],[941,504]],
+    "visibleRailBase": [[690,454],[941,504]],
+    "railHeightPx": 24,
+    "previousRailBase": [[690,441.94],[941,491.94]],
+    "rootCause": "The 04F-06 rail base was v=0.82, about 12 source pixels behind the visible deck outer edge at v=1.0. Fixed guest feet were only 6-12 source pixels behind that incorrect rail base, making them read as standing on the rail. The flat facade also retained no authored floor plane or structural deck edge. A full glass infill obscured too much of the guests and has been replaced by open balusters.",
+    "actorWorldAnchors": [{ "id": 8, "x": 25, "y": 19 }, { "id": 12, "x": 25, "y": 22 }],
+    "directorPositionsChanged": false,
+    "supportGeometryChanged": false,
+    "otherBalconyBaysChanged": false
+  },
+  "sourceArtConstraint": "The approved facade is flattened. This prototype uses its existing rear wall and windows plus two editable SVG layers for the missing deck and its one foreground rail. No hidden wall/window artwork or other bay has been regenerated.",
+  "ownerApproval": "pending"
+}

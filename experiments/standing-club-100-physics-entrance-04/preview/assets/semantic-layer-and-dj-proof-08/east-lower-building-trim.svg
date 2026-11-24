@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <defs>
+    <linearGradient id="east-column" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#170a28"/><stop offset=".28" stop-color="#57216d"/><stop offset=".62" stop-color="#26103c"/><stop offset="1" stop-color="#10081e"/>
+    </linearGradient>
+    <linearGradient id="east-trim-neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54eaff"/><stop offset=".52" stop-color="#ff56ea"/><stop offset="1" stop-color="#ffd95d"/>
+    </linearGradient>
+  </defs>
+  <g id="east-lower-building-foreground-trim" stroke-linejoin="round">
+    <path d="M676 365 L690 368 L690 459 L676 456 Z" fill="url(#east-column)" stroke="#180a2a" stroke-width="2"/>
+    <path d="M676 365 L690 368 M676 452 L690 455" fill="none" stroke="url(#east-trim-neon)" stroke-width="2.6"/>
+    <path d="M934 417 L941 418 L941 506 L934 505 Z" fill="url(#east-column)" stroke="#180a2a" stroke-width="2"/>
+    <path d="M934 417 L941 418 M934 500 L941 501" fill="none" stroke="url(#east-trim-neon)" stroke-width="2.6"/>
+    <path d="M690 387 L941 437" fill="none" stroke="#190b2d" stroke-width="2" opacity=".8"/>
+    <path d="M690 384 L941 434" fill="none" stroke="#ff59e8" stroke-width="1.2" opacity=".82"/>
+  </g>
+</svg>

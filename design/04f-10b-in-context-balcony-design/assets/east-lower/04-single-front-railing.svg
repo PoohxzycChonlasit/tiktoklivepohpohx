@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <title>East Lower single integrated foreground railing</title>
+  <desc>One open gold-and-magenta rail follows the source's isometric front edge at v=0.82. It is drawn after the two actual customer sprites.</desc>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff9d39"/><stop offset=".45" stop-color="#fff09a"/><stop offset="1" stop-color="#ffab42"/></linearGradient><filter id="railGlow" x="-.2" y="-.4" width="1.4" height="1.8"><feGaussianBlur stdDeviation="1.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g id="single-front-railing">
+    <path d="M690 442 941 492" fill="none" stroke="#180925" stroke-width="5" opacity=".95"/>
+    <path d="M690 419 941 469" fill="none" stroke="#471044" stroke-width="5"/>
+    <path d="M690 418 941 468" fill="none" stroke="url(#gold)" stroke-width="3.2" filter="url(#railGlow)"/>
+    <path d="M690 442 941 492" fill="none" stroke="#e73be5" stroke-width="2.4"/>
+    <path d="M690 440 941 490" fill="none" stroke="#ffd05b" stroke-width="1.4"/>
+    <g stroke-linecap="round">
+      <path d="M690 419 690 442M715.1 424 715.1 447M740.2 429 740.2 452M765.3 434 765.3 457M790.4 439 790.4 462M815.5 444 815.5 467M840.6 449 840.6 472M865.7 454 865.7 477M890.8 459 890.8 482M915.9 464 915.9 487M941 469 941 492" stroke="#5d1c79" stroke-width="3.4"/>
+      <path d="M690 419 690 442M715.1 424 715.1 447M740.2 429 740.2 452M765.3 434 765.3 457M790.4 439 790.4 462M815.5 444 815.5 467M840.6 449 840.6 472M865.7 454 865.7 477M890.8 459 890.8 482M915.9 464 915.9 487M941 469 941 492" stroke="url(#gold)" stroke-width="1.6"/>
+    </g>
+    <path d="M685 416 696 418.2 696 444.2 685 442Z" fill="#511c70" stroke="#ffca54" stroke-width="1.8"/>
+    <path d="M935 466.8 946 469 946 495 935 492.8Z" fill="#511c70" stroke="#ffca54" stroke-width="1.8"/>
+  </g>
+</svg>

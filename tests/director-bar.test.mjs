@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { WorldDirector } from '../public/src/world-director.mjs';
-import { BAR_LAYOUT } from '../public/src/bar-layout.mjs';
+import { BAR_LAYOUT, routeToTarget } from '../public/src/bar-layout.mjs';
 import { normalizeLiveEvent } from '../public/src/event-normalizer.mjs';
 
 const evt=(eventId, id='one', name='Guest')=>({type:'chat',eventId,timestampMs:1,viewer:{providerUserId:id,displayName:name},text:'BAR'});
@@ -14,6 +14,12 @@ test('bar flows through director with stable provider identity, movement, releas
  let sawInteraction=false,sawCompleted=false;for(let i=0;i<200;i++){step(d);const state=actor(d).action.state;sawInteraction ||= state==='interacting';sawCompleted ||= state==='completed';if(state==='resumed')break;}
  assert.ok(sawInteraction&&sawCompleted);assert.deepEqual(actor(d).position,BAR_LAYOUT.approach);assert.equal(d.project().bar.occupantId,null);assert.equal(actor(d).action.state,'resumed');
  assert.equal(d.ingest(evt('mock:b','one','Renamed')).accepted,true);step(d,2);assert.equal(actor(d).id,initial.id);assert.equal(d.project().characters.filter(c=>c.identityKey==='id:one').length,1);assert.equal(actor(d).action.eventId,'mock:b');
+});
+test('fractional route replanning can use the free endpoint of its current grid edge',()=>{
+ const route=routeToTarget({x:9.1,y:9},{x:11,y:4},BAR_LAYOUT,[{x:10,y:9}]);
+ assert.ok(route);
+ assert.deepEqual(route[0],{x:9.1,y:9});
+ assert.deepEqual(route[1],{x:9,y:9});
 });
 test('occupied requests cancel without replacing the active reservation; separate later request can succeed',()=>{
  const d=new WorldDirector();d.start();d.ingest(evt('mock:a'));step(d);d.ingest(evt('mock:b','two','Other'));step(d,3);

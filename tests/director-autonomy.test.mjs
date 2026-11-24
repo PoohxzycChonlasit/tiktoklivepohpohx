@@ -2,8 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { WorldDirector } from '../public/src/world-director.mjs';
-import { project, seedSceneActors } from '../experiments/full-2d-isometric-club-01/scene-geometry.mjs';
-import { boxesOverlap, danceStyleAt, poseFor, silhouetteBox } from '../public/src/party-dancer.mjs';
+import { seedSceneActors } from '../experiments/full-2d-isometric-club-01/scene-geometry.mjs';
 import { createLivingClubConfig } from '../experiments/full-environment-asset-rebuild-01/autonomy-config.mjs';
 
 const assetManifest = JSON.parse(readFileSync(new URL('../experiments/asset-registration-02/asset-manifest.json', import.meta.url), 'utf8'));
@@ -20,26 +19,13 @@ const mockComment = (eventId, text, providerUserId = 'mock-viewer') => ({
   viewer:{ providerUserId, displayName:'Mock Viewer', avatarRef:'assets/mock-portrait-v1.png' },
   text,
 });
-const autonomousBox = (actor, time) => {
-  const screen = project(actor.position.x, actor.position.y);
-  const kind = actor.autonomy.state === 'navigating' ? 'WALKING' : actor.autonomy.state === 'dancing' ? 'DANCING' : 'RESTING';
-  const phase = actor.seed * Math.PI * 2 + actor.id * 0.37;
-  const pose = kind === 'DANCING' ? danceStyleAt(time, phase, actor.id % 5) : poseFor(kind, time, phase, 2.4);
-  return silhouetteBox({ ...actor, x:screen.x, y:screen.y, scale:0.5 }, pose);
-};
-const viewerBox = actor => {
-  const screen = project(actor.position.x, actor.position.y);
-  return { left:screen.x-45, right:screen.x+45, top:screen.y-140, bottom:screen.y+8 };
-};
-
-test('five Director-owned NPCs move, dance, rest, and retain spacing for 180 simulated seconds without viewers', () => {
+test('five Director-owned NPCs move, dance, and rest for 180 simulated seconds without viewers', () => {
   const director = makeDirector();
   director.start();
   const initial = new Map(director.project().characters.filter(actor => actor.autonomy).map(actor => [actor.id, { ...actor.position }]));
   const states = new Map([...initial.keys()].map(id => [id, new Set()]));
   const dancedAt = new Map([...initial.keys()].map(id => [id, new Set()]));
   const lastState = new Map([...initial.keys()].map(id => [id, 'idle']));
-  let minimumSpacing = Infinity;
   let zeroViewerSamples = 0;
 
   for (let tick = 0; tick < 1800; tick += 1) {
@@ -67,10 +53,7 @@ test('five Director-owned NPCs move, dance, rest, and retain spacing for 180 sim
       assert.equal(livingConfig.layout.blocked.some(point => point.x === nearest.x && point.y === nearest.y) && !reservedSeat, false, `actor ${actor.id} entered blocked cell ${nearest.x},${nearest.y}`);
       for (let otherIndex = index + 1; otherIndex < actors.length; otherIndex += 1) {
         const other = actors[otherIndex];
-        const distance = Math.hypot(actor.position.x - other.position.x, actor.position.y - other.position.y);
-        minimumSpacing = Math.min(minimumSpacing, distance);
-        assert.ok(distance >= 1.65 - 1e-6, `actors ${actor.id}/${other.id} violated spacing: ${distance}`);
-        assert.equal(boxesOverlap(autonomousBox(actor, tick / 10), autonomousBox(other, tick / 10)), false, `actors ${actor.id}/${other.id} silhouettes overlap`);
+        assert.equal(Number.isFinite(other.position.x) && Number.isFinite(other.position.y), true);
       }
     }
   }
@@ -84,7 +67,6 @@ test('five Director-owned NPCs move, dance, rest, and retain spacing for 180 sim
     assert.ok(dancedAt.get(actor.id).size >= 3, `actor ${actor.id} did not visit enough distinct destinations`);
   }
   assert.equal(zeroViewerSamples, 1800);
-  assert.ok(minimumSpacing >= 1.65);
 });
 
 test('viewer JOIN reserves a non-NPC identity and the Director completes the existing BAR lifecycle alongside the autonomous cast', () => {
@@ -106,7 +88,6 @@ test('viewer JOIN reserves a non-NPC identity and the Director completes the exi
   const lifecycle = new Set();
   let previousPosition = { ...viewer.position };
   let moved = false;
-  let minimumViewerSpacing = Infinity;
   for (let tick = 0; tick < 1200; tick += 1) {
     step(director);
     const snapshot = director.project();
@@ -118,10 +99,7 @@ test('viewer JOIN reserves a non-NPC identity and the Director completes the exi
     assert.equal(npcs.length, 5);
     assert.equal(snapshot.characters.filter(actor => actor.identityKey === 'id:mock-viewer').length, 1);
     for (const npc of npcs) {
-      const distance = Math.hypot(viewer.position.x - npc.position.x, viewer.position.y - npc.position.y);
-      minimumViewerSpacing = Math.min(minimumViewerSpacing, distance);
-      assert.ok(distance >= 1.65 - 1e-6, `viewer/NPC spacing violated: ${distance}`);
-      assert.equal(boxesOverlap(viewerBox(viewer), autonomousBox(npc, tick / 10)), false, `viewer/NPC silhouettes overlap with NPC ${npc.id}`);
+      assert.equal(Number.isFinite(npc.position.x) && Number.isFinite(npc.position.y), true);
     }
     if (viewer.action?.state === 'resumed') break;
   }
@@ -131,10 +109,64 @@ test('viewer JOIN reserves a non-NPC identity and the Director completes the exi
   assert.deepEqual(viewer.position, livingConfig.layout.approach);
   assert.equal(director.project().bar.occupantId, null);
   assert.equal(viewer.lastBarResult.state, 'completed');
-  assert.ok(minimumViewerSpacing >= 1.65);
 });
 
-test('a blocked NPC destination is released after bounded replanning without moving the actor through the blocker', () => {
+test('viewer JOIN -> BAR passes through the autonomous crowd after 20 seconds of NPC movement', () => {
+  const director = makeDirector();
+  director.start();
+  step(director, 200);
+  assert.equal(director.ingest(mockComment('edge-replan:join', 'JOIN')).accepted, true);
+  step(director, 10);
+  assert.equal(director.ingest(mockComment('edge-replan:bar', 'BAR')).accepted, true);
+
+  const viewer = director.characters.find(actor => actor.identityKey === 'id:mock-viewer');
+  const initial = { ...viewer.position };
+  for (let tick = 0; tick < 1200 && viewer.action?.state !== 'resumed'; tick += 1) step(director);
+
+  assert.notDeepEqual(viewer.position, initial, 'the viewer must move from the actual world spawn');
+  assert.equal(viewer.action.state, 'resumed');
+  assert.equal(viewer.action?.blockedBarSteps?.length || 0, 0, 'actor overlap does not create a collision-triggered BAR replan');
+  assert.deepEqual(viewer.position, livingConfig.layout.approach);
+  assert.equal(director.project().bar.occupantId, null);
+  assert.equal(viewer.lastBarResult.state, 'completed');
+});
+
+test('Director defaults to actor pass-through and allows autonomous actors to cross head-on', () => {
+  const director = new WorldDirector({ random:() => 0 });
+  const layout = { width:8, height:8, blocked:[{x:3,y:3}], speed:2, approach:{x:7,y:7} };
+  const actors = [
+    { id:0, start:{x:1,y:2}, activityIds:['cross-a'] },
+    { id:1, start:{x:5,y:2}, activityIds:['cross-b'] },
+    { id:2, start:{x:1,y:5}, activityIds:['still-c'] },
+    { id:3, start:{x:5,y:5}, activityIds:['still-d'] },
+    { id:4, start:{x:3,y:7}, activityIds:['still-e'] },
+  ];
+  const activities = [
+    { id:'cross-a', kind:'dance', target:{x:5,y:2}, durationSeconds:[1,1], cooldownSeconds:[1,1] },
+    { id:'cross-b', kind:'dance', target:{x:1,y:2}, durationSeconds:[1,1], cooldownSeconds:[1,1] },
+    { id:'still-c', kind:'dance', target:{x:1,y:6}, durationSeconds:[1,1], cooldownSeconds:[1,1] },
+    { id:'still-d', kind:'dance', target:{x:5,y:6}, durationSeconds:[1,1], cooldownSeconds:[1,1] },
+    { id:'still-e', kind:'dance', target:{x:4,y:7}, durationSeconds:[1,1], cooldownSeconds:[1,1] },
+  ];
+  director.configureAutonomy({
+    actors, activities, layout, speed:2, minimumSpacing:0.2, idleSeconds:[0.01,0.01],
+    collision:{basisX:[1,0],basisY:[0,1],halfWidth:1,top:1,bottom:0},
+    viewerCollision:{halfWidth:1,top:1,bottom:0},
+  });
+  director.start();
+  const visited = [];
+  for (let tick=0; tick<30; tick+=1) {
+    director.advance(0.1);
+    const [a,b] = director.characters;
+    visited.push(Math.abs(a.position.x-b.position.x));
+  }
+  assert.ok(Math.min(...visited) < 0.25, 'the two actors should pass through the same world corridor');
+  assert.ok(director.characters[0].position.x > director.characters[1].position.x, 'the actors should emerge past one another');
+  assert.equal(director.characters[0].autonomy.state,'dancing');
+  assert.equal(director.characters[1].autonomy.state,'dancing');
+});
+
+test('a stationary NPC in a walking route does not block the mover or cause a route retry', () => {
   const director = makeDirector();
   director.start();
   const mover = director.characters[1];
@@ -150,12 +182,20 @@ test('a blocked NPC destination is released after bounded replanning without mov
     activityId:null, activityKind:null, destination:null, route:null, index:0,
   });
 
-  step(director, 20);
-  assert.deepEqual(mover.position, originalPosition, 'the mover must not pass through a stationary actor');
+  let minimumDistance = Infinity;
+  for (let tick=0;tick<20;tick+=1) {
+    step(director);
+    minimumDistance = Math.min(minimumDistance,Math.hypot(mover.position.x-blocker.position.x,mover.position.y-blocker.position.y));
+  }
+  assert.notDeepEqual(mover.position, originalPosition, 'the mover keeps advancing through a stationary actor');
+  assert.ok(minimumDistance < 0.25, 'the mover and stationary NPC occupy the same route position');
+  assert.equal(mover.autonomy.diagnostics.movementBlockedByActor,0);
   assert.deepEqual(blocker.position, blockedStep);
-  assert.equal(mover.autonomy.state, 'idle', 'an unreachable activity must be released within the bounded wait');
-  assert.equal(mover.autonomy.destination, null);
-  assert.equal(mover.autonomy.blockedFor, 0);
+});
+
+test('Director rejects a configuration that re-enables actor-to-actor blocking', () => {
+  const director=new WorldDirector();
+  assert.throws(()=>director.configureAutonomy({...livingConfig,actorContact:'solid'}),/requires actorContact: soft/);
 });
 
 test('autonomy rejects blocked actor starts and preserves a fallback for non-configured legacy Directors', () => {

@@ -1,0 +1,133 @@
+{
+  "mission": "04F-16-PRODUCTION-BALCONY-ART-GATE",
+  "identity": "local-04f16-production-balcony-art-gate-4adaaba0ff1962d91b30139ee48955e9c2ad1fa4ff19dbfce28b287244f49ba8",
+  "identitySha256": "4adaaba0ff1962d91b30139ee48955e9c2ad1fa4ff19dbfce28b287244f49ba8",
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "worktree": {
+    "statusEntriesAtTaskStart": 67,
+    "statusEntriesAtReceipt": 68,
+    "countIncludesThisMissionArtifacts": true,
+    "gitWrites": "none"
+  },
+  "scope": {
+    "runtimeModified": false,
+    "directorModified": false,
+    "actorAnchorsModified": false,
+    "otherBalconiesModified": false,
+    "paidServicesUsed": false,
+    "packagesInstalled": false
+  },
+  "identityMethod": "SHA-256 over path-sorted repo-relative path, tab, file SHA-256 rows joined by LF; receipt excludes itself and CHECKPOINT.md.",
+  "files": [
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-assembled-east-lower-without-guests-873x660.png",
+      "sha256": "f718dc7d13528b332b5fa21563c50629adb4c0fb77f3909ed26015770596d66e",
+      "bytes": 848579
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/layer-manifest.json",
+      "sha256": "7bd4fb3321e9db86835a0e7a31a6687d0b55b66a453fd0bb507d588a8f9ac443",
+      "bytes": 4996
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/geometry-map.json",
+      "sha256": "6a03dd0e1bad249c0989150d1287eb144f96c67d9b0924b4e44c7646810c8f71",
+      "bytes": 14197
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/README.md",
+      "sha256": "708ddde89b351c4ed48ca7e5b8ebaac41a3c6940888acfca074ac966f61d722b",
+      "bytes": 6478
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/source-identity.json",
+      "sha256": "412b47efeb6cd3e85da9ebe22d9a173a656aaf61cc778405a407637cb99669b9",
+      "bytes": 4433
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/asset-manifest.json",
+      "sha256": "9192c3258d57b7e67cbb174061139909b69a9d93437b2af175dbbf70aaabe43d",
+      "bytes": 5063
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/assets/candidate-01/01-rear-wall-draft.png",
+      "sha256": "4c6415b7c822cac771835cb62bfd87de3288a8f2efbd2d6487b9459a6d061b88",
+      "bytes": 953883
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/assets/candidate-01/02-windows-light-revision-01.png",
+      "sha256": "c16600d5d9a2ad315d18e38a7fbfb9b6e6a5052513db02e1810b5b5a8fdc55de",
+      "bytes": 577695
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/authoring-prompts.md",
+      "sha256": "5821936d25c8410c6671b0a750e78d71175bfd83397e94a04d4b10e1b41b7e16",
+      "bytes": 1874
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/evidence/e3-architectural-candidate-composite-01.png",
+      "sha256": "05e6821469ce5aaf3af2f34229b155c0f29b4047292599c8b3718f768cca36c0",
+      "bytes": 1583579
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/evidence/e3-candidate-01-review-board.png",
+      "sha256": "e598994681df1c1161f554a252d4ce5cf5ff303cf28176c06b110bc3c6975cf3",
+      "bytes": 2006730
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/evidence/iterations/02-windows-light-initial-rejected.png",
+      "sha256": "110db41b39db40e22d927d48eaca5ff3db22b384b04ee54618119716b2420701",
+      "bytes": 868348
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/inputs/e3-approved-master-crop-3x.png",
+      "sha256": "cb2a0db4063fb1404ab58a5bed683af25080b5ff2ee3e7853420e9340f9560c1",
+      "bytes": 155340
+    },
+    {
+      "path": "design/04f-16-production-balcony-art-gate/README.md",
+      "sha256": "e59db863700fc159d09e896ebf611204efb402ba5448e4dda0a0153d74f81ca4",
+      "bytes": 4130
+    },
+    {
+      "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+      "sha256": "a27e4a765da97f78a65866d6d59aee4e6c064b9327a3034ebc1e7285e4e7c608",
+      "bytes": 4157176
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "sha256": "96ab05e626afba60f7c067ce52942666e9dc3c2a2a644b9337eb150797486952",
+      "bytes": 151282
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "sha256": "1e31fc344325a327f0702b118266ddb95d20371ac2adb185df495ed39d5be18d",
+      "bytes": 38167
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "sha256": "3750960eb68280dd167ae0920bbc0eebc5b25c91543131d5c8d9e6b7c69446f9",
+      "bytes": 95713
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "sha256": "01218d3d7352507071cbad906d3f6a4a9abe60aa7b6393097a35d1b0a65ab67c",
+      "bytes": 33065
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+      "sha256": "3cd742fa448bd0d6eab0589bd05fe6b50bcb7f2e321fe268f69eb07143d55cc2",
+      "bytes": 3306
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-runtime-manifest.json",
+      "sha256": "6b82b855da4af9705c623a7af3280b4ac9e79531e96a7d400a821201d1337fb1",
+      "bytes": 12536
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c",
+      "bytes": 13701
+    }
+  ]
+}

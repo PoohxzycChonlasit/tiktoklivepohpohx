@@ -1,0 +1,42 @@
+{
+  "mission": "04F-RIGHT-WING-ART-CONTINUITY-PROOF",
+  "artifactMode": "static-design-only",
+  "referenceFramePx": { "width": 941, "height": 1670 },
+  "captures": {
+    "full": { "width": 1080, "height": 1920 },
+    "mobile": { "width": 360, "height": 640 },
+    "sourceScale": { "width": 941, "height": 1670 }
+  },
+  "sourceGeometry": {
+    "rightWingBoundary": "M 671 0 L 690 280 L 690 680 L 941 680 L 941 0 Z",
+    "eastUpper": {
+      "artQuad": [[690, 287], [941, 337], [941, 404], [690, 354]],
+      "supportQuad": [[690, 291.02], [941, 341.02], [941, 389.26], [690, 339.26]],
+      "frontRailLine": [[690, 341.94], [941, 391.94]],
+      "usableQuad": [[710.08, 299.84], [920.92, 341.84], [920.92, 380.44], [710.08, 338.44]]
+    },
+    "eastLower": {
+      "artQuad": [[690, 387], [941, 437], [941, 504], [690, 454]],
+      "supportQuad": [[690, 391.02], [941, 441.02], [941, 489.26], [690, 439.26]],
+      "frontRailLine": [[690, 441.94], [941, 491.94]],
+      "usableQuad": [[710.08, 399.84], [920.92, 441.84], [920.92, 480.44], [710.08, 438.44]]
+    }
+  },
+  "actors": [
+    { "id": 8, "zone": "east-lower-balcony", "world": { "x": 25, "y": 19 }, "foot": { "x": 715.1, "y": 435.684 }, "bodyFrame": { "width": 45.33, "height": 68 }, "frameLeft": 692.435, "nearestUsableDeckEdgeMargin": 3.68, "railClearance": 11.256, "renderScale": 0.68 },
+    { "id": 12, "zone": "east-lower-balcony", "world": { "x": 25, "y": 22 }, "foot": { "x": 865.7, "y": 465.684 }, "bodyFrame": { "width": 45.33, "height": 68 }, "railClearance": 11.256, "renderScale": 0.68 }
+  ],
+  "actor8DesignOnlyAlternative": {
+    "world": { "x": 24.5, "y": 20 },
+    "foot": { "x": 765.3, "y": 432.284 },
+    "frameLeft": 742.635,
+    "nearestUsableDeckEdgeMargin": 16.8,
+    "railClearance": 24.656,
+    "bodyFrameGapToActor12": 55.07,
+    "actor12Moves": false,
+    "runtimeChanged": false
+  },
+  "nearbyPlant": { "anchor": { "x": 777.5, "y": 588 }, "source": "approved vegetation-layer.png" },
+  "designSource": { "path": "assets/right-wing-architecture-generated-rgb-942x1670.png", "dimensions": [942, 1670], "format": "RGB", "alphaSource": "approved architecture-layer.png" },
+  "interpretation": "Actor anchors and support polygons remain the existing runtime values. The alternative only repositions actor 8 inside this static concept to demonstrate improved frame/deck inset; it is not a director or runtime edit. East Upper artwork is shown empty because its generated deck does not align to existing East Upper actor anchors."
+}

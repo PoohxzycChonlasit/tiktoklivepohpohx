@@ -1,0 +1,237 @@
+{
+  "join": {
+    "current": "join",
+    "who": "คุณพลอย",
+    "dancers": 20,
+    "camera": {
+      "scale": 1.1339282769834795,
+      "x": 476.25716363888534,
+      "y": 1178.516190827625
+    }
+  },
+  "comment": {
+    "current": null,
+    "who": null,
+    "dancers": 20
+  },
+  "gift": {
+    "current": "solo",
+    "who": "คุณพลอย",
+    "worldMode": "GIFT FOCUS",
+    "focusLabel": "✦ GIFT FOCUS · คุณพลอย ✦",
+    "camera": {
+      "scale": 1.8484146127991805,
+      "x": 487.4844013105446,
+      "y": 1283.6998377589177
+    },
+    "dancers": 20
+  },
+  "returned": {
+    "current": null,
+    "worldMode": "CLUB: GROOVING",
+    "focusLabel": "✦ THE FLOOR IS YOURS ✦",
+    "camera": {
+      "scale": 1.0094426470574651,
+      "x": 541.0856649408385,
+      "y": 979.6191844702045
+    },
+    "dancers": 20
+  },
+  "poses": [
+    {
+      "id": 2,
+      "y": 809.76,
+      "state": "SOCIALIZING",
+      "armL": -0.2908222345048915,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 0,
+      "y": 809.76,
+      "state": "DANCING",
+      "armL": -2.7,
+      "armR": 2.6647881437738956,
+      "legL": -0.08216099786091097,
+      "legR": 0.08216099786091097
+    },
+    {
+      "id": 4,
+      "y": 894.24,
+      "state": "RESTING",
+      "armL": -0.12,
+      "armR": 0.16,
+      "legL": 0.2,
+      "legR": -0.12
+    },
+    {
+      "id": 3,
+      "y": 908.3200000000002,
+      "state": "SOCIALIZING",
+      "armL": -0.15,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 1,
+      "y": 915.3600000000001,
+      "state": "DANCING",
+      "armL": -0.05,
+      "armR": 1.7,
+      "legL": 0.85,
+      "legR": -0.35
+    },
+    {
+      "id": 6,
+      "y": 929.44,
+      "state": "SOCIALIZING",
+      "armL": -0.7736123141000661,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 5,
+      "y": 978.72,
+      "state": "SOCIALIZING",
+      "armL": -0.15,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 7,
+      "y": 1035.04,
+      "state": "SOCIALIZING",
+      "armL": -0.15,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 8,
+      "y": 1042.08,
+      "state": "RESTING",
+      "armL": -0.12,
+      "armR": 0.16,
+      "legL": 0.2,
+      "legR": -0.12
+    },
+    {
+      "id": 9,
+      "y": 1112.48,
+      "state": "SOCIALIZING",
+      "armL": -0.15,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 10,
+      "y": 1140.6399999999999,
+      "state": "SOCIALIZING",
+      "armL": -0.6103324353713412,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 11,
+      "y": 1218.08,
+      "state": "RESTING",
+      "armL": -0.12,
+      "armR": 0.16,
+      "legL": 0.2,
+      "legR": -0.12
+    },
+    {
+      "id": 15,
+      "y": 1274.4,
+      "state": "SOCIALIZING",
+      "armL": -0.7719672472124415,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 12,
+      "y": 1281.44,
+      "state": "SOCIALIZING",
+      "armL": -0.15,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 13,
+      "y": 1309.6,
+      "state": "SOCIALIZING",
+      "armL": -0.15,
+      "armR": 0.32,
+      "legL": 0.04,
+      "legR": -0.04
+    },
+    {
+      "id": 14,
+      "y": 1337.7600000000002,
+      "state": "RESTING",
+      "armL": -2.551478604500635,
+      "armR": 2.7,
+      "legL": 0.34654992283185254,
+      "legR": -0.34654992283185254
+    },
+    {
+      "id": 16,
+      "y": 1358.88,
+      "state": "SOCIALIZING",
+      "armL": -0.05,
+      "armR": 1.7,
+      "legL": 0.85,
+      "legR": -0.35
+    },
+    {
+      "id": 17,
+      "y": 1401.1200000000001,
+      "state": "SOCIALIZING",
+      "armL": -1.35,
+      "armR": 0.15,
+      "legL": -0.2,
+      "legR": 0.4
+    },
+    {
+      "id": 18,
+      "y": 1429.28,
+      "state": "RESTING",
+      "armL": 1.0727940636773228,
+      "armR": 2.15,
+      "legL": -0.7,
+      "legR": 0.15
+    },
+    {
+      "id": 19,
+      "y": 1450.4,
+      "state": "SOCIALIZING",
+      "armL": -0.6103424186289358,
+      "armR": 0.42,
+      "legL": 0.10344696664616074,
+      "legR": -0.10344696664616074
+    }
+  ],
+  "paintN": 360,
+  "paintP50": 2.399999976158142,
+  "paintP95": 5,
+  "frameN": 89,
+  "frameP50": 33.30000000000291,
+  "frameP95": 50,
+  "webmBytes": 514319,
+  "captureNote": "MediaRecorder returned 0 bytes. playback.webm is 20 real 1080x1920 iframe screenshots, 8 fps, VP8, 2.5s. Screencast jpegs were the studio chrome and were discarded.",
+  "screencastFrames": 89,
+  "frameBox": {
+    "x": 160,
+    "y": 146,
+    "width": 1080,
+    "height": 1920
+  }
+}

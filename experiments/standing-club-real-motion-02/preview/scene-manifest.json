@@ -1,0 +1,45 @@
+{
+  "mission": "STANDING-CLUB-REAL-MOTION-02",
+  "status": "local implementation candidate; owner visual review required",
+  "sourceCheckpoint": {
+    "branch": "codex/full-project-recovery-and-github-sync-01",
+    "commit": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0"
+  },
+  "authority": {
+    "sceneVisual": "NO_CHILL_CLUB_APPROVED_MASTER_REFERENCE_AND_GAMEPLAY_PACK_2026-11-14/01_FULL_CLUB_VISUAL_MASTER.png",
+    "worldState": "public/src/world-director.mjs",
+    "events": "public/src/mock-event-source.mjs -> public/src/event-normalizer.mjs -> WorldDirector.ingest"
+  },
+  "layout": {
+    "projection": "540 + (worldX-worldY)*47, 640 + (worldX+worldY)*23.5",
+    "standingTables": [
+      {"id":"round-neon","sprite":"assets/cocktail-table-round.png","world":[3,6],"interactionAnchor":[3,5],"approachPoints":[[2,6],[4,6],[3,5],[3,7]],"collisionCell":[3,6],"renderHeight":92},
+      {"id":"hex-purple","sprite":"assets/cocktail-table-hex.png","world":[4,10],"interactionAnchor":[4,9],"approachPoints":[[3,10],[5,10],[4,9],[4,11]],"collisionCell":[4,10],"renderHeight":92},
+      {"id":"square-crystal","sprite":"assets/cocktail-table-square.png","world":[8,12],"interactionAnchor":[8,11],"approachPoints":[[7,12],[9,12],[8,11],[8,13]],"collisionCell":[8,12],"renderHeight":92}
+    ],
+    "bar": {"sprite":"assets/bar-counter-front-standing.png","interaction":"existing Director BAR approach at [12,3]","seating":"none"},
+    "navigation": "Director grid plus static blocked table/bar cells; actor contact is soft/nonblocking"
+  },
+  "motion": {
+    "walkFrames": 8,
+    "walkPhase": "accumulated travelled world distance; no phase advance when stopped",
+    "facing": "8-way projected direction classification, with horizontal mirror for leftward projected motion",
+    "danceBpm": 120,
+    "danceRoutines": ["shuffle","heel-toe","robot","disco-point","funky-sidestep","running-man","chicken-wing","spin","wave","arm-swing","cross-step","playful-stomp"],
+    "activeNPCs": ["Maya Vale","Kenji Mori","Zuri Kade","Malcolm Rey","Iris Sol"],
+    "viewerHead": "existing circular mock profile image attached to body neck anchor"
+  },
+  "assets": [
+    {"file":"assets/standing-cocktail-tables-source-sheet.png","role":"source sheet for three distinct transparent game sprites","provenance":"Built-in image generation guided by the approved 2026-11-14 master; no external download"},
+    {"file":"assets/cocktail-table-round.png","role":"isolated standing cocktail table; alpha-preserving crop of the generated source sheet"},
+    {"file":"assets/cocktail-table-hex.png","role":"isolated standing cocktail table; alpha-preserving crop of the generated source sheet"},
+    {"file":"assets/cocktail-table-square.png","role":"isolated standing cocktail table; alpha-preserving crop of the generated source sheet"},
+    {"file":"assets/bar-counter-front-standing.png","role":"stool-free repaired version of the registered full bar sprite","provenance":"Localized built-in image edit of the registered bar source; original shared art is preserved"}
+  ],
+  "constraints": [
+    "New scene does not register a seating object, seat reservation, seating activity, VIP privilege or seated renderer state.",
+    "Legacy sofa APIs and old experiments are preserved and are not configured by this scene.",
+    "Static balcony artwork is not counted as simulated NPCs.",
+    "Visual acceptance is pending owner review."
+  ]
+}

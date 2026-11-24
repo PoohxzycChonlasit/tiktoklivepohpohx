@@ -1,0 +1,81 @@
+{
+  "sheet": {
+    "path": "F:\\Projects\\tiktoklivepohpohx\\design\\reference\\orange-buddy\\concept-mascot.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "bb3223004238fbbc4c62331da721455d60843b63a5c72a31049175218ab0a536"
+  },
+  "front_box": {
+    "x": 21,
+    "y": 188,
+    "right": 452,
+    "bottom": 673,
+    "width": 432,
+    "height": 486,
+    "center_x": 236
+  },
+  "crop": {
+    "x": 8,
+    "y": 168,
+    "width": 460,
+    "height": 542
+  },
+  "parts_px": {
+    "head_orange": [
+      92,
+      188,
+      381,
+      397
+    ],
+    "eye_left": [
+      158,
+      268,
+      217,
+      300
+    ],
+    "eye_right": [
+      256,
+      268,
+      315,
+      300
+    ],
+    "chin_center_y": 397,
+    "ring_outer": [
+      156,
+      418,
+      316,
+      577
+    ],
+    "ring_center": [
+      236,
+      498
+    ],
+    "ring_stroke_px": 14,
+    "arm_left": [
+      21,
+      444,
+      91,
+      537
+    ],
+    "arm_right": [
+      381,
+      445,
+      452,
+      537
+    ],
+    "foot_left": [
+      97,
+      593,
+      220,
+      673
+    ],
+    "foot_right": [
+      251,
+      593,
+      375,
+      673
+    ],
+    "shirt_center_bottom": 646,
+    "sleeve_top_y": 380
+  }
+}

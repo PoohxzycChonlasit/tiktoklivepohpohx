@@ -1,0 +1,83 @@
+{
+  "walk": {
+    "time": 0.9000000000000004,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "ready": true,
+    "state": "WALKING",
+    "gx": 1.15,
+    "gy": 3.476512287334593,
+    "paintN": 61,
+    "paintP50": 0.5999999642372131,
+    "paintP95": 4.5
+  },
+  "sit": {
+    "time": 6.133300000000001,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "ready": true,
+    "state": "SITTING",
+    "gx": 1.25,
+    "gy": 0.32999999999999985,
+    "paintN": 95,
+    "paintP50": 0.5,
+    "paintP95": 2.199999988079071
+  },
+  "zoom": {
+    "time": 5.9833,
+    "zoom": 1.2,
+    "panX": 0,
+    "panY": 0,
+    "ready": true,
+    "state": "SITTING",
+    "gx": 1.25,
+    "gy": 0.32999999999999985,
+    "paintN": 128,
+    "paintP50": 0.5,
+    "paintP95": 1.899999976158142
+  },
+  "small": {
+    "time": 5.800000000000001,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "ready": true,
+    "state": "SITTING",
+    "gx": 1.25,
+    "gy": 0.32999999999999985,
+    "paintN": 149,
+    "paintP50": 0.5,
+    "paintP95": 1.5
+  },
+  "wide": {
+    "time": 5.9,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "ready": true,
+    "state": "SITTING",
+    "gx": 1.25,
+    "gy": 0.32999999999999985,
+    "paintN": 172,
+    "paintP50": 0.5,
+    "paintP95": 1.5
+  },
+  "paints": {
+    "time": 5.9166,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "ready": true,
+    "state": "SITTING",
+    "gx": 1.25,
+    "gy": 0.32999999999999985,
+    "paintN": 173,
+    "paintP50": 0.5,
+    "paintP95": 1.5
+  },
+  "chairs": 1,
+  "floors": 2,
+  "playback": "playback.webm"
+}

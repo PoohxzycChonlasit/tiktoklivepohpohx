@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "mission": "04F-CUSTOMER-CHARACTER-REDESIGN-02",
+  "canvasPx": {
+    "width": 256,
+    "height": 384
+  },
+  "renderHeightPx": 100,
+  "profileHeadRadiusPx": 12,
+  "characters": [
+    {
+      "id": "vampire-aristocrat",
+      "name": "Vesper Vane",
+      "category": "Vampire aristocrat",
+      "sourceFile": "assets/customer-redesign-02/source/01-vampire-aristocrat-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/01-vampire-aristocrat-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/01-vampire-aristocrat-portrait.png",
+      "maskProfile": "cape",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 128.0,
+        "y": 105.6
+      },
+      "portraitCenterPx": {
+        "x": 128.0,
+        "y": 44.16
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 128,
+        "y": 52
+      },
+      "sourceBytes": 2665679,
+      "bodyBytes": 167754,
+      "portraitBytes": 40208
+    },
+    {
+      "id": "layered-witch",
+      "name": "Mira Moonlace",
+      "category": "Layered witch",
+      "sourceFile": "assets/customer-redesign-02/source/02-layered-witch-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/02-layered-witch-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/02-layered-witch-portrait.png",
+      "maskProfile": "witch",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 130.56,
+        "y": 113.28
+      },
+      "portraitCenterPx": {
+        "x": 130.56,
+        "y": 51.84
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 131,
+        "y": 56
+      },
+      "sourceBytes": 2376235,
+      "bodyBytes": 141314,
+      "portraitBytes": 36651
+    },
+    {
+      "id": "banana-partygoer",
+      "name": "Peel Good",
+      "category": "Food costume",
+      "sourceFile": "assets/customer-redesign-02/source/03-banana-partygoer-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/03-banana-partygoer-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/03-banana-partygoer-portrait.png",
+      "maskProfile": "banana",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 130.56,
+        "y": 132.48
+      },
+      "portraitCenterPx": {
+        "x": 130.56,
+        "y": 71.04
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 131,
+        "y": 71
+      },
+      "sourceBytes": 1958084,
+      "bodyBytes": 99219,
+      "portraitBytes": 36439
+    },
+    {
+      "id": "astronaut",
+      "name": "Nova Orbit",
+      "category": "Space partygoer",
+      "sourceFile": "assets/customer-redesign-02/source/04-astronaut-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/04-astronaut-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/04-astronaut-portrait.png",
+      "maskProfile": "astronaut",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 130.56,
+        "y": 115.2
+      },
+      "portraitCenterPx": {
+        "x": 130.56,
+        "y": 53.76
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 131,
+        "y": 56
+      },
+      "sourceBytes": 2295989,
+      "bodyBytes": 146588,
+      "portraitBytes": 43271
+    },
+    {
+      "id": "glam-disco",
+      "name": "Diva Dynamo",
+      "category": "Glam disco",
+      "sourceFile": "assets/customer-redesign-02/source/05-glam-disco-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/05-glam-disco-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/05-glam-disco-portrait.png",
+      "maskProfile": "disco",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 125.44,
+        "y": 111.36
+      },
+      "portraitCenterPx": {
+        "x": 125.44,
+        "y": 49.92
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 125,
+        "y": 52
+      },
+      "sourceBytes": 2253211,
+      "bodyBytes": 123398,
+      "portraitBytes": 39036
+    },
+    {
+      "id": "cyberpunk-streetwear",
+      "name": "Kira Voltage",
+      "category": "Cyberpunk streetwear",
+      "sourceFile": "assets/customer-redesign-02/source/06-cyberpunk-streetwear-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/06-cyberpunk-streetwear-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/06-cyberpunk-streetwear-portrait.png",
+      "maskProfile": "streetwear",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 128.0,
+        "y": 96.0
+      },
+      "portraitCenterPx": {
+        "x": 128.0,
+        "y": 34.56
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 128,
+        "y": 40
+      },
+      "sourceBytes": 2005893,
+      "bodyBytes": 104622,
+      "portraitBytes": 33554
+    },
+    {
+      "id": "gothic-formalwear",
+      "name": "Silas Noct",
+      "category": "Gothic formalwear",
+      "sourceFile": "assets/customer-redesign-02/source/07-gothic-formalwear-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/07-gothic-formalwear-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/07-gothic-formalwear-portrait.png",
+      "maskProfile": "gothic",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 130.56,
+        "y": 90.24
+      },
+      "portraitCenterPx": {
+        "x": 130.56,
+        "y": 28.8
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 131,
+        "y": 35
+      },
+      "sourceBytes": 1893848,
+      "bodyBytes": 94462,
+      "portraitBytes": 32275
+    },
+    {
+      "id": "fantasy-fairy",
+      "name": "Lumi Starfall",
+      "category": "Fantasy magic",
+      "sourceFile": "assets/customer-redesign-02/source/08-fantasy-fairy-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "maskProfile": "fairy",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 133.12,
+        "y": 103.68
+      },
+      "portraitCenterPx": {
+        "x": 133.12,
+        "y": 42.24
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 133,
+        "y": 46
+      },
+      "sourceBytes": 2495551,
+      "bodyBytes": 151282,
+      "portraitBytes": 38167
+    },
+    {
+      "id": "plush-red-panda",
+      "name": "Pip Paws",
+      "category": "Plush mascot",
+      "sourceFile": "assets/customer-redesign-02/source/09-plush-animal-mascot-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/09-plush-animal-mascot-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/09-plush-animal-mascot-portrait.png",
+      "maskProfile": "mascot",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 135.68,
+        "y": 157.01
+      },
+      "portraitCenterPx": {
+        "x": 135.68,
+        "y": 95.57
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 42.67,
+        "width": 256.0,
+        "height": 341.33
+      },
+      "headCutoutCenterPx": {
+        "x": 136,
+        "y": 97
+      },
+      "sourceBytes": 1896550,
+      "bodyBytes": 142805,
+      "portraitBytes": 43966
+    },
+    {
+      "id": "pirate-party",
+      "name": "Captain Fizz",
+      "category": "Pirate party",
+      "sourceFile": "assets/customer-redesign-02/source/10-pirate-party-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/10-pirate-party-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/10-pirate-party-portrait.png",
+      "maskProfile": "pirate",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 133.12,
+        "y": 107.52
+      },
+      "portraitCenterPx": {
+        "x": 133.12,
+        "y": 46.08
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 133,
+        "y": 50
+      },
+      "sourceBytes": 2458050,
+      "bodyBytes": 144574,
+      "portraitBytes": 39578
+    },
+    {
+      "id": "luxury-masquerade",
+      "name": "Marquis Morrow",
+      "category": "Luxury masquerade",
+      "sourceFile": "assets/customer-redesign-02/source/11-luxury-masquerade-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/11-luxury-masquerade-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/11-luxury-masquerade-portrait.png",
+      "maskProfile": "masquerade",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 130.56,
+        "y": 92.16
+      },
+      "portraitCenterPx": {
+        "x": 130.56,
+        "y": 30.72
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 131,
+        "y": 35
+      },
+      "sourceBytes": 2284007,
+      "bodyBytes": 139480,
+      "portraitBytes": 27387
+    },
+    {
+      "id": "modern-clubwear",
+      "name": "Juno Slate",
+      "category": "Modern fashion",
+      "sourceFile": "assets/customer-redesign-02/source/12-modern-clubwear-source.png",
+      "bodyFile": "assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "portraitFile": "assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "maskProfile": "modern",
+      "frameWidthPx": 256,
+      "frameHeightPx": 384,
+      "renderHeightPx": 100,
+      "footAnchorPx": {
+        "x": 128,
+        "y": 375
+      },
+      "neckAnchorPx": {
+        "x": 130.56,
+        "y": 96.0
+      },
+      "portraitCenterPx": {
+        "x": 130.56,
+        "y": 34.56
+      },
+      "sourceTransformPx": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 256.0,
+        "height": 384.0
+      },
+      "headCutoutCenterPx": {
+        "x": 131,
+        "y": 38
+      },
+      "sourceBytes": 1859722,
+      "bodyBytes": 95713,
+      "portraitBytes": 33065
+    }
+  ]
+}

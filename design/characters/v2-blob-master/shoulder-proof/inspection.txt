@@ -1,0 +1,13 @@
+mission V2-ART-03 left shoulder only
+armL box 154,531 123x159 n 13723 underShirt 0
+armR box 761,532 115x158 n 12193 underShirt 0
+rimN 938 rim 245.4,594.5
+pivot 214.4,521.7
+rimArcDeg 108.0 wedgeDeg 172.0 reach 79.1
+marginDeg 32 depth 96 stumpPixels 1104 stumpOutsideOpaqueShirt 0
+stackBaselineDiff 371 restDiff 371 rotationSign 1
+darkBands rest 390 deg10 1611 deg20 1858 oldShift 2349
+edgeCracks rest 148 deg20 483
+headClip20 0
+decision SOURCE_ART_REBUILD_REQUIRED
+oppositeArm same zero-overlap cut; mirror the pivot and the stump if the left proof is accepted

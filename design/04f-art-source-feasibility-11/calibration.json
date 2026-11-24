@@ -1,0 +1,21 @@
+{
+  "mission": "04F-ART-SOURCE-FEASIBILITY-11",
+  "artifactMode": "static-design-only",
+  "sourceFramePx": { "width": 941, "height": 1672 },
+  "compositionOrder": ["rear-wall", "windows", "architectural-trim", "deck-surface", "actors-8-and-12", "foreground-railing", "structural-fascia"],
+  "sourceSupportSurfaces": {
+    "eastUpper": { "surfaceId": "east-upper-balcony", "elevation": 2, "artQuad": [[690,287],[941,337],[941,404],[690,354]], "railLine": [[690,341.94],[941,391.94]], "assignedActors": [6,10] },
+    "eastLower": { "surfaceId": "east-lower-balcony", "elevation": 1, "artQuad": [[690,387],[941,437],[941,504],[690,454]], "railLine": [[690,441.94],[941,491.94]], "assignedActors": [8,12] }
+  },
+  "actorPlacements": [
+    { "actorId": 6, "surfaceId": "east-upper-balcony", "world": {"x":25,"y":13}, "footPx": {"x":740.2,"y":340.684}, "elevation": 2, "runtimeAnchorChanged": false },
+    { "actorId": 10, "surfaceId": "east-upper-balcony", "world": {"x":25,"y":16}, "footPx": {"x":890.8,"y":370.684}, "elevation": 2, "runtimeAnchorChanged": false },
+    { "actorId": 8, "surfaceId": "east-lower-balcony", "world": {"x":25,"y":19}, "footPx": {"x":715.1,"y":435.684}, "elevation": 1, "renderScale": 0.68, "nearestUsableDeckEdgeMarginPx": 3.68, "railClearancePx": 11.256, "runtimeAnchorChanged": false },
+    { "actorId": 12, "surfaceId": "east-lower-balcony", "world": {"x":25,"y":22}, "footPx": {"x":865.7,"y":465.684}, "elevation": 1, "renderScale": 0.68, "railClearancePx": 11.256, "runtimeAnchorChanged": false }
+  ],
+  "actor8DesignAlternative": { "world": {"x":24.5,"y":20}, "footPx": {"x":765.3,"y":432.284}, "nearestUsableDeckEdgeMarginPx": 16.82, "railClearancePx": 24.656, "runtimeAnchorChanged": false },
+  "baselineProvenance": {
+    "full1080": "Saved 04F-09 default-facade browser capture; historical source time",
+    "mobile360": "Fresh 04F-10 recovered default-off browser capture"
+  }
+}

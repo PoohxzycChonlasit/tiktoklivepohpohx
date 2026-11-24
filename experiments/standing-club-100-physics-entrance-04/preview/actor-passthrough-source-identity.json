@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "branch": "codex/full-project-recovery-and-github-sync-01",
+  "workingTree": "dirty local snapshot; no commit",
+  "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+  "generatedAt": "2026-11-16T17:58:35.336Z",
+  "sources": [
+    {
+      "id": "experiments/asset-registration-02/asset-manifest.json",
+      "sha256": "6d2751aae97e1cae908c5b1f2cbb05ed64c4c0d2b64f3d43c0ec5cf52af6bf58"
+    },
+    {
+      "id": "experiments/full-2d-isometric-club-01/scene-geometry.mjs",
+      "sha256": "7483487cbd9b63a77ae703bb94fc403ad47d7b2406a3e55db8cd757c6560d85b"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/asset-manifest.json",
+      "sha256": "1ff0fd7576f41ac8a905d13b96e7d4c0b1f0d98001fa7fc5785e9901c9bd4502"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json",
+      "sha256": "661c93f1d6ed943b62522703bde96b505d33c1983302026f4d4e54cd38f97a87"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/capacity-g3.test.mjs",
+      "sha256": "20d3758d6849fbc79b73f51bc92886b6d2c1ea75e8b6791e629ab2868bb04030"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/capture-server.py",
+      "sha256": "d0ee6f5284536353844c66f67c4a56ee2f4ec23eb89ac39582a16f66f4860f48"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/counterflow-metrics.mjs",
+      "sha256": "9d86fc69b213a0ffa20a0b38b88a27ce2090d453aaa782fbd57b54a9edb62529"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/entrance-g2.test.mjs",
+      "sha256": "139d0d90ee398c2d7f47495b009009424f1300476e41bc3e13c8ba53a74337bc"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/grounding-g4.test.mjs",
+      "sha256": "fd93b2feacae4a0b64aee7f93ae1f1ac1bf85f0ae5d3205af1c5e2ab6ff37460"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/index.html",
+      "sha256": "5a7727313b6a9e75ea62f73beb8284bc4e199233f51803e682f96c84119ebc3a"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/physics-config.mjs",
+      "sha256": "a1c367246884ece14e6342a5b94131efd663a1c8ba417a90c8dd7ad86001d99a"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/physics-g1.test.mjs",
+      "sha256": "80475fa99960c3cecff8c61f254a7385bbad47cebed913f8e1ab4b45fbee408f"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-solid-manifest.mjs",
+      "sha256": "d0d92dafb901761f6854daf2a9d6dd297a4ccb91d3e021763c6b119cf71f149b"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "115d7d8f71aa8ebb25b1fb8d520f38b7dcadc146922ead8107dbd61df0a89ba1"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+      "sha256": "ce2b025d950ed222672d47f94d793f9090897c8f41c928c10cb87092c4601d94"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/motion-library.mjs",
+      "sha256": "a5958f6d519b0e0090d2cc574514ee2e54fc87870762dda76513ed52bdbd4801"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/standing-config.mjs",
+      "sha256": "3be5db952ef01c1c278a726da7babc578b2f509c1309939c7b472945ef9d544b"
+    },
+    {
+      "id": "public/src/bar-layout.mjs",
+      "sha256": "5b14a0cf12441dcfe46570c940e0bce9d2b9a938538314d1372307168c9e4872"
+    },
+    {
+      "id": "public/src/mock-event-source.mjs",
+      "sha256": "cf29e448e21e00dff36f0d86086a5b7666c40f96434cb8315b0309eb3c063dc7"
+    },
+    {
+      "id": "public/src/world-director.mjs",
+      "sha256": "ec6666873dd7e9aa94305d7eb6ad2cce91a87f73456989d391e3cabd210148d1"
+    },
+    {
+      "id": "public/src/world-physics.mjs",
+      "sha256": "3a67552f5d84afd43aae6b324ca34eecaea7d8007d38ebe1ca210357db5e222f"
+    }
+  ],
+  "runtimeAssets": [
+    {
+      "id": "experiments/full-2d-isometric-club-01/assets/character-sheet.png",
+      "sha256": "1072d7441e31945b88b63de7492ea3ccfe6fbff62671c62ff0054d248652e6c1"
+    },
+    {
+      "id": "experiments/full-2d-isometric-club-01/assets/mock-portrait-v1.png",
+      "sha256": "4cc3eda7c68586f812819dd24da1fc805efc4514f4b6cb3aa80e4cb3df2aeaa0"
+    },
+    {
+      "id": "experiments/full-2d-isometric-club-01/preview/assets/viewer-body-atlas.png",
+      "sha256": "5b1b9ea14e88baa62e6349d2a9844c18753dd3fbac984f72493f83931919a473"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/floor-base.png",
+      "sha256": "b32a651736e4a7f8a9a578f2cc107a0776b1cbec62d251704ec55d4119389848"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-01-idle.png",
+      "sha256": "e6e561d467fc55e7672e2b179062986b482216d99a12e0ccd9fc23fb73cfb3be"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-02-idle.png",
+      "sha256": "57b3d7924f90ae77413df1cc3defe0aa2a3e2c7676f8e4332d51b0e6d3affd07"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-03-idle.png",
+      "sha256": "79e75b9efe09d7b5f9605b6a8d58933e4125a204099396656be789e74cc8c8c1"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-04-idle.png",
+      "sha256": "48fadf9ef9c9ebebade12a145b745ca82037ff6bdb6d821df2dc89d0f9c55b5c"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-05-idle.png",
+      "sha256": "821eef86200e45bb464dcb57903ef5fb21331ac5b7b33dcf80347d057bab31dc"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/vegetation-layer.png",
+      "sha256": "3d0dab5ac2159955e89e3c2a54317d3fb2c80a02174a98402eb85fcd99fc0310"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/entrance-foreground-sliding-cutout.png",
+      "sha256": "008ac1c14eaaf56673e52ca1b7999b86896e2c0ec0ce190f13ca6f7990d30fb0"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/bar-counter-front-standing.png",
+      "sha256": "6690ef4d8e2124c0132ff2ded31849f70cdb42887d008b32ee82d30eb439167e"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/cocktail-table-hex.png",
+      "sha256": "c42b8b33655baf9d3c2c09bb345a9605450edf063bd9c56af17a2a958068b3da"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/cocktail-table-round.png",
+      "sha256": "d8ecf8ec6061b345e030ba68a411c1b5ccd03d54789e04ff493730434321dd00"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/cocktail-table-square.png",
+      "sha256": "26b75ba43113322a3d884b4e025fa84c7eec0258077c810ae942eadbb7fa7121"
+    }
+  ],
+  "revisionFormula": "SHA-256 of ordered source/runtime-asset path NUL SHA-256 pairs, joined by LF",
+  "sourceRevision": "local-1aacba685dc275624b850922f6822942465e0e83cdf60503d856bb4a002f3c4d"
+}

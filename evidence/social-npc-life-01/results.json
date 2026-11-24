@@ -1,0 +1,31 @@
+{
+  "show": {
+    "dancers": 20,
+    "roster": 20,
+    "waiting": 0,
+    "bpm": 120
+  },
+  "motion": {
+    "earlyTime": 1.62,
+    "laterTime": 9.78,
+    "movedMoreThan12px": 9,
+    "states": ["DANCING", "RESTING", "SOCIALIZING", "WALKING"]
+  },
+  "join": {
+    "entry": { "x": 73, "y": 1588, "state": "ENTERING" },
+    "walked": { "x": 191, "y": 1588, "state": "ENTERING", "banner": "AUTOPILOT ON" }
+  },
+  "comment": "demo-comment.png shows คุณพลอย and the line เพลงเพราะมาก",
+  "gift": {
+    "who": "คุณพลอย",
+    "banner": "AUTOPILOT ON",
+    "dancers": 20,
+    "pauseHeld": true,
+    "othersMovedDuringEarlyGiftWindow": 1,
+    "resumeMoved": 2
+  },
+  "paintMs": { "p50": 2.1, "p95": 4.0, "n": 360 },
+  "frameDtWhileSampling": { "p50": 50, "p95": 83.3, "n": 20 },
+  "webmBytes": 150684,
+  "note": "Paint samples are from the 1080x1920 lounge pass. Frame intervals include DevTools polling. Pause held exact foot positions. The early gift window moved 1 other avatar because most of the cast was still in a hold. A later 8 second window moved 9 of 20."
+}

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>04F-10B East Lower — Static In-Context Design</title>
+  <style>
+    :root{color-scheme:dark;font:15px/1.5 system-ui,Segoe UI,sans-serif;background:#0c0714;color:#f6eefe}
+    *{box-sizing:border-box}body{margin:0;padding:22px;max-width:1500px;margin-inline:auto}
+    h1,h2,p{margin:0 0 10px}h1{font-size:24px;color:#fff}h2{font-size:17px;color:#ffdc72}
+    .notice{border:1px solid #c84af0;background:#21102d;padding:12px 16px;border-radius:10px;margin:12px 0 18px}
+    .notice strong{color:#ffde76}.meta{color:#d7c4e4;font-size:13px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+    button{border:1px solid #9f43c8;background:#321447;color:#fff;padding:8px 11px;border-radius:8px;cursor:pointer;font:inherit}
+    button:hover{background:#59236f}.status{min-height:24px;color:#8ff0fa;font-size:13px}
+    .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+    .card{background:#160e21;border:1px solid #513467;border-radius:12px;padding:12px;min-width:0;overflow:hidden}
+    .viewport{display:flex;justify-content:center;background:#090610;border-radius:8px;overflow:auto;max-height:720px}
+    .full{width:min(100%,420px);height:auto;object-fit:contain;align-self:flex-start}
+    .detail{width:min(100%,1080px);height:auto;display:block;margin:auto}.detail-wrap{background:#090610;overflow:auto;max-height:700px;border-radius:8px}
+    .details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+    .small{font-size:12px;color:#c3aecf}.facts{margin-top:14px;padding:12px;background:#130c1b;border:1px solid #422957;border-radius:9px;white-space:pre-wrap;font:12px/1.55 ui-monospace,Consolas,monospace;color:#e4d5ee}
+    canvas{display:block}.layer-note{margin-top:14px;color:#d8c8e2}
+    @media(max-width:760px){body{padding:12px}.pair,.details{grid-template-columns:1fr}.viewport{max-height:620px}.full{width:min(100%,360px)}}
+  </style>
+</head>
+<body>
+  <h1>No Chill Club · East Lower Balcony</h1>
+  <p class="meta">04F-10B · static in-context design board · seed 409 source scene · reference plane 941×1672</p>
+  <div class="notice"><strong>DESIGN MOCKUP ONLY.</strong> This page composites editable art over a preserved browser capture. It does not register art in the runtime, alter the default preview, or run a second simulation.</div>
+  <div class="controls">
+    <button id="capture-full">Save 1080×1920 mockup</button>
+    <button id="capture-mobile">Save 360×640 mockup</button>
+    <button id="capture-close">Save clean East Lower close-up</button>
+    <button id="capture-debug">Save alignment diagnostic</button>
+    <button id="capture-side">Save full-scene same-view comparison</button>
+    <button id="capture-side-close">Save close-up same-view comparison</button>
+  </div>
+  <div id="status" class="status">Loading approved scene capture, actor art, and existing projection data…</div>
+
+  <section class="pair">
+    <article class="card">
+      <h2>Current flattened facade</h2>
+      <p class="small">Preserved 1080×1920 browser capture · no design layers</p>
+      <div class="viewport"><canvas id="current-full" class="full" width="1080" height="1920"></canvas></div>
+    </article>
+    <article class="card">
+      <h2>East Lower proposal in the same club view</h2>
+      <p class="small">Only the East Lower architectural bay and its two existing actor sprites are recomposed.</p>
+      <div class="viewport"><canvas id="proposed-full" class="full" width="1080" height="1920"></canvas></div>
+    </article>
+  </section>
+
+  <section class="details">
+    <article class="card">
+      <h2>Clean East Lower close-up</h2>
+      <p class="small">Same camera, crop, scale, two Director anchors and customer designs</p>
+      <div class="detail-wrap"><canvas id="closeup" class="detail" width="1080" height="909"></canvas></div>
+    </article>
+    <article class="card">
+      <h2>Alignment diagnostic</h2>
+      <p class="small">Deck polygon, support/usable quads, current feet, body bounds, and foreground rail clearance</p>
+      <div class="detail-wrap"><canvas id="debug-closeup" class="detail" width="1080" height="909"></canvas></div>
+    </article>
+  </section>
+
+  <div id="facts" class="facts">Projection evidence will appear here after all source assets load.</div>
+  <p class="layer-note">Editable layers: bounded replacement substrate → recessed rear wall/windows → tiled deck → existing actor 8/12 body and portrait renders → structural fascia → one foreground railing. Layer files and ownership are listed in <code>layer-inventory.md</code>.</p>
+
+  <script type="module">
+    import { BALCONY_SUPPORT_SURFACES, balconyFrontRailY, roleSurfaceScreenPoint } from '../../experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs';
+    import { BALCONY_ROLE_ZONES } from '../../experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs';
+    import { customerCharacterForActorId, customerMaskPolygons } from '../../experiments/standing-club-100-physics-entrance-04/preview/customer-character-catalog.mjs';
+    import { createArticulatedRig, drawArticulatedRig, drawCircularPortrait, idlePose } from '../../experiments/standing-club-real-motion-02/preview/motion-library.mjs';
+
+    const status=document.querySelector('#status');
+    const PREVIEW='../../experiments/standing-club-100-physics-entrance-04/preview/';
+    const SOURCE_CAPTURE=PREVIEW+'evidence/ncc-04f-east-lower-authored-art-proof-09-100-before-1080x1920.png';
+    const MOBILE_SOURCE_CAPTURE=PREVIEW+'evidence/ncc-04f-visual-architecture-reset-10-recovered-baseline-composition-off-360x640.png';
+    const REF={width:941,height:1672}, BASE_WIDTH=1080,BASE_HEIGHT=1920;
+    const CAPTURE_CROP={x:765,y:405,width:315,height:265};
+    const LAYER_FILES=[
+      'assets/east-lower/00-bay-replacement-substrate.svg',
+      'assets/east-lower/01-rear-wall-windows.svg',
+      'assets/east-lower/02-deck-plane.svg',
+      'assets/east-lower/03-structural-fascia.svg',
+      'assets/east-lower/04-single-front-railing.svg',
+    ];
+    const ACTOR_RENDER_SCALE=.68;
+    const loadImage=src=>new Promise((resolve,reject)=>{const image=new Image();image.crossOrigin='anonymous';image.onload=()=>resolve(image);image.onerror=()=>reject(new Error(`Image failed to load: ${src}`));image.src=src;});
+    const toCanvasBlob=canvas=>new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('PNG encoding failed')),'image/png'));
+    async function saveCanvas(canvas,name){
+      const blob=await toCanvasBlob(canvas),response=await fetch(`/__capture__/${name}`,{method:'POST',headers:{'Content-Type':'image/png'},body:blob});
+      if(!response.ok)throw new Error(`Capture rejected (${response.status}): ${await response.text()}`);
+      const receipt=await response.json();status.textContent=`Saved ${receipt.file} · ${receipt.width}×${receipt.height} · ${receipt.bytes} bytes`;
+    }
+    function polygon(ctx,points){ctx.beginPath();ctx.moveTo(points[0][0],points[0][1]);for(const point of points.slice(1))ctx.lineTo(point[0],point[1]);ctx.closePath();}
+    function drawCross(ctx,x,y,color){ctx.save();ctx.strokeStyle=color;ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(x-6,y);ctx.lineTo(x+6,y);ctx.moveTo(x,y-6);ctx.lineTo(x,y+6);ctx.stroke();ctx.restore();}
+
+    const [baseImage,mobileBaseImage,layerImages,manifest]=await Promise.all([
+      loadImage(SOURCE_CAPTURE),
+      loadImage(MOBILE_SOURCE_CAPTURE),
+      Promise.all(LAYER_FILES.map(file=>loadImage(file))),
+      fetch(PREVIEW+'customer-character-runtime-manifest.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(`manifest ${r.status}`);return r.json();}),
+    ]);
+    const surface=BALCONY_SUPPORT_SURFACES.find(item=>item.id==='east-lower-balcony');
+    const role=BALCONY_ROLE_ZONES.find(item=>item.id==='east-lower-balcony');
+    if(!surface||!role||role.starts.length<2)throw new Error('Current East Lower role geometry is incomplete.');
+    const actors=[8,12].map((id,index)=>{
+      const design=customerCharacterForActorId(id,manifest.characters),world=role.starts[index];
+      const spec=manifest.characters.find(item=>item.id===design.id);
+      if(!spec)throw new Error(`No current manifest entry for actor ${id}`);
+      return {id,world,design,spec,foot:roleSurfaceScreenPoint(surface.id,world),railY:balconyFrontRailY(surface,roleSurfaceScreenPoint(surface.id,world).x)};
+    });
+    const actorArt=await Promise.all(actors.map(async actor=>{
+      const [body,portrait]=await Promise.all([loadImage(PREVIEW+actor.spec.bodyFile),loadImage(PREVIEW+actor.spec.portraitFile)]);
+      const rig=createArticulatedRig(body,{width:actor.spec.frameWidthPx,height:actor.spec.frameHeightPx,
+        footAnchorPx:actor.spec.footAnchorPx,neckAnchorPx:actor.spec.neckAnchorPx,renderHeightPx:actor.spec.renderHeightPx,
+        portraitHead:true,maskPolygons:customerMaskPolygons(actor.spec.maskProfile)});
+      return {...actor,body,portrait,rig};
+    }));
+
+    function drawCurrent(target,width,height,image=baseImage){target.drawImage(image,0,0,width,height);}
+    function drawActors(target,withDebug=false){
+      target.save();target.scale(target.canvas.width/REF.width,target.canvas.height/REF.height);
+      for(const actor of actorArt){
+        const foot=actor.foot,scale=actor.spec.renderHeightPx/actor.spec.frameHeightPx*ACTOR_RENDER_SCALE;
+        target.save();target.globalAlpha=.25;target.fillStyle='#08020f';target.beginPath();target.ellipse(foot.x,foot.y+3,24*ACTOR_RENDER_SCALE,8*ACTOR_RENDER_SCALE,0,0,Math.PI*2);target.fill();target.restore();
+        const anchors=drawArticulatedRig(target,actor.rig,foot,idlePose(),{scaleFactor:ACTOR_RENDER_SCALE,flip:false});
+        const neck=anchors.neck,center={
+          x:neck.x+(actor.spec.portraitCenterPx.x-actor.spec.neckAnchorPx.x)*scale,
+          y:neck.y+(actor.spec.portraitCenterPx.y-actor.spec.neckAnchorPx.y)*scale,
+        };
+        drawCircularPortrait(target,actor.portrait,null,center,manifest.profileHeadRadiusPx,1,false);
+        if(withDebug){
+          const frameW=actor.spec.renderHeightPx*ACTOR_RENDER_SCALE*actor.spec.frameWidthPx/actor.spec.frameHeightPx;
+          const frameH=actor.spec.renderHeightPx*ACTOR_RENDER_SCALE;
+          target.save();target.setLineDash([3,2]);target.strokeStyle='#5af2ff';target.lineWidth=1.2;target.strokeRect(foot.x-frameW/2,foot.y-frameH,frameW,frameH);target.restore();
+          drawCross(target,foot.x,foot.y,'#66fff1');
+          target.save();target.font='bold 7px ui-monospace,monospace';target.lineWidth=2;target.strokeStyle='#170a20';target.fillStyle='#ffffff';
+          const label=`#${actor.id} ${actor.design.name} · (${actor.world.x},${actor.world.y}) · z1`;
+          target.strokeText(label,foot.x+7,foot.y-8);target.fillText(label,foot.x+7,foot.y-8);
+          const clearance=actor.railY-foot.y;target.font='6px ui-monospace,monospace';target.strokeText(`rail +${clearance.toFixed(2)}px`,foot.x+7,foot.y+1);target.fillText(`rail +${clearance.toFixed(2)}px`,foot.x+7,foot.y+1);
+          target.restore();
+        }
+      }
+      target.restore();
+    }
+    function renderProposal(canvas,{debug=false,background=baseImage}={}){
+      const target=canvas.getContext('2d',{alpha:false});target.imageSmoothingEnabled=true;target.imageSmoothingQuality='high';
+      drawCurrent(target,canvas.width,canvas.height,background);
+      target.save();target.scale(canvas.width/REF.width,canvas.height/REF.height);
+      target.drawImage(layerImages[0],0,0,REF.width,REF.height);
+      target.drawImage(layerImages[1],0,0,REF.width,REF.height);
+      target.drawImage(layerImages[2],0,0,REF.width,REF.height);
+      target.restore();
+      drawActors(target,debug);
+      target.save();target.scale(canvas.width/REF.width,canvas.height/REF.height);
+      target.drawImage(layerImages[3],0,0,REF.width,REF.height);
+      target.drawImage(layerImages[4],0,0,REF.width,REF.height);
+      target.restore();
+      if(debug)drawGeometry(target);
+    }
+    function drawGeometry(target){
+      target.save();target.scale(target.canvas.width/REF.width,target.canvas.height/REF.height);
+      polygon(target,surface.artScreenVertices);target.fillStyle='rgba(29,240,255,.10)';target.fill();target.lineWidth=1.2;target.strokeStyle='#35efff';target.stroke();
+      polygon(target,surface.screenVertices);target.fillStyle='rgba(80,255,133,.10)';target.fill();target.setLineDash([3,2]);target.lineWidth=1;target.strokeStyle='#8dff8c';target.stroke();target.setLineDash([]);
+      polygon(target,surface.usableScreenVertices);target.lineWidth=1.1;target.strokeStyle='#ffe36c';target.stroke();
+      target.beginPath();target.moveTo(...surface.frontRailLine[0]);target.lineTo(...surface.frontRailLine[1]);target.lineWidth=1.4;target.strokeStyle='#ff78ed';target.setLineDash([4,2]);target.stroke();target.setLineDash([]);
+      target.save();target.font='bold 8px ui-monospace,monospace';target.lineWidth=2.5;target.strokeStyle='#10071c';target.fillStyle='#fff';target.strokeText('ART BAY',694,395);target.fillText('ART BAY',694,395);target.strokeText('SUPPORT / USABLE',694,406);target.fillText('SUPPORT / USABLE',694,406);target.restore();
+      target.restore();
+    }
+    function makeCloseup(sourceCanvas,{debug=false}={}){
+      const out=document.createElement('canvas');out.width=1080;out.height=909;
+      const ctx=out.getContext('2d');ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+      ctx.drawImage(sourceCanvas,CAPTURE_CROP.x,CAPTURE_CROP.y,CAPTURE_CROP.width,CAPTURE_CROP.height,0,0,out.width,out.height);
+      if(debug){
+        const sx=out.width/CAPTURE_CROP.width,sy=out.height/CAPTURE_CROP.height;
+        const transformPoint=([x,y])=>({x:x*BASE_WIDTH/REF.width,y:y*BASE_HEIGHT/REF.height});
+        const point=p=>({x:(p.x*BASE_WIDTH/REF.width-CAPTURE_CROP.x)*sx,y:(p.y*BASE_HEIGHT/REF.height-CAPTURE_CROP.y)*sy});
+        ctx.save();
+        const drawPoly=(vertices,color,fill)=>{ctx.beginPath();vertices.map(transformPoint).map(point).forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.lineWidth=2;ctx.strokeStyle=color;if(fill){ctx.fillStyle=fill;ctx.fill()}ctx.stroke()};
+        drawPoly(surface.artScreenVertices,'#32efff','rgba(34,237,255,.09)');
+        drawPoly(surface.screenVertices,'#83ff90','rgba(108,255,116,.08)');
+        drawPoly(surface.usableScreenVertices,'#ffe36d',null);
+        const railA=point({x:surface.frontRailLine[0][0],y:surface.frontRailLine[0][1]}),railB=point({x:surface.frontRailLine[1][0],y:surface.frontRailLine[1][1]});
+        ctx.beginPath();ctx.moveTo(railA.x,railA.y);ctx.lineTo(railB.x,railB.y);ctx.strokeStyle='#ff63e9';ctx.lineWidth=3;ctx.setLineDash([8,6]);ctx.stroke();ctx.setLineDash([]);
+        for(const [actorIndex,actor] of actorArt.entries()){
+          const p=point(actor.foot),bodyH=actor.spec.renderHeightPx*ACTOR_RENDER_SCALE*BASE_HEIGHT/REF.height*sy,bodyW=actor.spec.renderHeightPx*ACTOR_RENDER_SCALE*actor.spec.frameWidthPx/actor.spec.frameHeightPx*BASE_WIDTH/REF.width*sx;
+          ctx.setLineDash([6,4]);ctx.strokeStyle='#35efff';ctx.lineWidth=2;ctx.strokeRect(p.x-bodyW/2,p.y-bodyH,bodyW,bodyH);ctx.setLineDash([]);
+          ctx.beginPath();ctx.moveTo(p.x-12,p.y);ctx.lineTo(p.x+12,p.y);ctx.moveTo(p.x,p.y-12);ctx.lineTo(p.x,p.y+12);ctx.strokeStyle='#ecffff';ctx.lineWidth=3;ctx.stroke();
+          const railPoint=point({x:actor.foot.x,y:actor.railY});
+          ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(railPoint.x,railPoint.y);ctx.strokeStyle='#ff68ec';ctx.lineWidth=2.5;ctx.stroke();
+          ctx.beginPath();ctx.arc(railPoint.x,railPoint.y,5,0,Math.PI*2);ctx.fillStyle='#ff68ec';ctx.fill();
+        }
+        ctx.fillStyle='rgba(12,6,20,.88)';ctx.fillRect(0,0,1080,76);
+        ctx.font='bold 16px ui-monospace,monospace';ctx.lineWidth=4;ctx.strokeStyle='#12081e';ctx.fillStyle='#fff';
+        for(const [actorIndex,actor] of actorArt.entries()){
+          const line=`ID ${actor.id} · ${actor.design.name} · W (${actor.world.x},${actor.world.y}) · foot (${actor.foot.x.toFixed(2)},${actor.foot.y.toFixed(2)}) · scale 0.68`;
+          const y=24+actorIndex*22;ctx.strokeText(line,16,y);ctx.fillText(line,16,y);
+        }
+        ctx.font='12px ui-monospace,monospace';ctx.fillStyle='#9cf8ff';
+        ctx.fillText('cyan = bay/body bounds · green = support · yellow = usable zone · magenta = rail base · short line = foot-to-rail clearance',16,68);
+        ctx.restore();
+      }
+      return out;
+    }
+
+    const current=document.querySelector('#current-full'),proposed=document.querySelector('#proposed-full');
+    const currentCtx=current.getContext('2d');drawCurrent(currentCtx,BASE_WIDTH,BASE_HEIGHT);
+    renderProposal(proposed);
+    const close=makeCloseup(proposed),debug=makeCloseup(proposed,{debug:true});
+    const cctx=document.querySelector('#closeup').getContext('2d');cctx.drawImage(close,0,0);
+    const dctx=document.querySelector('#debug-closeup').getContext('2d');dctx.drawImage(debug,0,0);
+    const mobile=document.createElement('canvas');mobile.width=360;mobile.height=640;renderProposal(mobile,{background:mobileBaseImage});
+    const beforeAfter=document.createElement('canvas');beforeAfter.width=2160;beforeAfter.height=1920;const bctx=beforeAfter.getContext('2d');bctx.drawImage(baseImage,0,0,1080,1920);bctx.drawImage(proposed,1080,0,1080,1920);
+    const beforeClose=makeCloseup(current),afterClose=makeCloseup(proposed);const closeCompare=document.createElement('canvas');closeCompare.width=2160;closeCompare.height=909;const cc=closeCompare.getContext('2d');cc.drawImage(beforeClose,0,0);cc.drawImage(afterClose,1080,0);
+    const actorsReport=actorArt.map(actor=>{
+      const s=actor.spec.renderHeightPx/actor.spec.frameHeightPx*ACTOR_RENDER_SCALE;
+      const clearance=actor.railY-actor.foot.y;
+      return `#${actor.id} ${actor.design.id} (${actor.design.name}) | world ${actor.world.x},${actor.world.y}, z1 | foot ${actor.foot.x.toFixed(2)},${actor.foot.y.toFixed(2)} ref px | 1080 foot ${(actor.foot.x*BASE_WIDTH/REF.width).toFixed(2)},${(actor.foot.y*BASE_HEIGHT/REF.height).toFixed(2)} | scale ${ACTOR_RENDER_SCALE} | body ${(actor.spec.frameWidthPx*s).toFixed(2)}×${(actor.spec.frameHeightPx*s).toFixed(2)} ref px | rail clearance ${clearance.toFixed(2)} ref px`;
+    }).join('\n');
+    document.querySelector('#facts').textContent=`Source support: ${surface.id} · elevation ${surface.elevation} · world bounds ${JSON.stringify(surface.directorBounds)} · axis ${surface.axisOrder}\nArt bay: ${JSON.stringify(surface.artScreenVertices)}\nProjected support: ${JSON.stringify(surface.screenVertices)}\nUsable support: ${JSON.stringify(surface.usableScreenVertices)}\nFront rail base: ${JSON.stringify(surface.frontRailLine)} · rail height ${surface.railHeightPx}px\n${actorsReport}\n\nBody and portrait PNGs, pose rig and projection are loaded from current repository assets/modules. Full-scene base is a saved default-facade browser capture; this static page replaces only the bay and re-renders actors 8/12.`;
+    status.textContent='Loaded current scene, five editable art layers, current actor 8/12 PNGs, and source projection. Preview controls save static design artifacts only.';
+    document.querySelector('#capture-full').addEventListener('click',()=>saveCanvas(proposed,'ncc-04f-10b-east-lower-design-mock-1080x1920.png').catch(e=>status.textContent=e.message));
+    document.querySelector('#capture-mobile').addEventListener('click',()=>saveCanvas(mobile,'ncc-04f-10b-east-lower-design-mock-360x640.png').catch(e=>status.textContent=e.message));
+    document.querySelector('#capture-close').addEventListener('click',()=>saveCanvas(close,'ncc-04f-10b-east-lower-design-closeup.png').catch(e=>status.textContent=e.message));
+    document.querySelector('#capture-debug').addEventListener('click',()=>saveCanvas(debug,'ncc-04f-10b-east-lower-design-alignment-debug.png').catch(e=>status.textContent=e.message));
+    document.querySelector('#capture-side').addEventListener('click',()=>saveCanvas(beforeAfter,'ncc-04f-10b-east-lower-design-same-view-full-comparison.png').catch(e=>status.textContent=e.message));
+    document.querySelector('#capture-side-close').addEventListener('click',()=>saveCanvas(closeCompare,'ncc-04f-10b-east-lower-design-same-view-closeup-comparison.png').catch(e=>status.textContent=e.message));
+  </script>
+</body>
+</html>

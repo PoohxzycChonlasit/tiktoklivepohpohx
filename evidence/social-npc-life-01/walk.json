@@ -1,0 +1,29 @@
+{
+  "ready": {
+    "audio": "running",
+    "dancers": 20
+  },
+  "entry": {
+    "x": 73,
+    "y": 1588,
+    "state": "ENTERING"
+  },
+  "walked": {
+    "x": 191,
+    "y": 1588,
+    "state": "ENTERING",
+    "banner": "AUTOPILOT ON",
+    "show": "running"
+  },
+  "webmLength": 150684,
+  "frameDt": {
+    "p50": 66.7,
+    "p95": 200,
+    "n": 8
+  },
+  "paintMs": {
+    "p50": 4.6,
+    "p95": 17.7,
+    "n": 105
+  }
+}

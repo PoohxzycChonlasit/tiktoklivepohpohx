@@ -1,0 +1,584 @@
+[
+  {
+    "name": "dance-1080-pixel",
+    "width": 1080,
+    "height": 1920,
+    "query": "?plate=1&routine=dance",
+    "state": {
+      "projection": {
+        "zoom": 3,
+        "gx": {
+          "x": 96.00000000000003,
+          "y": 48.00000000000004
+        },
+        "gy": {
+          "x": -96.00000000000004,
+          "y": 47.999999999999986
+        },
+        "expectedGx": {
+          "x": 96,
+          "y": 48
+        },
+        "expectedGy": {
+          "x": -96,
+          "y": 48
+        },
+        "worldYPerGamePx": 0.025515518153991435,
+        "headSpan": 222.71999999999997,
+        "gxError": 5.1237965343830035e-14,
+        "gyError": 4.4938668397781776e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.044492315462175025,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 258,
+        "instanced": 7,
+        "geometries": 126,
+        "materials": 44,
+        "geometryReuse": 132,
+        "sharedCharacterGeometries": 31
+      },
+      "draw": {
+        "calls": 250,
+        "triangles": 10382,
+        "pixelWidth": 540,
+        "pixelHeight": 960
+      },
+      "gpuMs": 0.703584,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999818,
+        "p95": 16.799999999999955,
+        "min": 15.199999999999818,
+        "max": 18.09999999999991
+      },
+      "pixel": {
+        "enabled": true,
+        "blocks": 2,
+        "width": 540,
+        "height": 960
+      },
+      "contacts": {
+        "hero": 0.044492315462175025,
+        "dj": 0.030000001112730046,
+        "guest": 0.008010224075211958
+      },
+      "activity": {
+        "platter": 2.434399999959469,
+        "shaker": 3.43679999994278,
+        "flame": 0.9132225625434505,
+        "heroHip": 0.7732875472477941
+      },
+      "clock": 1.4319999999761583,
+      "errors": [],
+      "routine": "dance"
+    },
+    "clockB": 2.315299999976158,
+    "activityA": {
+      "platter": 2.434399999959469,
+      "shaker": 3.43679999994278,
+      "flame": 0.9132225625434505,
+      "heroHip": 0.7732875472477941
+    },
+    "activityB": {
+      "platter": 3.9084699999594683,
+      "shaker": 5.517839999942779,
+      "flame": 1.0426713816378674,
+      "heroHip": 0.7586573387256538
+    },
+    "frameBytes": 156824,
+    "laterBytes": 156608,
+    "framesDiffer": true
+  },
+  {
+    "name": "dance-1080-raw",
+    "width": 1080,
+    "height": 1920,
+    "query": "?plate=1&routine=dance&pixel=0",
+    "state": {
+      "projection": {
+        "zoom": 3,
+        "gx": {
+          "x": 96.00000000000003,
+          "y": 48.00000000000004
+        },
+        "gy": {
+          "x": -96.00000000000004,
+          "y": 47.999999999999986
+        },
+        "expectedGx": {
+          "x": 96,
+          "y": 48
+        },
+        "expectedGy": {
+          "x": -96,
+          "y": 48
+        },
+        "worldYPerGamePx": 0.025515518153991435,
+        "headSpan": 222.71999999999997,
+        "gxError": 5.1237965343830035e-14,
+        "gyError": 4.4938668397781776e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.044492315462175025,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 258,
+        "instanced": 7,
+        "geometries": 126,
+        "materials": 44,
+        "geometryReuse": 132,
+        "sharedCharacterGeometries": 31
+      },
+      "draw": {
+        "calls": 250,
+        "triangles": 10382,
+        "pixelWidth": 1080,
+        "pixelHeight": 1920
+      },
+      "gpuMs": 0.840672,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999818,
+        "p95": 16.800000000000182,
+        "min": 16.5,
+        "max": 16.899999999999977
+      },
+      "pixel": {
+        "enabled": false,
+        "blocks": 2,
+        "width": 1,
+        "height": 1
+      },
+      "contacts": {
+        "hero": 0.044492315462175025,
+        "dj": 0.030000001112730046,
+        "guest": 0.008010224075211958
+      },
+      "activity": {
+        "platter": 2.704359999878405,
+        "shaker": 3.8179199998283364,
+        "flame": 1.0467675547709383,
+        "heroHip": 0.731626281094429
+      },
+      "clock": 1.5907999999284737,
+      "errors": [],
+      "routine": "dance"
+    },
+    "clockB": 2.540699999928474,
+    "activityA": {
+      "platter": 2.704359999878405,
+      "shaker": 3.8179199998283364,
+      "flame": 1.0467675547709383,
+      "heroHip": 0.731626281094429
+    },
+    "activityB": {
+      "platter": 4.319189999878406,
+      "shaker": 6.097679999828337,
+      "flame": 0.6964718888219493,
+      "heroHip": 0.7632160556314975
+    },
+    "frameBytes": 362036,
+    "laterBytes": 357488,
+    "framesDiffer": true
+  },
+  {
+    "name": "dance-360-pixel",
+    "width": 360,
+    "height": 640,
+    "query": "?plate=1&routine=dance",
+    "state": {
+      "projection": {
+        "zoom": 1,
+        "gx": {
+          "x": 32.000000000000014,
+          "y": 16.000000000000014
+        },
+        "gy": {
+          "x": -32.000000000000014,
+          "y": 15.999999999999996
+        },
+        "expectedGx": {
+          "x": 32,
+          "y": 16
+        },
+        "expectedGy": {
+          "x": -32,
+          "y": 16
+        },
+        "worldYPerGamePx": 0.02551551815399143,
+        "headSpan": 74.24,
+        "gxError": 2.0097183471152322e-14,
+        "gyError": 1.464821375527116e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.044492315462175025,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 258,
+        "instanced": 7,
+        "geometries": 126,
+        "materials": 44,
+        "geometryReuse": 132,
+        "sharedCharacterGeometries": 31
+      },
+      "draw": {
+        "calls": 250,
+        "triangles": 10382,
+        "pixelWidth": 180,
+        "pixelHeight": 320
+      },
+      "gpuMs": 4.434112,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999932,
+        "p95": 16.800000000000182,
+        "min": 16.40000000000009,
+        "max": 16.900000000000034
+      },
+      "pixel": {
+        "enabled": true,
+        "blocks": 2,
+        "width": 180,
+        "height": 320
+      },
+      "contacts": {
+        "hero": 0.044492315462175025,
+        "dj": 0.030000001112730046,
+        "guest": 0.008010224075211958
+      },
+      "activity": {
+        "platter": 2.360450000040529,
+        "shaker": 3.3324000000572176,
+        "flame": 0.836037244447404,
+        "heroHip": 0.7512618816607977
+      },
+      "clock": 1.3885000000238408,
+      "errors": [],
+      "routine": "dance"
+    },
+    "clockB": 2.20510000002384,
+    "activityA": {
+      "platter": 2.360450000040529,
+      "shaker": 3.3324000000572176,
+      "flame": 0.836037244447404,
+      "heroHip": 0.7512618816607977
+    },
+    "activityB": {
+      "platter": 3.7486700000405277,
+      "shaker": 5.292240000057215,
+      "flame": 1.017898012608587,
+      "heroHip": 0.7795391083603271
+    },
+    "frameBytes": 47521,
+    "laterBytes": 47673,
+    "framesDiffer": true
+  },
+  {
+    "name": "dance-360-raw",
+    "width": 360,
+    "height": 640,
+    "query": "?plate=1&routine=dance&pixel=0",
+    "state": {
+      "projection": {
+        "zoom": 1,
+        "gx": {
+          "x": 32.000000000000014,
+          "y": 16.000000000000014
+        },
+        "gy": {
+          "x": -32.000000000000014,
+          "y": 15.999999999999996
+        },
+        "expectedGx": {
+          "x": 32,
+          "y": 16
+        },
+        "expectedGy": {
+          "x": -32,
+          "y": 16
+        },
+        "worldYPerGamePx": 0.02551551815399143,
+        "headSpan": 74.24,
+        "gxError": 2.0097183471152322e-14,
+        "gyError": 1.464821375527116e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.044492315462175025,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 258,
+        "instanced": 7,
+        "geometries": 126,
+        "materials": 44,
+        "geometryReuse": 132,
+        "sharedCharacterGeometries": 31
+      },
+      "draw": {
+        "calls": 250,
+        "triangles": 10382,
+        "pixelWidth": 360,
+        "pixelHeight": 640
+      },
+      "gpuMs": 3.442048,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999932,
+        "p95": 16.799999999999955,
+        "min": 16.5,
+        "max": 16.90000000000009
+      },
+      "pixel": {
+        "enabled": false,
+        "blocks": 2,
+        "width": 1,
+        "height": 1
+      },
+      "contacts": {
+        "hero": 0.044492315462175025,
+        "dj": 0.030000001112730046,
+        "guest": 0.008010224075211958
+      },
+      "activity": {
+        "platter": 2.3922400001621233,
+        "shaker": 3.37728000022888,
+        "flame": 0.8696541054356165,
+        "heroHip": 0.762114196314084
+      },
+      "clock": 1.4072000000953666,
+      "errors": [],
+      "routine": "dance"
+    },
+    "clockB": 2.240600000095365,
+    "activityA": {
+      "platter": 2.3922400001621233,
+      "shaker": 3.37728000022888,
+      "flame": 0.8696541054356165,
+      "heroHip": 0.762114196314084
+    },
+    "activityB": {
+      "platter": 3.809020000162121,
+      "shaker": 5.3774400002288765,
+      "flame": 1.0435350679880755,
+      "heroHip": 0.7802100018160126
+    },
+    "frameBytes": 97810,
+    "laterBytes": 97543,
+    "framesDiffer": true
+  },
+  {
+    "name": "idle-1080-pixel",
+    "width": 1080,
+    "height": 1920,
+    "query": "?plate=1&routine=idle",
+    "state": {
+      "projection": {
+        "zoom": 3,
+        "gx": {
+          "x": 96.00000000000003,
+          "y": 48.00000000000004
+        },
+        "gy": {
+          "x": -96.00000000000004,
+          "y": 47.999999999999986
+        },
+        "expectedGx": {
+          "x": 96,
+          "y": 48
+        },
+        "expectedGy": {
+          "x": -96,
+          "y": 48
+        },
+        "worldYPerGamePx": 0.025515518153991435,
+        "headSpan": 222.71999999999997,
+        "gxError": 5.1237965343830035e-14,
+        "gyError": 4.4938668397781776e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.044492315462175025,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 258,
+        "instanced": 7,
+        "geometries": 126,
+        "materials": 44,
+        "geometryReuse": 132,
+        "sharedCharacterGeometries": 31
+      },
+      "draw": {
+        "calls": 250,
+        "triangles": 10382,
+        "pixelWidth": 540,
+        "pixelHeight": 960
+      },
+      "gpuMs": 4.953792,
+      "pacing": {
+        "n": 72,
+        "p50": 16.69999999999999,
+        "p95": 16.799999999999955,
+        "min": 16.40000000000009,
+        "max": 16.899999999999864
+      },
+      "pixel": {
+        "enabled": true,
+        "blocks": 2,
+        "width": 540,
+        "height": 960
+      },
+      "contacts": {
+        "hero": 0.044492315462175025,
+        "dj": 0.030000001112730046,
+        "guest": 0.008010224075211958
+      },
+      "activity": {
+        "platter": 2.425220000162123,
+        "shaker": 3.4238400002288794,
+        "flame": 0.903929968568851,
+        "heroHip": 0.7254108274303426
+      },
+      "clock": 1.4266000000953665,
+      "errors": [],
+      "routine": "idle"
+    },
+    "clockB": 2.310100000095365,
+    "activityA": {
+      "platter": 2.425220000162123,
+      "shaker": 3.4238400002288794,
+      "flame": 0.903929968568851,
+      "heroHip": 0.7254108274303426
+    },
+    "activityB": {
+      "platter": 3.9271700001621204,
+      "shaker": 5.544240000228876,
+      "flame": 1.036425825997147,
+      "heroHip": 0.7180461920236169
+    },
+    "frameBytes": 156076,
+    "laterBytes": 156192,
+    "framesDiffer": true
+  },
+  {
+    "name": "idle-360-pixel",
+    "width": 360,
+    "height": 640,
+    "query": "?plate=1&routine=idle",
+    "state": {
+      "projection": {
+        "zoom": 1,
+        "gx": {
+          "x": 32.000000000000014,
+          "y": 16.000000000000014
+        },
+        "gy": {
+          "x": -32.000000000000014,
+          "y": 15.999999999999996
+        },
+        "expectedGx": {
+          "x": 32,
+          "y": 16
+        },
+        "expectedGy": {
+          "x": -32,
+          "y": 16
+        },
+        "worldYPerGamePx": 0.02551551815399143,
+        "headSpan": 74.24,
+        "gxError": 2.0097183471152322e-14,
+        "gyError": 1.464821375527116e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.044492315462175025,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 258,
+        "instanced": 7,
+        "geometries": 126,
+        "materials": 44,
+        "geometryReuse": 132,
+        "sharedCharacterGeometries": 31
+      },
+      "draw": {
+        "calls": 250,
+        "triangles": 10382,
+        "pixelWidth": 180,
+        "pixelHeight": 320
+      },
+      "gpuMs": 3.00528,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999932,
+        "p95": 16.800000000000068,
+        "min": 16.399999999999977,
+        "max": 16.899999999999977
+      },
+      "pixel": {
+        "enabled": true,
+        "blocks": 2,
+        "width": 180,
+        "height": 320
+      },
+      "contacts": {
+        "hero": 0.044492315462175025,
+        "dj": 0.030000001112730046,
+        "guest": 0.008010224075211958
+      },
+      "activity": {
+        "platter": 2.4660199999999977,
+        "shaker": 3.481439999999997,
+        "flame": 0.9439538523353999,
+        "heroHip": 0.725119395549213
+      },
+      "clock": 1.4505999999999988,
+      "errors": [],
+      "routine": "idle"
+    },
+    "clockB": 2.267199999999997,
+    "activityA": {
+      "platter": 2.4660199999999977,
+      "shaker": 3.481439999999997,
+      "flame": 0.9439538523353999,
+      "heroHip": 0.725119395549213
+    },
+    "activityB": {
+      "platter": 3.854239999999995,
+      "shaker": 5.441279999999993,
+      "flame": 1.0499758132446917,
+      "heroHip": 0.7181197515852721
+    },
+    "frameBytes": 47425,
+    "laterBytes": 47548,
+    "framesDiffer": true
+  }
+]

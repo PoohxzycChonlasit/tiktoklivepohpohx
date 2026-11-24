@@ -1,0 +1,126 @@
+{
+  "mission": "04F-10B-IN-CONTEXT-BALCONY-DESIGN",
+  "sourceRevision": "local-04f10b-a3ffd59be93c854890e7658a",
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "branch": "codex/full-project-recovery-and-github-sync-01",
+  "workingTree": "Dirty before mission; existing work preserved. Mission source/artifact edits are confined to design/04f-10b-in-context-balcony-design/ and CHECKPOINT.md.",
+  "runtimeIntegration": false,
+  "sourceFiles": [
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+      "sha256": "090ad87989e148801527665fc32077a379ace3d55c825143019030c224f6e4b5"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+      "sha256": "3cd742fa448bd0d6eab0589bd05fe6b50bcb7f2e321fe268f69eb07143d55cc2"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-catalog.mjs",
+      "sha256": "410357c798b004f41c495cab7c9f14dff3c72153d08672764e1e06cf71fcb86e"
+    },
+    {
+      "path": "experiments/standing-club-real-motion-02/preview/motion-library.mjs",
+      "sha256": "420b0e49e85219fbe0067f0f783724dd3c23ce8efed1241406b572da168dcf77"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-runtime-manifest.json",
+      "sha256": "6b82b855da4af9705c623a7af3280b4ac9e79531e96a7d400a821201d1337fb1"
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "sha256": "96ab05e626afba60f7c067ce52942666e9dc3c2a2a644b9337eb150797486952"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "sha256": "1e31fc344325a327f0702b118266ddb95d20371ac2adb185df495ed39d5be18d"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "sha256": "3750960eb68280dd167ae0920bbc0eebc5b25c91543131d5c8d9e6b7c69446f9"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "sha256": "01218d3d7352507071cbad906d3f6a4a9abe60aa7b6393097a35d1b0a65ab67c"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-east-lower-authored-art-proof-09-100-before-1080x1920.png",
+      "sha256": "ad366d1429757dfb046a991e75098b5f339b0d75d269389da1b0a782b0a5f715"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-visual-architecture-reset-10-recovered-baseline-composition-off-360x640.png",
+      "sha256": "7f959b258d20b9388f6e8165595720e9df0ecc25677f977450df426d0dbc131d"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/mockup.html",
+      "sha256": "b9e44f8686e4bd339359c641ba97a009f60e52595a2fdc9c28dbcf48c833731e"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/calibration.json",
+      "sha256": "7962ba95ba029b5deb3a6968497d6e7d086764ecef409357fe5fd40d61e29bf8"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/layer-inventory.md",
+      "sha256": "f6169f7c0e9c950d07c1044315ffb38a45292858e6c4ba6af01001d90ff90e54"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/README.md",
+      "sha256": "ac60a341acf30e3fb4eddc3a9ffbe6ec6aaf227a3617c5bb990dea5ed8d8db5e"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/00-bay-replacement-substrate.svg",
+      "sha256": "66557a8f7c90d1e870ea82845663c3f3795fce109168d5fc03908a9b81688965"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/01-rear-wall-windows.svg",
+      "sha256": "46d09194441b10d3638889cc054ce2760923e59012f00a517d23d4f50571fa24"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/02-deck-plane.svg",
+      "sha256": "c19ff6668ea709e3706533d0f591b12a907d4f7e3f95caf2b2e1124e62cd7104"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/03-structural-fascia.svg",
+      "sha256": "9b425019f1583eacbef7ac39fc14233b23c74559fee97c5000408a0867180d1b"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/04-single-front-railing.svg",
+      "sha256": "2e7caac265fea2786786aa4a188fcca19076fff19ab28c48ada26f8269467767"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/before-east-lower-runtime-closeup.png",
+      "sha256": "9f4678d7dcb4bebc5652beb3398b0164a75797a9483edb1e95c4de4c671f8353"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-mock-1080x1920.png",
+      "sha256": "dd3611d20f0ec72f392f752548bea31ecd6ac4de8ad12bb21dcf3441477db1a1"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-mock-360x640.png",
+      "sha256": "17bd677e8786656557ed780944c54f3669316342a6390ae9631a7e8b3d318757"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-closeup.png",
+      "sha256": "7c47913f3eb1fb86e8936146eee5321ddc6f0e9f68b74a00c7bda5ebfddd2a84"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-alignment-debug.png",
+      "sha256": "abe7e612eeecfc5b99396246f590740ed96dbe0fc9d142a1f8065ce7ed0b450b"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-same-view-full-comparison.png",
+      "sha256": "b1c3c53c13bd8691d80965980cdf82944e958ac534538b6c2ccb844d21d06203"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-same-view-closeup-comparison.png",
+      "sha256": "513179b130b2c8ef9227fdb251003a21cf4c723ff0f6b7b14330a007988675a1"
+    }
+  ]
+}

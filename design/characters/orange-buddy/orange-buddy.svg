@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="820" viewBox="0 0 640 820">
+  <title>Orange Buddy — editable vector</title>
+  <rect width="640" height="820" fill="#F7F5FB"/>
+  <ellipse cx="320" cy="690" rx="150" ry="18" fill="#E6E0F5"/>
+  <g id="body" fill="#FF8A00">
+    <rect id="torso" x="195" y="330" width="250" height="280" rx="48"/>
+    <rect id="head" x="177" y="130" width="286" height="240" rx="118"/>
+  </g>
+  <g id="arms" fill="#FF8A00">
+    <!-- Group origin is the shoulder pivot. The capsule starts above it so the sleeve covers the joint. -->
+    <g id="arm-left" transform="translate(188 424)">
+      <rect x="-52" y="-37" width="104" height="132" rx="52"/>
+    </g>
+    <g id="arm-right" transform="translate(452 424)">
+      <rect x="-52" y="-37" width="104" height="132" rx="52"/>
+    </g>
+  </g>
+  <g id="feet" fill="#FF8A00">
+    <rect id="foot-left" x="204" y="554" width="116" height="108" rx="34"/>
+    <rect id="foot-right" x="320" y="554" width="116" height="108" rx="34"/>
+  </g>
+  <g id="shirt" fill="#F7F4FF">
+    <rect id="sleeve-left" x="122" y="364" width="132" height="96" rx="40"/>
+    <rect id="sleeve-right" x="386" y="364" width="132" height="96" rx="40"/>
+    <rect id="shirt-body" x="174" y="360" width="292" height="236" rx="52"/>
+  </g>
+  <circle id="portrait-disc" cx="320" cy="468" r="62" fill="#C5C2DB"/>
+  <clipPath id="portrait-clip">
+    <circle cx="320" cy="468" r="62"/>
+  </clipPath>
+  <image id="portrait" href="../../rive/orange-buddy/demo-a.jpg" x="250" y="398" width="140" height="140" clip-path="url(#portrait-clip)"/>
+  <circle id="ring" cx="320" cy="468" r="78" fill="none" stroke="#FF3B3B" stroke-width="15"/>
+  <g id="eyes" fill="none" stroke="#1A1A1A" stroke-width="9" stroke-linecap="round">
+    <path id="eye-left" d="M238 220 C252 194 284 194 298 220"/>
+    <path id="eye-right" d="M342 220 C356 194 388 194 402 220"/>
+  </g>
+</svg>

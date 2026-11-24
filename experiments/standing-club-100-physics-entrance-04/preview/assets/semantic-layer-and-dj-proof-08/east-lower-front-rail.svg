@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="100" viewBox="676 420 270 100">
+  <defs>
+    <linearGradient id="rail-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4b2"/>
+      <stop offset=".26" stop-color="#ffd858"/>
+      <stop offset=".62" stop-color="#df77ff"/>
+      <stop offset="1" stop-color="#74308f"/>
+    </linearGradient>
+    <filter id="rail-neon" x="-25%" y="-70%" width="150%" height="240%">
+      <feGaussianBlur stdDeviation="1.5" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="east-lower-single-foreground-railing" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Open metal balusters follow the actual deck front edge at v=1.0. -->
+    <path d="M690 454 L941 504" fill="none" stroke="#ff46e8" stroke-width="5" opacity=".76" filter="url(#rail-neon)"/>
+    <path d="M690 430 L941 480" fill="none" stroke="#fff0a8" stroke-width="5.6"/>
+    <path d="M690 430 L941 480" fill="none" stroke="url(#rail-metal)" stroke-width="3.8"/>
+    <path d="M690 434 L941 484" fill="none" stroke="#fff4c2" stroke-width=".8"/>
+    <path d="M690 442 L941 492" fill="none" stroke="#ffd259" stroke-width="1.8"/>
+    <g id="baluster-set" fill="none" stroke="#ffdc70" stroke-width="1.8">
+      <path d="M701 432.2 L701 456.2 M725 437 L725 461 M749 441.8 L749 465.8 M773 446.6 L773 470.6 M797 451.4 L797 475.4 M821 456.2 L821 480.2 M845 461 L845 485 M869 465.8 L869 489.8 M893 470.6 L893 494.6 M917 475.4 L917 499.4 M931 478.2 L931 502.2"/>
+    </g>
+    <g id="railing-posts" fill="#401354" stroke="#ffe17a" stroke-width="1.5">
+      <path d="M686 426 L694 427.6 L694 456 L686 454.4 Z"/>
+      <path d="M812 451 L820 452.6 L820 481 L812 479.4 Z"/>
+      <path d="M937 476 L945 477.6 L945 506 L937 504.4 Z"/>
+    </g>
+    <path d="M686 426 L694 427.6 M812 451 L820 452.6 M937 476 L945 477.6" fill="none" stroke="#fff8ca" stroke-width="1.4"/>
+  </g>
+</svg>

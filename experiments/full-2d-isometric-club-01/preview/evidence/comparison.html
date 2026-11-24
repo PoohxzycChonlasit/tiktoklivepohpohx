@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Approved master vs live 2D runtime</title>
+<style>
+  :root{color-scheme:dark;font:15px system-ui;background:#11091b;color:#f7eaff}body{margin:0;padding:12px}h1{font-size:18px;margin:0 0 8px}p{margin:0 0 10px;color:#d8c3e4}button{padding:8px 12px;margin-bottom:10px;border:1px solid #bd75e8;border-radius:10px;background:#351443;color:white;font:inherit;cursor:pointer}canvas{display:block;width:min(100%,1000px);height:auto;border:1px solid #734695;background:#160d22}
+</style>
+<h1>Approved full-club master · runtime after JOIN → BAR → RESUME</h1>
+<p>Left: approved master copy. Right: new isolated browser runtime. Both are rendered to the same 9:16 size for visual comparison.</p>
+<button id="save" disabled>Save side-by-side comparison PNG</button>
+<p id="save-status" aria-live="polite">Loading the approved master and final browser capture…</p>
+<canvas id="comparison" width="2160" height="2040"></canvas>
+<script type="module">
+const canvas=document.querySelector('#comparison'),ctx=canvas.getContext('2d');
+const master=new Image(),runtime=new Image();
+master.src='./approved-full-club-master-copy.png';runtime.src='./no-chill-club-runtime-1080x1920.png';
+Promise.all([master.decode(),runtime.decode()]).then(()=>{
+  ctx.fillStyle='#100817';ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.font='700 32px system-ui';ctx.fillStyle='#ffe5ff';ctx.fillText('OWNER-APPROVED MASTER',36,54);ctx.fillText('2D RUNTIME · DIRECTOR REPLAY',1116,54);
+  ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+  ctx.drawImage(master,0,96,1080,1920);ctx.drawImage(runtime,1080,96,1080,1920);
+  ctx.fillStyle='#ffdd63';ctx.font='20px system-ui';ctx.fillText('reference source: 2026-11-14 pack',36,2034);ctx.fillText('mock-only · one WorldDirector · 5 autonomous NPCs',1116,2034);
+  document.querySelector('#save').disabled=false;
+  document.querySelector('#save-status').textContent='Master and final 1080×1920 browser capture loaded. Select save to persist this comparison.';
+}).catch(error=>{document.body.dataset.error=String(error);});
+document.querySelector('#save').addEventListener('click',()=>canvas.toBlob(async blob=>{
+  if(!blob)return;
+  try{
+    const response=await fetch('/__capture__/full-2d-isometric-club-01-master-runtime-comparison.png',{method:'POST',headers:{'Content-Type':'image/png'},body:blob});
+    if(!response.ok)throw new Error(`HTTP ${response.status}`);
+    const saved=await response.json();document.querySelector('#save-status').textContent=`Saved ${saved.bytes} bytes · ${saved.file}`;
+  }catch(error){document.querySelector('#save-status').textContent=`Comparison save failed: ${error.message}`;}
+},'image/png'));
+</script>
+</html>

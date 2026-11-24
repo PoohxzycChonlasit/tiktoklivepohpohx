@@ -1,0 +1,14 @@
+center 519,626 innerR 104 outerR 120 thick 16
+ringBBox 398,505 241x241 pixels 11960
+clipBBox 415,522 207x207 pixels 34160
+ringSquare YES
+clipSquare YES
+collarMoved 126 collarRemaining 0
+sliversMoved 921 stumpTrimmed 189 notchHealed 0 warmNearArmRemaining 571
+collarCornerL 387,457 rgb 254,141,19
+collarCornerR 654,457 rgb 254,141,19
+shirtHoleCleared 0 shirtGapFilled 312
+magentaFringeRemoved 0
+dirtyTransparentEdges 0
+offsetLeftBehindWarmShirt 571
+compositeCornerA 0

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<title>East Lower | isometric deck surface</title>
+<desc>Separate walkable balcony deck plane follows the existing 251 by 67 pixel projected support quad.</desc>
+<defs>
+ <linearGradient id="stone" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#84339b"/><stop offset=".35" stop-color="#5a267e"/><stop offset=".72" stop-color="#42185f"/><stop offset="1" stop-color="#35134f"/></linearGradient>
+ <linearGradient id="reflected" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fe57ed" stop-opacity=".25"/><stop offset="1" stop-color="#6424a3" stop-opacity="0"/></linearGradient>
+ <pattern id="tile" width="25" height="16" patternUnits="userSpaceOnUse" patternTransform="skewY(11)">
+  <path d="M0 0H25M0 0V16" fill="none" stroke="#d26bea" stroke-opacity=".38" stroke-width=".65"/>
+  <path d="M1 1H24M1 1V15" fill="none" stroke="#29113e" stroke-opacity=".54" stroke-width=".65"/>
+ </pattern>
+ <clipPath id="deck"><path d="M690 387 941 437 941 504 690 454Z"/></clipPath>
+ <filter id="edgeGlow" x="-.1" y="-.8" width="1.2" height="2.6"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g id="one-deck-plane">
+ <path d="M690 387 941 437 941 504 690 454Z" fill="#26103d" stroke="#190b2c" stroke-width="2.4"/>
+ <path d="M690 387 941 437 941 504 690 454Z" fill="url(#stone)"/>
+ <path d="M690 387 941 437 941 504 690 454Z" fill="url(#tile)" opacity=".82"/>
+ <path d="M690 387 941 437 941 504 690 454Z" fill="url(#reflected)"/>
+ <g clip-path="url(#deck)" fill="none">
+  <path d="M681 400 950 454M681 418 950 472M681 436 950 490" stroke="#ec5aec" stroke-width=".8" opacity=".52"/>
+  <path d="M714 378 714 478M755 385 755 489M798 393 798 497M841 401 841 505M884 410 884 514M925 417 925 522" stroke="#ffbd50" stroke-width=".46" opacity=".35"/>
+  <path d="M690 446 941 496" stroke="#44dcff" stroke-width=".9" opacity=".55" filter="url(#edgeGlow)"/>
+ </g>
+ <path d="M690 387 941 437" fill="none" stroke="#ffca59" stroke-width="1.2" opacity=".68"/>
+</g>
+</svg>

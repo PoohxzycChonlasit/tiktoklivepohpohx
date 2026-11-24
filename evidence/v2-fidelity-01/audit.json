@@ -1,0 +1,14 @@
+{
+  "svg": "F:\\Projects\\tiktoklivepohpohx\\design\\characters\\orange-buddy\\fidelity-01\\orange-buddy.svg",
+  "pass": true,
+  "errors": [],
+  "warnings": [],
+  "element_counts": {
+    "svg": 1,
+    "title": 1,
+    "ellipse": 1,
+    "path": 9,
+    "circle": 3
+  },
+  "total_path_commands": 62
+}

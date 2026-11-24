@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>04F-14 East Lower Layered Art — Design Only</title>
+  <style>
+    :root{color-scheme:dark;font:14px/1.45 system-ui,sans-serif;background:#10091b;color:#f5eaff}
+    body{margin:0;padding:18px;background:radial-gradient(ellipse at 50% 0,#32134a,#10091b 58%)}
+    h1{font-size:18px;margin:0 0 4px}p{max-width:720px;color:#d3c2df;margin:5px 0}
+    .warning{color:#ffdca2}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+    button{background:#39154f;color:#fff;border:1px solid #b65ce7;border-radius:8px;padding:8px 12px;font-weight:650}
+    button:hover{background:#5e217b}#status{color:#79e7ff;min-height:1.5em}
+    .stage{width:min(360px,100%);margin:12px auto;border:1px solid #5f3b77;box-shadow:0 0 24px #b329ff33}
+    canvas{display:block;width:100%;height:auto;background:#170c25}
+    .foot{font-size:12px;color:#bca8c9;text-align:center}
+  </style>
+</head>
+<body>
+  <h1>East Lower layered-art proposal</h1>
+  <p class="warning">Design-only, generated proposal. Nothing here changes the runtime or WorldDirector. Owner visual review is required.</p>
+  <p>Switch the actor-8 anchor and inspect the source-frame/mobile composition. The master has people baked into its pixels; hiding added actors cannot produce an empty-club background. “Export evidence” saves transparent layers and matched design captures.</p>
+  <div class="controls">
+    <button id="current">Actor 8 current anchor</button>
+    <button id="alternative">Actor 8 design alternative</button>
+    <button id="architecture">Hide added actors</button>
+    <button id="debug">Toggle deck/feet guides</button>
+    <button id="export">Export evidence</button>
+  </div>
+  <div id="status">Loading source art…</div>
+  <div class="stage"><canvas id="preview" width="360" height="640"></canvas></div>
+  <div class="foot">Preview uses the approved 941×1672 full-club master and actual actor 8/12 customer bodies and portraits at the existing design scale.</div>
+  <script type="module" src="./mockup.mjs"></script>
+</body>
+</html>

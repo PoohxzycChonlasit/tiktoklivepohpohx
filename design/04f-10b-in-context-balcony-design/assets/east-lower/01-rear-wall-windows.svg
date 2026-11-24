@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <title>East Lower recessed rear wall and windows</title>
+  <desc>Design-only replacement layer aligned to the original East Lower isometric bay in the 941 by 1672 scene reference frame.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#32104a"/><stop offset=".58" stop-color="#190a2d"/><stop offset="1" stop-color="#100820"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".35" y2="1"><stop stop-color="#d72fd3"/><stop offset=".4" stop-color="#7522a9"/><stop offset="1" stop-color="#220e48"/></linearGradient>
+    <linearGradient id="pier" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6d2587"/><stop offset=".45" stop-color="#37134f"/><stop offset="1" stop-color="#1a0b2c"/></linearGradient>
+    <filter id="glow" x="-.3" y="-.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g id="rear-wall">
+    <path d="M684 352 941 403 941 437 684 386Z" fill="url(#wall)" stroke="#120923" stroke-width="2"/>
+    <path d="M684 352 696 354.4 696 388.4 684 386Z" fill="url(#pier)" stroke="#9c42bb" stroke-width="1.5"/>
+    <path d="M929 400.6 941 403 941 437 929 434.6Z" fill="url(#pier)" stroke="#9c42bb" stroke-width="1.5"/>
+    <path d="M697 358 928 404 928 431 697 385Z" fill="#170a2a" stroke="#6c2c8b" stroke-width="1.2"/>
+    <path d="M684 352 941 403" fill="none" stroke="#ffbd49" stroke-width="1.4" opacity=".75"/>
+    <path d="M689 357 936 406" fill="none" stroke="#fa30e8" stroke-width=".8" opacity=".62" filter="url(#glow)"/>
+  </g>
+  <g id="window-system">
+    <g fill="url(#glass)" stroke="#130a25" stroke-width="2.1">
+      <path d="M704 359 730 364.2 730 385.2 704 380Z"/>
+      <path d="M751 368.4 779 374 779 395 751 389.4Z"/>
+      <path d="M802 378.6 832 384.6 832 405.6 802 399.6Z"/>
+      <path d="M856 389.4 886 395.4 886 416.4 856 410.4Z"/>
+      <path d="M908 399.8 930 404.2 930 425.2 908 420.8Z"/>
+    </g>
+    <g fill="none" stroke="#b13bd0" stroke-width="1.3" opacity=".9">
+      <path d="M717 361.6 717 382.6M765 371.2 765 392.2M817 381.6 817 402.6M871 392.4 871 413.4M919 402 919 423"/>
+      <path d="M704 369.5 730 374.7M751 378.9 779 384.5M802 389.1 832 395.1M856 399.9 886 405.9M908 410.3 930 414.7"/>
+    </g>
+    <g fill="#ff5de8" opacity=".45">
+      <path d="M707 363.5 713 364.7 713 371.7 707 370.5Z"/><path d="M755 373 761 374.2 761 381.2 755 380Z"/>
+      <path d="M806 383.2 813 384.6 813 391.6 806 390.2Z"/><path d="M860 394 867 395.4 867 402.4 860 401Z"/>
+      <path d="M911 404.4 916 405.4 916 412.4 911 411.4Z"/>
+    </g>
+  </g>
+  <g id="rear-sill">
+    <path d="M684 386 941 437" fill="none" stroke="#120822" stroke-width="3.2"/>
+    <path d="M686 384.4 941 435.2" fill="none" stroke="#7c35a2" stroke-width="1.2" opacity=".78"/>
+  </g>
+</svg>

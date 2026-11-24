@@ -1,3 +1,9 @@
+SUPERSEDED — HISTORICAL MISSION DOCUMENT
+
+Current product authority and execution plan: `docs/PROJECT_BASELINE.md`, `docs/REPO_CLEANUP_PLAN.md`, and `docs/LIVE_MVP_ROADMAP.md`. This file records a 2026-11-10 mission and its former blob-character visual direction. Preserve it for history; do not follow it as current art or product instructions.
+
+---
+
 PROJECT: NO CHILL CLUB
 ROOT: F:\Projects\tiktoklivepohpohx
 MISSION M5: APPROVED VISUAL TARGET — FIRST WORKING SLICE

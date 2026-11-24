@@ -1,0 +1,228 @@
+{
+  "gpu": false,
+  "painted5": {
+    "n": 36,
+    "paint": {
+      "p50": 0.9,
+      "p95": 1.8
+    },
+    "frame": {
+      "p50": 16.7,
+      "p95": 33.4
+    },
+    "draw": {
+      "p50": 0.8,
+      "p95": 1.7
+    },
+    "chrome": {
+      "p50": 0,
+      "p95": 0.2
+    },
+    "sections": {
+      "frames": 35,
+      "plate": 0.01,
+      "people": 0.27,
+      "props": 0.31,
+      "blit": 0.03,
+      "badge": 0.04,
+      "tint": 0.03,
+      "shadow": 0.16,
+      "kinds": {
+        "vine": 0.04,
+        "sign": 0.06,
+        "dj-booth": 0.03,
+        "eq": 0.01,
+        "plant": 0.01,
+        "speakers": 0.02,
+        "person": 0.27,
+        "decks": 0.01,
+        "sofa": 0.02,
+        "word": 0.02,
+        "stool": 0.03,
+        "table": 0.02,
+        "bar": 0.01,
+        "chair": 0.01,
+        "r0": 0.01,
+        "rope": 0.01,
+        "r1": 0,
+        "r2": 0,
+        "r3": 0
+      },
+      "misses": 1,
+      "hits": 174
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ropeInfo": {
+      "w": 1024,
+      "h": 1024,
+      "dw": 184.3,
+      "dh": 184.3,
+      "cached": 184,
+      "scale": 0.18
+    },
+    "dancers": 5,
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "mode": "CLUB: GROOVING",
+    "heap": 9729430,
+    "wallMs": 791.3,
+    "cpuMs": 789.7,
+    "jsHeap": 6365848
+  },
+  "painted10": {
+    "n": 36,
+    "paint": {
+      "p50": 1.1,
+      "p95": 1.8
+    },
+    "frame": {
+      "p50": 16.7,
+      "p95": 33.4
+    },
+    "draw": {
+      "p50": 1,
+      "p95": 1.7
+    },
+    "chrome": {
+      "p50": 0.1,
+      "p95": 0.2
+    },
+    "sections": {
+      "frames": 35,
+      "plate": 0.01,
+      "people": 0.39,
+      "props": 0.31,
+      "blit": 0.05,
+      "badge": 0.08,
+      "tint": 0,
+      "shadow": 0.26,
+      "kinds": {
+        "vine": 0.03,
+        "sign": 0.08,
+        "dj-booth": 0.03,
+        "eq": 0.01,
+        "plant": 0.04,
+        "speakers": 0.01,
+        "person": 0.39,
+        "decks": 0.01,
+        "sofa": 0.02,
+        "word": 0.02,
+        "stool": 0.02,
+        "table": 0.01,
+        "bar": 0.01,
+        "chair": 0,
+        "r0": 0,
+        "rope": 0.02,
+        "r1": 0.01,
+        "r2": 0.01,
+        "r3": 0
+      },
+      "misses": 0,
+      "hits": 350
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ropeInfo": {
+      "w": 1024,
+      "h": 1024,
+      "dw": 184.3,
+      "dh": 184.3,
+      "cached": 184,
+      "scale": 0.18
+    },
+    "dancers": 10,
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "mode": "CLUB: GROOVING",
+    "heap": 12630164,
+    "wallMs": 826.9,
+    "cpuMs": 819.5,
+    "jsHeap": 8576276
+  },
+  "painted20": {
+    "n": 36,
+    "paint": {
+      "p50": 1.9,
+      "p95": 3.1
+    },
+    "frame": {
+      "p50": 33.3,
+      "p95": 66.6
+    },
+    "draw": {
+      "p50": 1.8,
+      "p95": 2.9
+    },
+    "chrome": {
+      "p50": 0.1,
+      "p95": 0.3
+    },
+    "sections": {
+      "frames": 35,
+      "plate": 0.02,
+      "people": 0.8,
+      "props": 0.38,
+      "blit": 0.1,
+      "badge": 0.19,
+      "tint": 0.04,
+      "shadow": 0.51,
+      "kinds": {
+        "vine": 0.04,
+        "sign": 0.06,
+        "dj-booth": 0.03,
+        "eq": 0.01,
+        "plant": 0.02,
+        "speakers": 0.03,
+        "person": 0.8,
+        "decks": 0.02,
+        "sofa": 0.03,
+        "word": 0.04,
+        "stool": 0.03,
+        "table": 0.02,
+        "bar": 0,
+        "chair": 0.02,
+        "r0": 0.01,
+        "rope": 0.03,
+        "r1": 0.01,
+        "r2": 0.01,
+        "r3": 0.01
+      },
+      "misses": 1,
+      "hits": 699
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ropeInfo": {
+      "w": 1024,
+      "h": 1024,
+      "dw": 184.3,
+      "dh": 184.3,
+      "cached": 184,
+      "scale": 0.18
+    },
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 555.2562081903093,
+      "y": 1101.7029335181492
+    },
+    "mode": "AUTOPILOT: WORLD EVENT",
+    "heap": 13997780,
+    "wallMs": 1252.9,
+    "cpuMs": 1247.9,
+    "jsHeap": 9604304
+  }
+}

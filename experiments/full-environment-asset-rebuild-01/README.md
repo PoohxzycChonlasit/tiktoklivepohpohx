@@ -1,22 +1,29 @@
-# FULL-ENVIRONMENT-ASSET-REBUILD-01
+# FULL-ENVIRONMENT-ASSET-REBUILD-01 — Integrated Mock Preview
 
-Status: **REVISE — empty environment visual candidate, owner approval pending.** This isolated 2D canvas renders six separate layers and does not instantiate a World Director, actors, or game simulation. It does not alter or replace the existing viewer-to-BAR preview or Studio.
+**Current status:** integrated isolated 2D mock scene; visual status **REVISE**. This is not the public Studio renderer, not proof of owner visual acceptance, and not a production-ready art pack.
 
-From the repository root run `python -m http.server 8789 --bind 127.0.0.1` and open `http://127.0.0.1:8789/experiments/full-environment-asset-rebuild-01/`. The layer checkboxes demonstrate independent visibility; the unused source images remain in `assets/` for provenance and future reconstruction. `asset-manifest.json` records the actual source dimensions, generated-art provenance, visual registration, layer ordering and known occlusion limitations.
+## Run
 
-## Source and assembly
+From the repository root:
 
-All artwork was generated with the built-in image generator from the owner-approved 2026-11-14 full-club master. The empty-source edit removed people and callouts; the shell/floor intermediate removed furniture and entrance. Separate edits reconstructed the floor, extracted transparent architecture, three lounge zones, vegetation, and entrance facade; the long bar was reconstructed as one transparent object directly from the approved master. The runtime draws the floor, architecture, VIP, bar, vegetation and foreground in order. It does not draw the flattened `empty-source.png` or `shell-floor.png`.
+```powershell
+python -m http.server 8789 --bind 127.0.0.1
+```
 
-The artwork uses full-frame screen-space registration against 941 × 1672 reference pixels, except for the single bar. These are **visual placement estimates**, not verified 2:1 world-space or foot anchors. The bar is deliberately clipped by the right edge of the frame. The floor and shell sources are separate, but architecture is still one composite layer; the three VIP areas and the vegetation are each grouped layers, and the bar combines counter, bottles and stools. Editable source files are raster PNGs and JSON metadata; there is no layered native art file.
+Open `http://127.0.0.1:8789/experiments/full-environment-asset-rebuild-01/`.
 
-## Evidence and checks
+## Current scene and ownership
 
-- Actual browser clips: `evidence/final-360.jpg` (360 × 640 physical pixels) and `evidence/final-1080.jpg` (1080 × 1920); `evidence/master-vs-runtime.jpg` compares the approved populated master and the intentionally empty runtime. The reference includes people and labels, which are absent by design.
-- The architecture and VIP checkboxes were used in the browser to demonstrate that each can be hidden independently; the floor remains visible. Six candidate layers loaded and no console errors/warnings appeared in the sampled session.
-- A local image check verified every manifest dimension and that each declared transparent PNG has an alpha channel with at least some transparent pixels. This does not prove clean edges, complete hidden art, or actor occlusion.
-- Existing director, Studio, bar, runtime and preview regression suites: 57 passed. They do not establish visual acceptance or validate this new art as gameplay assets.
+`index.html` loads `scene.mjs`, which imports the existing `WorldDirector` and `MockEventSource` from `public/src/`. The preview constructs a Director instance for its isolated mock page; it does not add a second Director to the public Studio or production event flow. The scene exercises five autonomous NPCs and one mock viewer actor, including the existing BAR and VIP sofa interactions. The Director remains the source of projected actor positions and action states for this page.
 
-## Remaining visual and production gaps
+The preview has its own canvas renderer. It imports avatar rendering and world geometry from `../full-2d-isometric-club-01/`, and loads environment/NPC assets from this experiment plus registration and sofa layers from `../asset-registration-02/`. These relative import and fetch paths are active dependencies; do not move the three directories without a tested path migration.
 
-The master is populated but this requested gate is deliberately empty. Relative to the reference, the reconstructed bar is cropped at the right viewport edge and its shape is not an exact match; the facade and floor light reflections differ in detail; the lounge and plant groups lack independently reusable per-object pieces. The foreground is composited above the scene but not yet validated against an actor passing through it, and bar fronts, stools, balcony rails and sofa fronts need explicit depth splits. No navigation map or calibrated world anchors have been validated. This layer test does not establish that the existing BAR interaction works in this new environment. No character production should begin on the basis of this candidate without owner review.
+## Evidence and limitations
+
+Mission captures and replay traces are retained under `evidence/` at the repository root. Prior browser evidence exercised actor movement, five-NPC autonomy, BAR interaction and VIP SIT/STAND/RESUME; the last reported regression suite had 87 passing tests. Re-run the suite before relying on that count.
+
+The environment is still visually sparse relative to the approved master. The public Studio still renders the legacy SOCIAL LOUNGE scene. The sofa seated actor composition, including cushion contact, body registration, table clearance and occlusion, remains under review. `evidence/master-vs-runtime.jpg` compares an empty-club rendering against a populated master and is not the latest or a like-for-like acceptance comparison. Tests and old captures do not establish visual approval.
+
+## Historical note
+
+The first version of this experiment was an empty-environment asset candidate with six independent layers and visual screen-space estimates. Its original source/provenance, manifests, limitations, and captures remain in the experiment assets and evidence. That earlier description is superseded by the integrated scene documented above; it must not be used to infer calibrated world anchors, production-ready sprites, or current runtime behavior.

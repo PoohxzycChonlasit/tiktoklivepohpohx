@@ -1,0 +1,8 @@
+[20:35:16.249] rive  deferred replay: inline
+[20:35:16.250] rive  baking release scripts, as a publish ships them, with watchdog checks
+[20:35:16.337] rive  built (56760 bytes, 87ms, 0 errors, 0 warnings)
+[20:35:16.337] rive  showing Blob [1/1]
+[20:35:16.337] rive  viewport 720x1100 @1x
+[20:35:17.290] rive  bench advance: mean 0.012ms p50 0.010ms p95 0.022ms max 0.037ms
+[20:35:17.290] rive  bench render: mean 0.807ms p50 0.791ms p95 0.945ms max 1.073ms
+[20:35:17.290] rive  bench memory: 0 -> 0 wasm pages (+0) over 240 frames

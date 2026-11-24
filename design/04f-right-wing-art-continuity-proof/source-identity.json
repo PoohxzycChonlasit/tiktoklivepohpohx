@@ -1,0 +1,234 @@
+{
+  "mission": "04F-RIGHT-WING-ART-CONTINUITY-PROOF",
+  "designSnapshotId": "local-04f-right-wing-05908498b397b46c48bfc192d9775ceb967722a9cf293ab8a616968bc2626b0f",
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "sourceMode": "dirty local design snapshot; static proposal only",
+  "runtimeIntegration": "none",
+  "identityFormula": "SHA-256 of sorted UTF-8 lines path|fileSha256, joined with LF",
+  "files": [
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/00-bay-replacement-substrate.svg",
+      "sha256": "66557a8f7c90d1e870ea82845663c3f3795fce109168d5fc03908a9b81688965"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/01-rear-wall-windows.svg",
+      "sha256": "46d09194441b10d3638889cc054ce2760923e59012f00a517d23d4f50571fa24"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/02-deck-plane.svg",
+      "sha256": "c19ff6668ea709e3706533d0f591b12a907d4f7e3f95caf2b2e1124e62cd7104"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/03-structural-fascia.svg",
+      "sha256": "9b425019f1583eacbef7ac39fc14233b23c74559fee97c5000408a0867180d1b"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/assets/east-lower/04-single-front-railing.svg",
+      "sha256": "2e7caac265fea2786786aa4a188fcca19076fff19ab28c48ada26f8269467767"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/calibration.json",
+      "sha256": "7962ba95ba029b5deb3a6968497d6e7d086764ecef409357fe5fd40d61e29bf8"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/capture-server.py",
+      "sha256": "2ab0a0c1b22ba980afb82502b75757760828c49b204e18519ffb64ec7b0d4363"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/before-east-lower-runtime-closeup.png",
+      "sha256": "9f4678d7dcb4bebc5652beb3398b0164a75797a9483edb1e95c4de4c671f8353"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/iterations/ncc-04f-10b-east-lower-design-alignment-debug-iteration-1-revise.png",
+      "sha256": "3406c26d913dfee07e725724f52b48a11017d96c584bc7a6239b9f0a70591bad"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/iterations/ncc-04f-10b-east-lower-design-closeup-iteration-1-revise.png",
+      "sha256": "8505fe5f23eee492e344ee776c79aa61c9454d8f616306b30e999f2f4bea8eae"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-alignment-debug.png",
+      "sha256": "abe7e612eeecfc5b99396246f590740ed96dbe0fc9d142a1f8065ce7ed0b450b"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-closeup.png",
+      "sha256": "7c47913f3eb1fb86e8936146eee5321ddc6f0e9f68b74a00c7bda5ebfddd2a84"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-mock-1080x1920.png",
+      "sha256": "dd3611d20f0ec72f392f752548bea31ecd6ac4de8ad12bb21dcf3441477db1a1"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-mock-360x640.png",
+      "sha256": "17bd677e8786656557ed780944c54f3669316342a6390ae9631a7e8b3d318757"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-same-view-closeup-comparison.png",
+      "sha256": "513179b130b2c8ef9227fdb251003a21cf4c723ff0f6b7b14330a007988675a1"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/evidence/ncc-04f-10b-east-lower-design-same-view-full-comparison.png",
+      "sha256": "b1c3c53c13bd8691d80965980cdf82944e958ac534538b6c2ccb844d21d06203"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/layer-inventory.md",
+      "sha256": "f6169f7c0e9c950d07c1044315ffb38a45292858e6c4ba6af01001d90ff90e54"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/mockup.html",
+      "sha256": "b9e44f8686e4bd339359c641ba97a009f60e52595a2fdc9c28dbcf48c833731e"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/README.md",
+      "sha256": "ac60a341acf30e3fb4eddc3a9ffbe6ec6aaf227a3617c5bb990dea5ed8d8db5e"
+    },
+    {
+      "path": "design/04f-10b-in-context-balcony-design/source-identity.json",
+      "sha256": "9a398bcbb51a34f3282a8d96d88a91ee9a982b780a8a32cae7626c7dd7679520"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/assets/right-wing-architecture-generated-rgb-942x1670.png",
+      "sha256": "934a32cf8e6af7210d99057116fe5ab837e94c8f199dea34194e223599c264b4"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/assets/right-wing-boundary.svg",
+      "sha256": "f1347e98881ae5ac5e1138f021d895f995492ba95fa615910c89e32411c48131"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/calibration.json",
+      "sha256": "9c2ef6309ce33543565e242b04626d37c294e53d29d249c051a1abb6a3c38f43"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-actor8-clearance-comparison.png",
+      "sha256": "3d1e7189b89475b342866d4d15423ff9fd55eb8c9fb56c120de92a6f7d228003"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-actor-clearance-debug.png",
+      "sha256": "788d29ad325f482b2a386da0995a6fc7219601360206d3ab33b03d334b2dfeb0"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-anchor-alternative-360x640.png",
+      "sha256": "d3a3e1ec9954a6fb2e09eac7c615e0af84a05b79fe75cbf895ab2fb3d0c48eb7"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-proposed-1080x1920.png",
+      "sha256": "a8cacfe6977142dc62ba584e9ab7047fa2e3b4122cf5061fe3660c941ff003e5"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-proposed-360x640.png",
+      "sha256": "b68036183cbdf3ccf110b6506cfe5f9cd71d6cf367e62ea5981eb4ebdea3287c"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-same-view-full-comparison-2160x1920.png",
+      "sha256": "4712ce85a993396358594e1e294374e83b9f2063a12dbe95322c43096e677a8b"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-same-view-wing-comparison.png",
+      "sha256": "852276582de866469d78f426af39b4adb71ac569bbe18aeb2461cdbff69c85c3"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-source-scale-941x1670.png",
+      "sha256": "e442bb56a1969e817b13775288e4d1706901d7cc8f8c14a2fe68fdc4c0de05fa"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/evidence/ncc-04f-right-wing-whole-wing-closeup.png",
+      "sha256": "c4ccdc78931badae7092c32babbf11837beae74c8c00c7c10f3f0dcb87268267"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/inputs/right-wing-balcony-bands-zoom.png",
+      "sha256": "66b0dfe8d22914afb5603ea836bbee2d1c95153e37f6d2596ed22ddf8962cec8"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/inputs/right-wing-coordinate-grid.png",
+      "sha256": "c7a73bb4adb17a9d161d355efd73ce336abdce0583b94d9c60e9de60168a196b"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/inputs/right-wing-enlarged.png",
+      "sha256": "e3b78cfb4580ddc0feed741103bb8e1ccc96b1616df3e75afc96d4126a67e575"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/inputs/right-wing-exploration-round1-942x1670.png",
+      "sha256": "f967672fd3f942cebf7a2c1fbd86ceaa2d3d0dc3ca86fd7d62ddc3f0cf453ee6"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/inputs/right-wing-rails-closeup-round2-1172x1342.png",
+      "sha256": "8a9958a21672aeecfc8765a485dcb47c01146a32c63f22895ab35bf9d2582b80"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/inputs/round3-coordinate-grid.png",
+      "sha256": "1e17832b49bb5cb39cf9ece1390ca1f00f069feed994fc4f14acf30c62431ddf"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/layer-inventory.md",
+      "sha256": "f1d3c9903c6d91f4211228fbd7dafa16f86b0e8dcdc3dac269f0bccbbcdc9882"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/mockup.html",
+      "sha256": "c4521d8502822ceb56cb27d963016feb5365d91e68c0a1f6e61a3407fb76aeaf"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/README.md",
+      "sha256": "24a59377eab121792b667ab625385bda795e4d7e58cf694fcce6dd32d2567fc2"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/right-wing-design.mjs",
+      "sha256": "3d7ef30e472a98a9613859f9e13f28c0fa65871a756f95533eec954929adff92"
+    },
+    {
+      "path": "design/04f-right-wing-art-continuity-proof/source-identity.ps1",
+      "sha256": "7518b6d3ffb488bdf4922964c385c67a34823b45e45c6663bc103c64bf853fb9"
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/assets/vegetation-layer.png",
+      "sha256": "3d0dab5ac2159955e89e3c2a54317d3fb2c80a02174a98402eb85fcd99fc0310"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "sha256": "96ab05e626afba60f7c067ce52942666e9dc3c2a2a644b9337eb150797486952"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "sha256": "1e31fc344325a327f0702b118266ddb95d20371ac2adb185df495ed39d5be18d"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "sha256": "3750960eb68280dd167ae0920bbc0eebc5b25c91543131d5c8d9e6b7c69446f9"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "sha256": "01218d3d7352507071cbad906d3f6a4a9abe60aa7b6393097a35d1b0a65ab67c"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+      "sha256": "3cd742fa448bd0d6eab0589bd05fe6b50bcb7f2e321fe268f69eb07143d55cc2"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-catalog.mjs",
+      "sha256": "410357c798b004f41c495cab7c9f14dff3c72153d08672764e1e06cf71fcb86e"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-runtime-manifest.json",
+      "sha256": "6b82b855da4af9705c623a7af3280b4ac9e79531e96a7d400a821201d1337fb1"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-east-lower-authored-art-proof-09-100-before-1080x1920.png",
+      "sha256": "ad366d1429757dfb046a991e75098b5f339b0d75d269389da1b0a782b0a5f715"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-visual-architecture-reset-10-recovered-baseline-composition-off-360x640.png",
+      "sha256": "7f959b258d20b9388f6e8165595720e9df0ecc25677f977450df426d0dbc131d"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c"
+    },
+    {
+      "path": "experiments/standing-club-real-motion-02/preview/motion-library.mjs",
+      "sha256": "420b0e49e85219fbe0067f0f783724dd3c23ce8efed1241406b572da168dcf77"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NO CHILL CLUB — code-first preview</title>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "../procedural-club-poc-01/vendor/three.module.js"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="./src/global/overlay.css" />
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <p id="mark">NO CHILL CLUB</p>
+  <div id="show">
+    <p id="line">World Director: connecting</p>
+    <p id="sub"></p>
+    <p id="demo"></p>
+  </div>
+  <nav id="routines">
+    <button type="button" data-mode="idle">Idle</button>
+    <button type="button" data-mode="dance">Dance</button>
+    <button type="button" data-mode="walk">Walk demo</button>
+    <button type="button" id="pixel">Pixel</button>
+    <button type="button" id="frame">Wide frame</button>
+  </nav>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

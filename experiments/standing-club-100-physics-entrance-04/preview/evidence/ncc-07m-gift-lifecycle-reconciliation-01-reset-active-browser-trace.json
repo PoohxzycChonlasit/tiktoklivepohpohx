@@ -1,0 +1,52 @@
+{
+  "mission": "07M-GIFT-LIFECYCLE-RECONCILIATION-01",
+  "capturedAtLocalDate": "2026-11-24",
+  "browserEvidenceId": "ev_5bdf2e45276097c1fd01f49e323e44b16cc0120fcb2ab34fb7adcc77cc886123",
+  "scenarioSha256": "086999651345f755d5111fe5040db4baab143f583d7660c38e046ea55df4b629",
+  "browser": {
+    "executable": "Microsoft Edge",
+    "reportedEngine": "Chromium",
+    "version": "158.0.4370.33",
+    "viewport": [360, 640],
+    "deviceScaleFactor": 1,
+    "durationMs": 22451
+  },
+  "scenario": {
+    "seed": 409,
+    "physicalActorCount": 100,
+    "npcCount": 98,
+    "viewerSlots": [0, 99],
+    "sequence": ["audio enabled", "Viewer A JOIN", "Viewer B JOIN", "Viewer B GIFT", "RESET during ACTIVE Gift"]
+  },
+  "beforeReset": {
+    "eventId": "mock:standing:gift:3",
+    "sequence": 4,
+    "providerUserId": "mock:viewer:b",
+    "actorIdentity": "id:mock:viewer:b",
+    "actorSlot": 99,
+    "ownerStatus": "ACTIVE",
+    "directorAction": "GIFT FOCUS · solo",
+    "queueDepth": 0,
+    "sceneTimeSeconds": 12.6,
+    "directorState": "running",
+    "audioContext": "running"
+  },
+  "afterReset": {
+    "panelNotice": "รีเซ็ตแล้ว · สถานการณ์กลับสู่ค่าเริ่มต้น",
+    "physicalActorCount": 98,
+    "joinedViewer": false,
+    "ownerEventHistory": "empty",
+    "audioContext": "none",
+    "doorState": "OPEN",
+    "doorLease": null,
+    "note": "Autonomous NPC activity resumed; the sampled open door had no lease. This was not a door-safety test."
+  },
+  "browserDiagnostics": {
+    "consoleErrors": ["favicon.ico 404", "favicon.ico 404 on reload"],
+    "pageErrors": 0
+  },
+  "finalBrowserScreenshotSha256": "4ffe04ca074b8b74ee191a5b5164850f8d92228ec77f8e22372783af5c75ff0b",
+  "sourceIdentity": "local-d4bd2ae4b5843d46618308a6ce6628f4baa0f048f846869b977a1c84bda3a297",
+  "sourceIdentityNote": "The Reset run used the same cache-busted URL and local source state as the adjacent source-manifest-pinned AV capture; the REA Reset evidence itself did not include a served-resource hash manifest."
+}
+

@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "branch": "codex/full-project-recovery-and-github-sync-01",
+  "workingTree": "dirty local snapshot; no commit",
+  "mission": "04F-BALCONY-ARCHITECTURE-AND-PLACEMENT-05",
+  "generatedAt": "2026-11-18T04:45:37.637Z",
+  "sources": [
+    {
+      "id": "experiments/asset-registration-02/asset-manifest.json",
+      "sha256": "6d2751aae97e1cae908c5b1f2cbb05ed64c4c0d2b64f3d43c0ec5cf52af6bf58"
+    },
+    {
+      "id": "experiments/full-2d-isometric-club-01/scene-geometry.mjs",
+      "sha256": "7483487cbd9b63a77ae703bb94fc403ad47d7b2406a3e55db8cd757c6560d85b"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/asset-manifest.json",
+      "sha256": "1ff0fd7576f41ac8a905d13b96e7d4c0b1f0d98001fa7fc5785e9901c9bd4502"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json",
+      "sha256": "661c93f1d6ed943b62522703bde96b505d33c1983302026f4d4e54cd38f97a87"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-architecture-and-placement-05-source-identity.ps1",
+      "sha256": "4d3d6268f2d7265105b51c91cfa9271fc6bd2fc9b154af1a5cf3e1b2701eabca"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-architecture-and-placement-05.test.mjs",
+      "sha256": "113faf4169a37f6bad98410bb055f9b2995b4ed9197efb773466749a98413e6d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-composition.mjs",
+      "sha256": "646d3e45fe2a84087e6c543bd9dd5502d76ae616c91996a69cf61eb870f40e43"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-stationary-visual-fix-04-source-identity.ps1",
+      "sha256": "b33b8261f19ccfe6d4650cb7b1112b96817084986bc9fca709cb54d4f42996f0"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-stationary-visual-fix-04.test.mjs",
+      "sha256": "43103870c4c47ec10c3c7fda3bc4426f6bec7512daff4baf3eac0a4aa853c610"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/capacity-g3.test.mjs",
+      "sha256": "5bc8ac4c7f576480f08359c0cc4dc873eb38d3d5608850cc3a0e9a897e6663b5"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/capture-server.py",
+      "sha256": "036367790869c163b0ecb9cd8a58bc8b54c415b46b574cb7933d98e228e01831"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+      "sha256": "be9eb364de71f0a8e6b302faf6e0231e5e1dab3b65cabbb5407d09dae581f4a7"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.test.mjs",
+      "sha256": "dd84429e5fe363cb0cdfe6031107ed6a9f20e39fbbb33745255c735f10816278"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/counterflow-metrics.mjs",
+      "sha256": "9d86fc69b213a0ffa20a0b38b88a27ce2090d453aaa782fbd57b54a9edb62529"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-assets.ps1",
+      "sha256": "c0305e3605f0a3937aaf0a93cdb46c7e70cac10ffa394a6523abc7576beaa196"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-assets.test.mjs",
+      "sha256": "7405ce5bbb998f8cb4f1791d077ae4461679356ad4859d93aab4081632f42470"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-catalog.mjs",
+      "sha256": "410357c798b004f41c495cab7c9f14dff3c72153d08672764e1e06cf71fcb86e"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-evidence.mjs",
+      "sha256": "8110bc14e1fb882a8fe8ea312fb59a0023d693c6410d96497ab89dca80c38904"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-manifest.json",
+      "sha256": "3bbe8d379155da2011f1269a85a36f818dc57d655a90453740d9d55fad568aa6"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-source-identity.ps1",
+      "sha256": "e2dd97860b215b35c465ae2368fdb2e8232237ac40eca4d48c3aea9f8d91d55a"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-static-sheets.ps1",
+      "sha256": "dd38a99c10d418ad2df9c3c51bfce3007ea1cdc2ff1eaac8f1eb090d20c9c505"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-runtime-quality-03-source-identity.ps1",
+      "sha256": "95dd54dbc425bb7279c16d049a1168f838e764a1b2470e9bcb31cc57300ce13d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-runtime-quality-03.test.mjs",
+      "sha256": "1373d3721f6072b1d744f8fa5990fcd25e3439a228a6e66c04d62e073ea5c94c"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/entrance-g2.test.mjs",
+      "sha256": "139d0d90ee398c2d7f47495b009009424f1300476e41bc3e13c8ba53a74337bc"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/evidence-compression.mjs",
+      "sha256": "cdc95cb45cbdd6560e8f0a64149f14d9ea954f0e848a9a71cad15cfc61c6d4de"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/evidence-compression.test.mjs",
+      "sha256": "caca504b982134a4d4ef8e6b299001f7013cfc6c7ed71dc6f1e49dc39cbee41b"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/grounding-g4.test.mjs",
+      "sha256": "c55a4df72c59b8fc27cb5e8deee69f2200ffb2559cfa5268a390862c94c007d4"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/index.html",
+      "sha256": "d5ade3b1ac4b80270fe46cf19c9571a4970f527b69621cdee64eca9c74adc2d8"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/mobile-video-capture.mjs",
+      "sha256": "c674c3f93d71cd2946482f9a0a2a3bee6b066aae416094e8e976f52f8da7191e"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/owner-dashboard.mjs",
+      "sha256": "1ba3aae0b4b0b02730edfe92a23ef773b2b454abf45d4bdc60df324f852eab23"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/owner-dashboard.test.mjs",
+      "sha256": "bf2d940cd4824ed8f0ef643cae21745501d08eb28be7a2c1f1eca8e9197b4329"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/party-appearance-catalog.mjs",
+      "sha256": "d6458cf06a603f4e834607c0287fe82489f49fe5f552a970a14dbe83b376f686"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/party-dance-catalog.mjs",
+      "sha256": "895816d8fc51bff7fdfe14ff0409b643a74966a5d09e3d6000c549d02281d8b4"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/party-life-catalog.test.mjs",
+      "sha256": "7da67b14e0d84717193df3f2ce4a43572b605b7fbd67cca740f2e0036e66afbd"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/party-life-controller.mjs",
+      "sha256": "de3dfdad7a1b4d6444eddaed6679f80ed434152efd2771b47a629a7019268abe"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/party-life-controls.mjs",
+      "sha256": "078cc3cffe057c21ea0c34313d20aaddc3a461496f8c1ed7a0fbf51b4e642295"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/party-life-evidence.mjs",
+      "sha256": "e48c3bd4b28779bdb26695a808063c644cd2b2914729bf41d97b1ba423dfd6fb"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/physics-config.mjs",
+      "sha256": "7c2f5584c3d5a8c383c1c446ece730c5cb57a308da91feb900e11cd053e14e74"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/physics-g1.test.mjs",
+      "sha256": "c330206e4bbf8543d161b84734fd113e1f2c89777ac14ca4b49a4ed45e8ca42c"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/png-rgba.mjs",
+      "sha256": "9c3e4ec55249af56d36fc383bd7a1f6f5ad02dbab7f261e71ccfe376692a87b9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/presentation-controller.mjs",
+      "sha256": "9b02ea8208934258261e94deb20f65138f211e398606524abde4c246274e77d4"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/presentation-controller.test.mjs",
+      "sha256": "de2a508950133707c62be0c6855ac67288e9a8628f9fcf73b53873c89dbb24c1"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/presentation-controls.mjs",
+      "sha256": "00b7a84e25ec1a1b5cd5a3b64f6c1b9a4ae449ec0f488b66a951ddbf98a74ed5"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/presentation-renderer.mjs",
+      "sha256": "8bfa0746ff298e7885c6820dd4581903f4ec2a161364a2900beff838b9ca20e9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/render-observability.mjs",
+      "sha256": "3e5877e295acb6404eaa9dba2aec5b8d70e644372b733f6e2c023c34d631db7b"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/render-observability.test.mjs",
+      "sha256": "5d3929d3edf0a9620da82b4edfaa4b93fb0350c9eba9f55f36f7602ba0a064f9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+      "sha256": "2ce85e1c4402dd024cd6e56830dd8c6d964d46087dd030815a9c6efb6036729a"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-solid-manifest.mjs",
+      "sha256": "222f930d1860d00a3b7fbea698e90777bbb5347a651bb189e1e4e9802c786fd9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "ecdf3070ba7f2574b9dc534f0625a650f2c8ce1f899a01ae4e882104891662c9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/settled-occupancy-g4.test.mjs",
+      "sha256": "4ce17bb899ee5f014be71f49e75ec8bb0183187754fdddf2999761fca50f54a0"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/motion-library.mjs",
+      "sha256": "420b0e49e85219fbe0067f0f783724dd3c23ce8efed1241406b572da168dcf77"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/standing-config.mjs",
+      "sha256": "3be5db952ef01c1c278a726da7babc578b2f509c1309939c7b472945ef9d544b"
+    },
+    {
+      "id": "public/src/bar-layout.mjs",
+      "sha256": "5b14a0cf12441dcfe46570c940e0bce9d2b9a938538314d1372307168c9e4872"
+    },
+    {
+      "id": "public/src/mock-event-source.mjs",
+      "sha256": "cf29e448e21e00dff36f0d86086a5b7666c40f96434cb8315b0309eb3c063dc7"
+    },
+    {
+      "id": "public/src/world-director.mjs",
+      "sha256": "63f6ee3c55898f372971624e87e4e700799ea49e0af3d383b30477482d35a1c6"
+    },
+    {
+      "id": "public/src/world-physics.mjs",
+      "sha256": "3a67552f5d84afd43aae6b324ca34eecaea7d8007d38ebe1ca210357db5e222f"
+    }
+  ],
+  "runtimeAssets": [
+    {
+      "id": "experiments/full-2d-isometric-club-01/assets/character-sheet.png",
+      "sha256": "1072d7441e31945b88b63de7492ea3ccfe6fbff62671c62ff0054d248652e6c1"
+    },
+    {
+      "id": "experiments/full-2d-isometric-club-01/assets/mock-portrait-v1.png",
+      "sha256": "4cc3eda7c68586f812819dd24da1fc805efc4514f4b6cb3aa80e4cb3df2aeaa0"
+    },
+    {
+      "id": "experiments/full-2d-isometric-club-01/preview/assets/viewer-body-atlas.png",
+      "sha256": "5b1b9ea14e88baa62e6349d2a9844c18753dd3fbac984f72493f83931919a473"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/floor-base.png",
+      "sha256": "b32a651736e4a7f8a9a578f2cc107a0776b1cbec62d251704ec55d4119389848"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-01-idle.png",
+      "sha256": "e6e561d467fc55e7672e2b179062986b482216d99a12e0ccd9fc23fb73cfb3be"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-02-idle.png",
+      "sha256": "57b3d7924f90ae77413df1cc3defe0aa2a3e2c7676f8e4332d51b0e6d3affd07"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-03-idle.png",
+      "sha256": "79e75b9efe09d7b5f9605b6a8d58933e4125a204099396656be789e74cc8c8c1"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-04-idle.png",
+      "sha256": "48fadf9ef9c9ebebade12a145b745ca82037ff6bdb6d821df2dc89d0f9c55b5c"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-05-idle.png",
+      "sha256": "821eef86200e45bb464dcb57903ef5fb21331ac5b7b33dcf80347d057bab31dc"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/vegetation-layer.png",
+      "sha256": "3d0dab5ac2159955e89e3c2a54317d3fb2c80a02174a98402eb85fcd99fc0310"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/01-vampire-aristocrat-body.png",
+      "sha256": "24e954e5a87bf52021bef5b6bf865887afeaaf3156673881943d4eea2c1aae6e"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/01-vampire-aristocrat-portrait.png",
+      "sha256": "056ffbe7885cf69a94ece25cefb1c7d73e585e9c67bb20116683477e86cf36c0"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/02-layered-witch-body.png",
+      "sha256": "2d67b9a097745f560248ec65be9076c34cba6c4053163b205c3793fca36d81e8"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/02-layered-witch-portrait.png",
+      "sha256": "bd0e1de5b6d9061b41dc447e7e3e84b19ebcb9ff56a21520968f22f9464a7195"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/03-banana-partygoer-body.png",
+      "sha256": "7be86f9331c9b762052a61dee07c94ee824378a59abfaa478bb945ad6c615f00"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/03-banana-partygoer-portrait.png",
+      "sha256": "3e309972d698305af10166b275f4011dafe565d97c454a98daf3f43666167f4f"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/04-astronaut-body.png",
+      "sha256": "91911cce8e47f78c7477b82c0383abc72433e12d001ce89238ba6f49a230603f"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/04-astronaut-portrait.png",
+      "sha256": "ffe6b77c5cbaf5274391861c45ce9abe8c7ac41bccb028a8fa67eaf2e1eedd59"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/05-glam-disco-body.png",
+      "sha256": "332f4d72f51fd40f7e40c85d8601c463e23671d583bd6885271b8c7e10077078"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/05-glam-disco-portrait.png",
+      "sha256": "af0c776aa14f59e2d9cc757c4214264ee721dcead2270f15e6c37a9c6211c56c"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/06-cyberpunk-streetwear-body.png",
+      "sha256": "c9d5cf00b84e141790b548e64a758693f042f1a6a0153f5e454900d14c68422d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/06-cyberpunk-streetwear-portrait.png",
+      "sha256": "c4b938dab9d19a4029e21ef161ba4662cb04f13e13dcbdc5dd47e085f3dd5e09"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/07-gothic-formalwear-body.png",
+      "sha256": "de84200b42e867307e645211e28d64eb6e40299411f57913294bfbf928622fb8"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/07-gothic-formalwear-portrait.png",
+      "sha256": "bfc23fd58b9edfed281e92a52a40d4ada972c9acf1deaffaebb29086ebc7c72f"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "sha256": "96ab05e626afba60f7c067ce52942666e9dc3c2a2a644b9337eb150797486952"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "sha256": "1e31fc344325a327f0702b118266ddb95d20371ac2adb185df495ed39d5be18d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/09-plush-animal-mascot-body.png",
+      "sha256": "58433e3701b7dd1faaf77b9e6de22bb09ff6d3d33741709ff9d2755db1b62537"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/09-plush-animal-mascot-portrait.png",
+      "sha256": "6782284fa4311f7f9cccbcf2bc512be098c04ed65f002012b162c10875aa756e"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/10-pirate-party-body.png",
+      "sha256": "35dbb176be01b722314beeeef518df1bfe86e6ccf4287379d87aa96392d5b16d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/10-pirate-party-portrait.png",
+      "sha256": "aebb7bf235d53ed454ae58f959e2177cc3d34f441f4c21f14cf91b8cd8e2b3f0"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/11-luxury-masquerade-body.png",
+      "sha256": "e4ba437ece92e0dd18bac53412e1ed9aba0a290b7dd09c005e42b9762a510a92"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/11-luxury-masquerade-portrait.png",
+      "sha256": "95d59aacbe5f4e21ebe6e5943197af4eab96dc11c949871e0060d56a48756568"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "sha256": "3750960eb68280dd167ae0920bbc0eebc5b25c91543131d5c8d9e6b7c69446f9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "sha256": "01218d3d7352507071cbad906d3f6a4a9abe60aa7b6393097a35d1b0a65ab67c"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/01-vampire-aristocrat-source.png",
+      "sha256": "4ed2f0f06493819d93d3f2cd9c863517ef1dc42cbf7868d078edac7defdb7dbc"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/02-layered-witch-source.png",
+      "sha256": "bb2a1e8304c5623157eb8a0ba277cf1cf737140323112ffe7d4968cb19b5f0ac"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/03-banana-partygoer-source.png",
+      "sha256": "f30106f3e56c4381d0ad95e200bdf2ed5596db9001874dea99985af5f31ef7ba"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/04-astronaut-source.png",
+      "sha256": "5d17ab3c4afc3bb3e6165a092ee02b081d5e0dd70efff2925291182404b74a66"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/05-glam-disco-source.png",
+      "sha256": "60a66a8f2cc2a8b26954c4f8dabf9d1549b79642c8c35ef791a38212ee5207a9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/06-cyberpunk-streetwear-source.png",
+      "sha256": "893a45c964ce8a45816d295873d4bc45f3e598e1eb4d06c4362d19fe0a158c2e"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/07-gothic-formalwear-source.png",
+      "sha256": "3e405c618bc92057387d6aa2705e58fe386cec5cba68a0337abd9ee24edc0650"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/08-fantasy-fairy-source.png",
+      "sha256": "ffe54c51af72dc8dbdd2000f31272fbefd5e6e270055d8a421abf6d750669db6"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/09-plush-animal-mascot-source.png",
+      "sha256": "4ee18d64b9a86e37822756f432ddb5603457c37a2bcd845a47ddcde9710bfb50"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/10-pirate-party-source.png",
+      "sha256": "29e0eb2bfbc6a876c7bcb7579014ab2532485614765d9df3fd73aad3a61d1868"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/11-luxury-masquerade-source.png",
+      "sha256": "54910a69c9dbfbcc81a6cec6cbe5f66287e484615c3791e56f3fd59e4b33127d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/source/12-modern-clubwear-source.png",
+      "sha256": "cec62a916704d9c6c829c61b074413252c355f61242f71096e2a14719e9bf438"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/entrance-foreground-sliding-cutout.png",
+      "sha256": "008ac1c14eaaf56673e52ca1b7999b86896e2c0ec0ce190f13ca6f7990d30fb0"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-runtime-manifest.json",
+      "sha256": "6b82b855da4af9705c623a7af3280b4ac9e79531e96a7d400a821201d1337fb1"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/bar-counter-front-standing.png",
+      "sha256": "6690ef4d8e2124c0132ff2ded31849f70cdb42887d008b32ee82d30eb439167e"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/cocktail-table-hex.png",
+      "sha256": "c42b8b33655baf9d3c2c09bb345a9605450edf063bd9c56af17a2a958068b3da"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/cocktail-table-round.png",
+      "sha256": "d8ecf8ec6061b345e030ba68a411c1b5ccd03d54789e04ff493730434321dd00"
+    },
+    {
+      "id": "experiments/standing-club-real-motion-02/preview/assets/cocktail-table-square.png",
+      "sha256": "26b75ba43113322a3d884b4e025fa84c7eec0258077c810ae942eadbb7fa7121"
+    }
+  ],
+  "revisionFormula": "SHA-256 of ordinally sorted UTF-8 id\\0sha256 lines across sources and runtimeAssets, LF-separated without a trailing LF",
+  "sourceRevision": "local-ec97c00f17ca8c3aa4f6db441dffc51841e7052989bad4e924072151b0f9224b"
+}

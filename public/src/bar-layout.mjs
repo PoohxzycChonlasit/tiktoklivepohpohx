@@ -16,9 +16,15 @@ export function routeToTarget(start, target, layout = BAR_LAYOUT, extraBlocked =
     const ends=Number.isInteger(start.x)
       ? [{x:start.x,y:Math.floor(start.y)},{x:start.x,y:Math.ceil(start.y)}]
       : [{x:Math.floor(start.x),y:start.y},{x:Math.ceil(start.x),y:start.y}];
-    if (!ends.every(valid)) return null;
-    const paths=ends.map(end=>routeToTarget(end,target,layout,extraBlocked)).filter(Boolean).sort((a,b)=>a.length-b.length);
-    return paths.length ? [{...start},...paths[0]] : null;
+    // A dynamic blocker can occupy only one endpoint of the edge the actor is
+    // currently traversing. Try each walkable endpoint independently so a
+    // replan can turn away from the blocked side without snapping the actor.
+    const paths=ends.filter(valid)
+      .map(end=>({end,path:routeToTarget(end,target,layout,extraBlocked)}))
+      .filter(candidate=>candidate.path)
+      .sort((a,b)=>a.path.length-b.path.length
+        || Math.hypot(start.x-a.end.x,start.y-a.end.y)-Math.hypot(start.x-b.end.x,start.y-b.end.y));
+    return paths.length ? [{...start},...paths[0].path] : null;
   }
   if (!valid(start)) return null;
   const queue=[start], previous=new Map([[key(start),null]]);

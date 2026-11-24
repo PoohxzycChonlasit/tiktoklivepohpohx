@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "pacing": "frame 16.9 ms · paint 6.36 ms",
+  "camera": "scale 1.85 · x 540 · y 1340",
+  "audio": "none · 120 bpm · route console",
+  "dancers": "1 drawn · 20 roster",
+  "mode": "AUTOPILOT: STANDBY",
+  "pausedAt": "00:05",
+  "pausedStill": "00:05"
+}

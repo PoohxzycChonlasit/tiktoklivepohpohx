@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12091c">
+  <title>No Chill Club · Owner Studio · 04E</title>
+  <style>
+    :root{color-scheme:dark;font:14px/1.45 system-ui,sans-serif;background:#10091b;color:#f8ecff}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#10091b}
+    main{display:flex;align-items:flex-start;justify-content:center;gap:16px;padding:10px}
+    .broadcast{position:relative;width:min(100vw,calc(100vh * 9 / 16));flex:none;aspect-ratio:9/16;background:#160923;overflow:hidden;border-radius:12px}
+    canvas#club{display:block;width:100%;height:100%;image-rendering:auto}
+    aside{width:330px;max-width:calc(100vw - 20px);padding:14px;border:1px solid #633782;border-radius:14px;background:#1a1025;box-shadow:0 0 22px #54167866}
+    h1{font-size:18px;margin:0 0 5px}p{margin:8px 0;color:#e5d1ef}.flow{font-size:12px;color:#d1b6e2}
+    button{margin:3px 2px;padding:8px 10px;border:1px solid #8f57ad;border-radius:10px;background:#321340;color:#fff;font:inherit;cursor:pointer}
+    button.primary{border-color:#ffbd47;background:linear-gradient(110deg,#5d226a,#351540);font-weight:700}
+    button:hover{filter:brightness(1.2)}.buttons{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0}
+    #status{min-height:64px;padding:9px;border-radius:10px;background:#120b19;border:1px solid #443052;color:#fff;font-variant-numeric:tabular-nums}
+    #metrics{font-variant-numeric:tabular-nums;color:#ffd36c}#render-visibility{padding:7px 9px;border-left:3px solid #52dcff;background:#10131f;color:#d9f6ff;font-size:12px;font-variant-numeric:tabular-nums}small{color:#c6abda}
+    #event-feed{min-height:58px;max-height:110px;overflow:auto;padding-left:22px;color:#f7dffc;font-size:12px}
+    #mobile-controls{display:none}
+    #presentation-controls{margin:10px 0;padding:10px;border:1px solid #70408c;border-radius:12px;background:#160d20}
+    #presentation-controls fieldset{margin:8px 0;padding:8px;border:1px solid #503260;border-radius:9px}
+    #presentation-controls legend{padding:0 5px;color:#ffe071;font-weight:700}
+    #presentation-controls label{display:inline-flex;align-items:center;gap:5px;margin:3px 7px 3px 0}
+    #presentation-status{min-height:24px;margin:5px 0;color:#d8b7f2;font-size:12px}
+    #owner-reset-status{min-height:22px;color:#bcefff;font-size:12px;margin:5px 0}
+    #party-life-controls{margin:10px 0;padding:10px;border:1px solid #9650a8;border-radius:12px;background:#1b1028}
+    #party-life-controls label{display:inline-flex;align-items:center;gap:5px;margin:3px 5px 3px 0}
+    #party-life-controls select{max-width:100%;padding:5px;background:#281435;color:#fff;border:1px solid #70408c;border-radius:6px}
+    #party-life-status{min-height:24px;color:#ffe071}
+    #local-audio-controls[hidden]{display:none!important}
+    #capture-stage,#record-label{max-width:100%;margin:3px;padding:5px;background:#281435;color:#fff;border:1px solid #70408c;border-radius:6px}
+    @media(min-width:761px){main.owner-test-layout{width:100vw;min-height:100vh;align-items:flex-start;justify-content:center;gap:14px}.owner-test-layout .broadcast{width:min(calc(100vw - 360px),calc(100vh * 9 / 16))}.owner-test-layout aside{flex:none}}
+    @media(max-width:760px){main{display:block;padding:0}.broadcast{width:min(100vw,calc(100dvh * 9 / 16));height:min(100dvh,calc(100vw * 16 / 9));margin:0 auto;aspect-ratio:9/16;border-radius:0}aside{margin:10px auto;width:calc(100vw - 20px)}#mobile-controls{position:absolute;display:flex;gap:3px;left:4px;right:4px;bottom:max(7px,env(safe-area-inset-bottom));justify-content:center;padding:5px;border:1px solid #c94bfa99;border-radius:18px;background:#190a2bd9;backdrop-filter:blur(8px)}#mobile-controls button{margin:0;padding:6px 8px;font-size:11px;white-space:nowrap}}
+  </style>
+  <link rel="stylesheet" href="./thai-mock-live-test-panel.css?mission=07l-minimal-local-audio-integration-01">
+</head>
+<body>
+  <main>
+    <section class="broadcast" aria-label="ภาพถ่ายทอดสดจำลองไนต์คลับแบบยืน มีประตูอัตโนมัติ ดีเจ และชั้นลอย">
+      <canvas id="club" width="1080" height="1920" aria-label="ภาพไนต์คลับไอโซเมตริก มีตัวละครจำลองสูงสุดหนึ่งร้อยตัวและประตูเลื่อน"></canvas>
+      <nav id="mobile-controls" aria-label="ปุ่มเหตุการณ์จำลองบนมือถือ">
+        <button id="mobile-join" class="primary">JOIN · เข้า</button><button id="mobile-exit">ออก</button><button id="mobile-bar">BAR</button><button id="mobile-gift">GIFT</button>
+      </nav>
+    </section>
+    <aside id="owner-dashboard" aria-label="Owner Studio สำหรับควบคุมและตรวจสอบ">
+      <h1 id="page-title">No Chill Club · สตูดิโอเจ้าของ · 04E</h1>
+      <p class="flow">แผงควบคุมแยกจากภาพถ่ายทอดสด · ใช้เหตุการณ์จำลองและ World Director เดิม · ตัวละครชนกันได้ แต่กำแพง วัตถุ พื้น และประตูยังมีฟิสิกส์จริง</p>
+      <section id="thai-mock-live-test-panel" hidden aria-label="แผงทดสอบเหตุการณ์ LIVE จำลองภาษาไทย"></section>
+      <section class="dashboard-group" aria-label="สถานะจำลองสด">
+        <h2>สถานะจำลองสด</h2>
+        <p id="status" role="status">กำลังโหลดฉากและ World Director…</p>
+        <p id="metrics">กำลังเก็บค่าเฟรม…</p>
+        <p id="render-visibility" role="status">จำนวนที่เห็นในกรอบกล้องจะเทียบกับจำนวนจริงของ World Director</p>
+      </section>
+      <section id="local-audio-controls" class="dashboard-group" aria-label="การทดสอบเสียงในเครื่อง" hidden>
+        <h2>Local Audio Proof</h2>
+        <p class="flow">เสียงสังเคราะห์ในเครื่องเท่านั้น · ปิดเริ่มต้น · ไม่ใช้เสียงพูด · จังหวะภาพไม่ได้ซิงก์กับเสียง</p>
+        <div class="buttons"><button id="local-audio-toggle" type="button">Enable Local Audio</button></div>
+        <p id="local-audio-status" role="status" aria-live="polite">disabled · AudioContext: none</p>
+        <div class="buttons"><button id="local-audio-record" type="button">Record 12-second audio + video</button><button id="local-audio-capture-frame" type="button">Capture 360×640 frame</button></div>
+        <p id="local-audio-capture-status" role="status" aria-live="polite">Capture ready · video-only until local audio is running</p>
+      </section>
+      <section class="dashboard-group" aria-label="ทดสอบเหตุการณ์ผู้ชมจำลอง">
+        <h2>ทดสอบผู้ชมและเหตุการณ์จำลอง</h2>
+        <div class="buttons"><button class="primary" id="join">จำลอง JOIN → เข้า</button><button id="exit">จำลอง EXIT · ออก</button><button id="bar">จำลอง BAR · สั่งบาร์</button><button id="dance">จำลอง DANCE · เต้น</button></div>
+        <div class="buttons"><button id="replay">ทดสอบเข้า → BAR</button><button id="gift-solo">ของขวัญจำลอง · คนเดียว</button><button id="gift-party">ของขวัญจำลอง · ปาร์ตี้</button><button id="gift-chaos">ของขวัญจำลอง · สนุก</button></div>
+        <h3>บันทึก Event Gateway</h3>
+        <ol id="event-feed" aria-live="polite"><li>รอเหตุการณ์จำลองในเครื่อง</li></ol>
+      </section>
+      <section id="presentation-controls" aria-label="ควบคุมไฟเวทีและกล้อง">
+        <h2>ไฟเวทีและกล้อง</h2>
+        <p class="flow">นาฬิกาจังหวะเป็นข้อมูลจำลอง ไม่มีเสียงเพลงหรือ TikTok LIVE และไม่เปลี่ยนสถานะ World Director</p>
+        <fieldset><legend>ทดสอบเปรียบเทียบอย่างรวดเร็ว</legend>
+          <p class="flow">เลือกทีละแบบ แล้วจับภาพ ก่อน / ระหว่าง / หลัง / รีเซ็ต เพื่อดูความแตกต่างจริง</p>
+          <div class="buttons"><button type="button" data-comparison-preset="off">ปิดเอฟเฟกต์</button><button type="button" data-comparison-preset="clock">จังหวะอย่างเดียว</button><button type="button" data-comparison-preset="spotlights">สปอตไลต์อย่างเดียว</button><button type="button" data-comparison-preset="neon">นีออนตามจังหวะ</button><button type="button" data-comparison-preset="camera">กล้องอย่างเดียว</button><button type="button" data-comparison-preset="all">เอฟเฟกต์ทั้งหมด</button></div>
+          <p id="owner-comparison-status" role="status" aria-live="polite">กำลังแสดง: เอฟเฟกต์ทั้งหมด</p>
+        </fieldset>
+        <fieldset><legend>ไฟและจังหวะ</legend>
+          <div class="buttons"><button id="beat-clock-toggle" type="button" aria-pressed="true">นาฬิกาจังหวะ: เปิด</button><button id="spotlights-toggle" type="button" aria-pressed="true">สปอตไลต์เคลื่อนที่: เปิด</button><button id="beat-neon-toggle" type="button" aria-pressed="true">นีออนตามจังหวะ: เปิด</button></div>
+          <label for="beat-tempo">ความเร็วจำลอง <input id="beat-tempo" type="range" min="80" max="160" step="10" value="120"><output id="beat-tempo-value">120 BPM</output></label>
+          <label for="reduced-motion"><input id="reduced-motion" type="checkbox"> ลดการเคลื่อนไหว</label>
+          <label for="low-flash"><input id="low-flash" type="checkbox" checked> ลดแสงวาบ</label>
+        </fieldset>
+        <fieldset><legend>กล้อง</legend>
+          <div class="buttons"><button type="button" data-camera-preset="wide-club" aria-pressed="true">ทั้งคลับ</button><button type="button" data-camera-preset="dj-focus" aria-pressed="false">โฟกัสดีเจ</button><button type="button" data-camera-preset="dance-floor" aria-pressed="false">โฟกัสฟลอร์เต้น</button><button type="button" data-camera-preset="balcony-focus" aria-pressed="false">โฟกัสชั้นลอย</button><button id="return-wide" type="button">กลับภาพทั้งคลับทันที</button></div>
+        </fieldset>
+        <p id="presentation-status" role="status" aria-live="polite">นาฬิกาจังหวะจำลอง · ไม่มีเสียงหรือ LIVE</p>
+        <small>ลดการเคลื่อนไหวเพื่อลดการซูมและการกวาดไฟ · ลดแสงวาบจำกัดความสว่างที่เต้นตามจังหวะ</small>
+        <div class="buttons"><button id="owner-reset" type="button">RESET · คืนค่าเริ่มต้น</button></div>
+        <p id="owner-reset-status" role="status" aria-live="polite">RESET คืนค่าไฟและกล้อง โดยไม่รีเซ็ตตัวละคร</p>
+      </section>
+      <section id="party-life-controls" aria-label="เลือกชุดและท่าทางเต้น">
+        <h2>ทดสอบชุดและท่าเต้น 04F</h2>
+        <p class="flow">ควบคุมเฉพาะภาพ ตัวละครและฟิสิกส์ยังมาจาก Director</p>
+        <fieldset><legend>เลือกตัวละคร</legend>
+          <label for="party-actor">ตัวละคร <select id="party-actor"></select></label>
+          <label for="party-look">ชุด <select id="party-look"></select></label>
+          <button id="party-apply-look" type="button">ใช้ชุด</button>
+        </fieldset>
+        <fieldset><legend>ทดสอบท่าเต้น</legend>
+          <label for="party-dance">ท่า <select id="party-dance"></select></label>
+          <button id="party-play-dance" type="button">เล่นท่าที่เลือก</button>
+          <button id="party-stop-dance" type="button">หยุดทดสอบ</button>
+          <button id="party-record-showcase" class="primary" type="button">บันทึกตัวอย่าง 12 ชุด / 24 ท่า</button>
+        </fieldset>
+        <div class="buttons"><button id="party-capture-looks" type="button">จับภาพตารางชุด</button><button id="party-capture-silhouettes" type="button" hidden>จับภาพเงาตัวละคร</button><button id="party-capture-portraits" type="button" hidden>จับภาพรูปโปรไฟล์</button><button id="party-capture-walk" type="button" hidden>จับภาพ 8 จังหวะเดิน</button><button id="party-capture-dances" type="button">จับภาพตารางท่าเต้น</button></div>
+        <p id="party-life-status" role="status" aria-live="polite">กำลังโหลดชุดและท่าเต้น…</p>
+      </section>
+      <section class="dashboard-group" aria-label="เครื่องมือทดสอบและวินิจฉัย">
+        <h2>วินิจฉัยและเก็บหลักฐาน</h2>
+        <div class="buttons"><button id="pause">พักจำลอง</button><button id="resume">เล่นต่อ</button><button id="stop">หยุด</button></div>
+        <div class="buttons"><label for="capture-stage">ช่วงทดสอบ</label><select id="capture-stage"><option value="before">ก่อน</option><option value="during">ระหว่าง</option><option value="after">หลัง</option><option value="reset">รีเซ็ต</option></select><button id="capture-360">จับภาพ 360×640</button><button id="capture-1080">จับภาพ 1080×1920</button><button id="capture-dj-focus">จับภาพดีเจใกล้</button><button id="capture-balcony-focus">จับภาพชั้นลอยใกล้</button></div>
+        <div class="buttons"><label for="record-label">ชนิดบันทึก</label><select id="record-label"><option value="profile-b-repeat">ทดสอบเดิม</option><option value="05-static-balcony-and-stability-baseline-01">05 · static balcony baseline</option><option value="lighting-camera-vertical-slice">ทดสอบไฟ/กล้อง</option><option value="party-life-showcase">ตัวอย่างชุด/ท่าเต้น</option><option value="customer-character-redesign">ลูกค้าใหม่ 12 แบบ</option><option value="customer-runtime-quality-03">04F Runtime Quality 03</option><option value="owner-defect-recovery">ตรวจภาพและการมองเห็น</option><option value="balcony-stationary-visual-fix-04">04F Balcony Stationary Visual Fix 04</option><option value="balcony-architecture-and-placement-05">04F Balcony Architecture and Placement 05</option><option value="balcony-art-integrated-debug-off">06 · Art ON / debug OFF</option><option value="balcony-art-integrated-debug-on">06 · Art ON / debug ON</option><option value="balcony-art-baseline-debug-off">06 · 05 baseline / debug OFF</option><option value="balcony-art-baseline-debug-on">06 · 05 baseline / debug ON</option><option value="balcony-real-deck-proof-07">07 · East Lower real deck</option><option value="semantic-layer-and-dj-proof-08">08 · East Lower + DJ layers</option><option value="east-lower-authored-art-proof-09">09 · East Lower authored art</option></select><button id="record">บันทึกการเล่น 60 วินาที</button></div>
+        <div class="buttons"><button id="measure-uncaptured">วัดเฟรม 30 วินาที</button><button id="npc-door-cycle">ทดสอบ NPC ผ่านประตู</button><button id="door-proof" hidden>ตรวจประตูหนีบ</button></div>
+        <div class="buttons"><button id="capture-doorway">จับภาพทางเข้า/ยาม</button><button id="capture-left-wall">จับภาพผนังซ้าย</button><button id="capture-right-wall">จับภาพผนังขวา</button><button id="capture-contact">จับภาพลำดับการเคลื่อนไหว</button><button id="capture-trace">บันทึก trace และค่าเฟรม</button></div>
+        <fieldset id="balcony-art-controls" hidden><legend>Balcony art integration · visual A/B</legend><label for="balcony-art-integrated-toggle"><input id="balcony-art-integrated-toggle" type="checkbox"> Use integrated source artwork for all four bays</label><small>Unchecked renders the 05 overlay baseline. This changes only balcony presentation art and is used to compare rendering cost.</small></fieldset>
+        <fieldset id="balcony-real-deck-controls" hidden><legend>04F-07 · East Lower single-bay proof</legend><label for="east-lower-prototype-toggle"><input id="east-lower-prototype-toggle" type="checkbox"> Show editable East Lower deck and integrated rail</label><small>Changes only East Lower presentation. The approved facade, other three bays, eight fixed balcony actors, and Director state are preserved.</small></fieldset>
+        <fieldset id="semantic-proof-controls" hidden><legend>04F-08 · semantic layers and DJ pose proof</legend><label for="semantic-composition-toggle"><input id="semantic-composition-toggle" type="checkbox"> Use editable East Lower + DJ composition</label><p>Toggle to compare the 04F-07 presentation and this prototype in the same paused World Director scene. Balcony guests stay fixed; the DJ animator changes poses only and does not move the actor.</p><small>Prototype order: wall/windows → deck/fascia → fixed guests → single rail/trim. DJ: stage floor → mixer → fixed performer → console front.</small></fieldset>
+        <fieldset id="east-lower-authored-controls" hidden><legend>04F-09 · authored East Lower bay</legend><label for="east-lower-authored-toggle"><input id="east-lower-authored-toggle" type="checkbox"> Use authored wall, usable deck, fascia and single rail</label><p>Switches only East Lower presentation. The same Director actors, world anchors and scene camera are retained.</p><div class="buttons"><button id="capture-east-lower-authored-pair" type="button">Capture same-camera before / after</button></div><small>Source cutout → rear wall/windows → deck/fascia → fixed guests → one foreground rail. No DJ, other bay, crowd or simulation changes.</small></fieldset>
+        <fieldset id="balcony-debug-controls" hidden><legend>Owner debug · balcony geometry</legend><label for="balcony-debug-toggle"><input id="balcony-debug-toggle" type="checkbox"> Show deck, usable zone, anchors, elevation and rail guides</label><div class="buttons"><button id="capture-balcony-debug-off" type="button">Capture debug OFF · 360 / 1080</button><button id="capture-balcony-debug-on" type="button">Capture debug ON · 360 / 1080</button></div><small>Debug geometry is off by default and only available in a balcony visual preview.</small></fieldset>
+        <fieldset id="portrait-debug" hidden><legend>Owner debug mode · portrait attachment</legend><label for="portrait-attachment-guides"><input id="portrait-attachment-guides" type="checkbox"> Show head and neck attachment guides in preview</label><small>Disabled by default; guides are absent from normal audience rendering.</small></fieldset>
+        <p id="evidence-status" role="status">หลักฐานจะบันทึกในโฟลเดอร์ evidence ของ preview นี้</p>
+        <small>จำนวนตัวละครเป็นของ World Director เดียว · ตัวละครเดินทะลุกันได้ แต่กำแพง วัตถุ พื้น และประตูยังทึบ</small>
+      </section>
+    </aside>
+  </main>
+  <script>
+    window.addEventListener('error',event=>{const node=document.querySelector('#status');if(node)node.textContent=`Preview boot error: ${event.message||'unknown error'} · ${event.filename||''}:${event.lineno||0}`;});
+    window.addEventListener('unhandledrejection',event=>{const node=document.querySelector('#status');if(node)node.textContent=`Preview boot rejection: ${String(event.reason?.message||event.reason||'unknown rejection')}`;});
+  </script>
+  <script type="module" src="./scene.mjs?v=04f-balcony-real-deck-proof-07-r4&proof=04f-semantic-layer-and-dj-proof-08-r2&mission=05-static-balcony-stability-baseline-r1&source=07m-gift-lifecycle-reconciliation-01-r1"></script>
+</body>
+</html>

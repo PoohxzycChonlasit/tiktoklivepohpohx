@@ -1,0 +1,130 @@
+{
+  "mission": "04F-16-PRODUCTION-BALCONY-ART-GATE",
+  "assetId": "E3-CANDIDATE-01",
+  "target": "East Lower balcony, E3",
+  "productionStatus": "NOT FEASIBLE WITH CURRENT ART TOOLS",
+  "visualDecision": "REVISE",
+  "ownerApproval": "PENDING",
+  "tool": "Built-in image_gen.imagegen; no packages installed; no paid external service",
+  "approvedMaster": {
+    "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+    "width": 941,
+    "height": 1672,
+    "sha256": "a27e4a765da97f78a65866d6d59aee4e6c064b9327a3034ebc1e7285e4e7c608"
+  },
+  "geometryBaseline": {
+    "path": "design/04f-15-architecture-geometry-map/geometry-map.json",
+    "role": "provisional visual map only; not runtime authority"
+  },
+  "layerInventory": [
+    {
+      "id": "rear-wall",
+      "status": "draft only",
+      "file": "assets/candidate-01/01-rear-wall-draft.png",
+      "issue": "repeating blank wall-panel rhythm does not match the original window/façade cadence"
+    },
+    {
+      "id": "windows-illumination",
+      "status": "failed after one targeted revision",
+      "file": "assets/candidate-01/02-windows-light-revision-01.png",
+      "issue": "seven panes with broad glow remain; positions/count do not align with the rear wall/composite"
+    },
+    {
+      "id": "standing-deck",
+      "status": "not generated",
+      "file": null,
+      "reason": "stopped after independent window layer failed"
+    },
+    {
+      "id": "structural-fascia",
+      "status": "not generated",
+      "file": null,
+      "reason": "stopped after independent window layer failed"
+    },
+    {
+      "id": "ornamental-foreground-railing",
+      "status": "only exists fused in composite",
+      "file": null,
+      "reason": "no independent aligned rail layer produced"
+    },
+    {
+      "id": "foreground-architectural-occlusion",
+      "status": "not generated",
+      "file": null,
+      "reason": "stopped after independent window layer failed"
+    }
+  ],
+  "alphaChecks": [
+    {
+      "file": "evidence/e3-architectural-candidate-composite-01.png",
+      "dimensions": "1774x887",
+      "transparentPixels": 861059,
+      "partialAlphaPixels": 711862,
+      "opaquePixels": 617,
+      "assessment": "transparent exterior; composite still fused"
+    },
+    {
+      "file": "assets/candidate-01/01-rear-wall-draft.png",
+      "dimensions": "1774x887",
+      "transparentPixels": 1096662,
+      "partialAlphaPixels": 475831,
+      "opaquePixels": 1045,
+      "assessment": "wall silhouette has alpha, but this does not certify alignment or layered quality"
+    },
+    {
+      "file": "assets/candidate-01/02-windows-light-revision-01.png",
+      "dimensions": "1774x887",
+      "transparentPixels": 1290949,
+      "partialAlphaPixels": 282556,
+      "opaquePixels": 33,
+      "assessment": "broad halo remains; alpha presence is not clean component separation"
+    }
+  ],
+  "gates": {
+    "approvedArtReference": "PASS",
+    "singleConceptComposite": "PASS, concept only",
+    "sixEditableAlignedLayers": "FAIL",
+    "actor8Actor12DeckProof": "NOT ASSESSED",
+    "fullClub1080": "NOT PRODUCED",
+    "fullClub360": "NOT PRODUCED",
+    "reasonForStop": "Independent windows layer remains misaligned after the one allowed targeted revision; further generation would exceed the bounded candidate gate."
+  },
+  "files": [
+    {
+      "path": "inputs/e3-approved-master-crop-3x.png",
+      "role": "Source crop from approved master; direct crop only",
+      "sha256": "cb2a0db4063fb1404ab58a5bed683af25080b5ff2ee3e7853420e9340f9560c1",
+      "bytes": 155340
+    },
+    {
+      "path": "evidence/e3-architectural-candidate-composite-01.png",
+      "role": "Candidate 01 full composite; concept only; not a runtime asset",
+      "sha256": "05e6821469ce5aaf3af2f34229b155c0f29b4047292599c8b3718f768cca36c0",
+      "bytes": 1583579
+    },
+    {
+      "path": "assets/candidate-01/01-rear-wall-draft.png",
+      "role": "Partial layer draft; independent wall source attempt; not production-ready",
+      "sha256": "4c6415b7c822cac771835cb62bfd87de3288a8f2efbd2d6487b9459a6d061b88",
+      "bytes": 953883
+    },
+    {
+      "path": "assets/candidate-01/02-windows-light-revision-01.png",
+      "role": "Single targeted revision; rejected due halo and alignment mismatch",
+      "sha256": "c16600d5d9a2ad315d18e38a7fbfb9b6e6a5052513db02e1810b5b5a8fdc55de",
+      "bytes": 577695
+    },
+    {
+      "path": "evidence/iterations/02-windows-light-initial-rejected.png",
+      "role": "Initial windows layer; retained as iteration evidence only",
+      "sha256": "110db41b39db40e22d927d48eaca5ff3db22b384b04ee54618119716b2420701",
+      "bytes": 868348
+    },
+    {
+      "path": "evidence/e3-candidate-01-review-board.png",
+      "role": "Visual review board; original crop, candidate and partial layers",
+      "sha256": "e598994681df1c1161f554a252d4ce5cf5ff303cf28176c06b110bc3c6975cf3",
+      "bytes": 2006730
+    }
+  ]
+}

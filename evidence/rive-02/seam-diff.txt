@@ -1,0 +1,7 @@
+Sampled every second pixel, 198000 samples, 720x1100.
+A sample counts as changed when the sum of absolute RGB differences is greater than 24.
+
+neutral vs seam-4s (frame 0 vs frame 240, same variant): changed=0 meanAbs=0.001
+neutral vs pre-seam (frame 239): changed=2033 meanAbs=1.380
+neutral vs extreme (frame 60): changed=26622 meanAbs=33.047
+neutral vs variant-b (frame 241): changed=31839 meanAbs=64.358

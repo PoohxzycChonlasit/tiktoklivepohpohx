@@ -1,0 +1,132 @@
+{
+  "test": "independent browser processes + loopback recovery",
+  "port": 4175,
+  "steps": [
+    {
+      "name": "single-overlay audio route",
+      "route": "overlay",
+      "targetId": "23e0c2e5-d8e0-4eff-98cf-eb857c095817",
+      "consoleProgramLocal": false,
+      "overlayProgramLocal": true,
+      "overlayMusic": true
+    },
+    {
+      "name": "mock Gift + DJ speech",
+      "giftCount": 1,
+      "overlaySpeechCalls": 1,
+      "consoleSpeechCalls": 1
+    },
+    {
+      "name": "second overlay joins",
+      "route": "console",
+      "targetId": null,
+      "outputCountMaximum": 1,
+      "overlapSamples": 0,
+      "samples": 23,
+      "consoleMusic": true,
+      "overlayAMusic": false,
+      "overlayBMusic": false,
+      "speechCalls": {
+        "console": 1,
+        "overlayA": 1,
+        "overlayB": 0
+      }
+    },
+    {
+      "name": "overlay refresh recovery",
+      "giftCount": 1,
+      "unchanged": true
+    },
+    {
+      "name": "loopback reconnect recovery",
+      "ownerState": "paused",
+      "overlayA": "paused",
+      "overlayB": "paused",
+      "giftCounts": [
+        1,
+        1
+      ],
+      "noDuplicate": true
+    },
+    {
+      "name": "100-event burst",
+      "received": 101,
+      "accepted": 92,
+      "processed": 2,
+      "queue": "80 / 80",
+      "rejectAndDisplace": "10 / 10",
+      "queueBounded": true
+    },
+    {
+      "name": "Stop",
+      "ownerAudioEnabled": false,
+      "cancelledGifts": 50,
+      "overlayA": "stopped",
+      "overlayB": "stopped",
+      "stopDisabled": true,
+      "stopLog": true
+    }
+  ],
+  "processIds": {
+    "server": 24560,
+    "owner": 23132,
+    "overlayA": 3268,
+    "overlayB": 21568,
+    "serverAfterRestart": 27112
+  },
+  "screenshots": [
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/final-overlay-1080x1920.png",
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/final-owner-console.png",
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/final-owner-console-burst.png",
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/final-overlay-stopped-1080x1920.png"
+  ],
+  "layout": {
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "fontSize": "16px"
+    },
+    "hud": {
+      "x": 45,
+      "y": 92,
+      "width": 990,
+      "height": 279,
+      "fontSize": "16px"
+    },
+    "subtitle": {
+      "x": 174,
+      "y": 1705,
+      "width": 839,
+      "height": 53,
+      "fontSize": "37.5px"
+    },
+    "topHint": {
+      "x": 814,
+      "y": 40,
+      "width": 221,
+      "height": 37,
+      "fontSize": "27.5px"
+    },
+    "instruction": {
+      "x": 40,
+      "y": 1793,
+      "width": 1000,
+      "height": 30,
+      "fontSize": "22.5px"
+    },
+    "fontSizes": {
+      "stamp": "35px",
+      "title": "27.5px",
+      "labels": "17.5px",
+      "subtitle": "37.5px"
+    },
+    "ownerControls": 0,
+    "roster": "20"
+  }
+}

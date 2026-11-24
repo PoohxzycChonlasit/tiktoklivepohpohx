@@ -1,0 +1,10 @@
+{
+  "mission": "ISO-ASSET-FOUNDATION-02",
+  "status": "awaiting owner visual review",
+  "approved": false,
+  "seat": { "gx": 1.25, "gy": 0.33, "state": "SITTING", "time": 6.13 },
+  "sharedRequests": { "chair.png": 1, "floorFiles": 2 },
+  "paint": { "n": 173, "p50ms": 0.5, "p95ms": 1.5, "note": "blit time, not frame rate" },
+  "tests": "49 passed",
+  "playback": "evidence/iso-asset-foundation-02/playback.webm"
+}

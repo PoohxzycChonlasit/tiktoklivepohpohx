@@ -1,0 +1,195 @@
+{
+  "started": {
+    "state": "running",
+    "dancers": 20,
+    "waiting": 0,
+    "roster": 20,
+    "zones": {
+      "dj": 2,
+      "vip": 4,
+      "bar": 4,
+      "couch": 5,
+      "front": 5
+    },
+    "bpm": 120
+  },
+  "running": {
+    "state": "running",
+    "dancers": 20,
+    "waiting": 0,
+    "roster": 20,
+    "zones": {
+      "dj": 2,
+      "vip": 4,
+      "bar": 4,
+      "couch": 5,
+      "front": 5
+    },
+    "bpm": 120,
+    "mode": "CLUB: GROOVING"
+  },
+  "joined": {
+    "current": "join",
+    "who": "คุณพลอย",
+    "zone": "front",
+    "dancers": 20,
+    "demo": true
+  },
+  "commented": {
+    "current": "chat",
+    "who": "คุณพลอย",
+    "ticker": "คุณพลอย บอกว่า เพลงเพราะมาก"
+  },
+  "gifted": {
+    "who": "คุณพลอย",
+    "label": "GIFT FOCUS",
+    "dancers": 20,
+    "mode": "GIFT FOCUS"
+  },
+  "returned": {
+    "current": "bounce",
+    "mode": "AUTOPILOT: WORLD EVENT",
+    "focus": "✦ ศึกคนเต้นมั่ว ✦",
+    "dancers": 20,
+    "still": true,
+    "roster": 20
+  },
+  "paused": "paused",
+  "resumed": "running",
+  "samples": [
+    {
+      "name": "A",
+      "t": 0,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "A",
+      "t": 10,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "A",
+      "t": 21,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "A",
+      "t": 33,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "A",
+      "t": 42,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "A",
+      "t": 50,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "A",
+      "t": 57,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 0,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 6,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 12,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 24,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 36,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 48,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    },
+    {
+      "name": "B",
+      "t": 57,
+      "w": 576,
+      "h": 1024,
+      "d": 63
+    }
+  ],
+  "webmLength": 299625,
+  "audio": "running",
+  "bpm": 120,
+  "dancers": 20,
+  "memory": {
+    "used": 7525683,
+    "total": 14086879
+  },
+  "frameDt": {
+    "p50": 50,
+    "p95": 66.6,
+    "n": 16,
+    "samples": [
+      66.60000000000036,
+      50,
+      50,
+      50,
+      50,
+      49.900000000001455,
+      50.100000000000364,
+      50,
+      50,
+      50,
+      33.399999999999636,
+      33.400000000001455,
+      50,
+      50,
+      50,
+      33.29999999999927
+    ]
+  },
+  "paintMs": {
+    "p50": 3.7,
+    "p95": 7.4,
+    "n": 360
+  }
+}

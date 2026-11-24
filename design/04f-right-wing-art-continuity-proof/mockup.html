@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>04F Right Wing Art Continuity — Static Design Board</title>
+  <style>
+    :root{color-scheme:dark;font:15px/1.5 system-ui,Segoe UI,sans-serif;background:#0d0715;color:#f6edff}
+    *{box-sizing:border-box}body{margin:0 auto;padding:20px;max-width:1480px}h1,h2,p{margin:0 0 10px}h1{font-size:24px}h2{font-size:17px;color:#ffdb7b}
+    .notice{padding:12px 15px;border:1px solid #cb46ed;border-radius:10px;background:#21102c;margin:12px 0}.notice strong{color:#ffe581}
+    .meta,.small{color:#cebddb;font-size:13px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button{border:1px solid #8b43a5;background:#301447;color:#fff;border-radius:8px;padding:8px 11px;font:inherit;cursor:pointer}button:hover{background:#542169}
+    .status{min-height:24px;color:#9ef2fc;font:13px ui-monospace,Consolas,monospace}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{min-width:0;padding:12px;background:#170e21;border:1px solid #503765;border-radius:11px;overflow:hidden}.viewport{display:flex;justify-content:center;max-height:700px;overflow:auto;background:#08050c;border-radius:8px}.full{width:min(100%,420px);height:auto;object-fit:contain;align-self:flex-start}.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}.wide{grid-column:1/-1}.detail{display:block;width:min(100%,420px);height:auto;object-fit:contain;margin:auto}.crop{width:min(100%,800px);height:auto;display:block;margin:auto}.facts{margin-top:14px;padding:12px;background:#120b1b;border:1px solid #44295a;border-radius:9px;white-space:pre-wrap;font:12px/1.55 ui-monospace,Consolas,monospace;color:#e8d8f2}canvas{display:block}
+    @media(max-width:760px){body{padding:12px}.pair,.details{grid-template-columns:1fr}.wide{grid-column:auto}.viewport{max-height:620px}.full{width:min(100%,360px)}}
+  </style>
+</head>
+<body>
+  <h1>No Chill Club · East Wing Continuity</h1>
+  <p class="meta">04F-RIGHT-WING-ART-CONTINUITY-PROOF · static design review · source plane 941×1670</p>
+  <div class="notice"><strong>DESIGN PROPOSAL ONLY.</strong> This page recomposes a raster architecture concept with existing customer sprites. It does not edit the recovered runtime preview, WorldDirector, physics, anchors, events, or scene manifest.</div>
+  <div class="controls">
+    <button data-capture="ncc-04f-right-wing-proposed-1080x1920.png">Save 1080×1920 proposal</button>
+    <button data-capture="ncc-04f-right-wing-proposed-360x640.png">Save 360×640 proposal</button>
+    <button data-capture="ncc-04f-right-wing-source-scale-941x1670.png">Save source-scale proposal</button>
+    <button data-capture="ncc-04f-right-wing-same-view-full-comparison-2160x1920.png">Save full comparison</button>
+    <button data-capture="ncc-04f-right-wing-whole-wing-closeup.png">Save whole-wing close-up</button>
+    <button data-capture="ncc-04f-right-wing-same-view-wing-comparison.png">Save wing comparison</button>
+    <button data-capture="ncc-04f-right-wing-actor8-clearance-comparison.png">Save actor 8 clearance comparison</button>
+    <button data-capture="ncc-04f-right-wing-anchor-alternative-360x640.png">Save anchor alternative</button>
+    <button data-capture="ncc-04f-right-wing-actor-clearance-debug.png">Save clearance diagnostics</button>
+  </div>
+  <div id="status" class="status">Loading local scene, original architecture alpha, actor sprites, and projection…</div>
+  <section class="pair">
+    <article class="card"><h2>Current right wing</h2><p class="small">Preserved default-facade view; no design overlay</p><div class="viewport"><canvas id="before" class="full" width="1080" height="1920"></canvas></div></article>
+    <article class="card"><h2>Continuous upper/lower proposal</h2><p class="small">Two connected balcony levels; existing East Lower actor sprites 8 and 12 are redrawn at their current anchors</p><div class="viewport"><canvas id="proposed" class="full" width="1080" height="1920"></canvas></div></article>
+  </section>
+  <section class="details">
+    <article class="card"><h2>Mobile scale · 360×640</h2><div class="viewport"><canvas id="mobile" class="detail" width="360" height="640"></canvas></div></article>
+    <article class="card"><h2>Source scale · 941×1670</h2><div class="viewport"><canvas id="source-scale" class="detail" width="941" height="1670"></canvas></div></article>
+    <article class="card wide"><h2>Whole east wing close-up</h2><p class="small">Roof connection, East Upper, East Lower, right edge and front plant are shown together.</p><div class="viewport"><canvas id="wing-close" class="crop" width="813" height="1920"></canvas></div></article>
+    <article class="card wide"><h2>Actor 8 placement alternative</h2><p class="small">Left: current Director anchor (25,19). Right: design-only alternative (24.5,20). Actor 12 is unchanged. No anchor is changed in runtime.</p><div class="viewport"><canvas id="anchor-compare" class="crop" width="1626" height="930"></canvas></div></article>
+  </section>
+  <pre id="facts" class="facts">Geometry and pixel clearances will appear here after assets load.</pre>
+  <script type="module" src="./right-wing-design.mjs"></script>
+</body>
+</html>

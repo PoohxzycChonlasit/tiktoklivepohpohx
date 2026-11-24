@@ -1,0 +1,11 @@
+{
+  "mission": "ISO-ART-PIPELINE-RESET-01",
+  "reference": "C:\\Users\\POOHXYZ\\Downloads\\visual_comparison.png",
+  "rejected": "evidence/iso-art-fidelity-02/corner-sit.png",
+  "methodA": "design/iso-pipeline/method-a",
+  "methodB": "design/iso-pipeline/method-b",
+  "board": "evidence/iso-art-pipeline-reset-01/ab-comparison.png",
+  "recommendation": "A",
+  "blocked": false,
+  "note": "Method B textures do not read at sprite size and the meshes stay simple. Method A is closer and still simpler than the reference."
+}

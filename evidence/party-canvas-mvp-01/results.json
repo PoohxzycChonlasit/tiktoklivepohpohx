@@ -1,0 +1,222 @@
+{
+  "club": {
+    "state": "running",
+    "dancers": 5,
+    "count": "5",
+    "roster": 20,
+    "current": null,
+    "who": null,
+    "mode": "CLUB: GROOVING",
+    "focus": "✦ THE FLOOR IS YOURS ✦",
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "audio": "running",
+    "bpm": 120,
+    "programLocal": true,
+    "party": [
+      {
+        "id": 2,
+        "x": 540,
+        "y": 1104,
+        "armL": -0.42,
+        "armR": 0.8597831840126058,
+        "legL": -0.23901260000685098,
+        "legR": 0.23901260000685098,
+        "weight": -6.692352800191827
+      },
+      {
+        "id": 1,
+        "x": 214,
+        "y": 1168,
+        "armL": -1.0993132438079136,
+        "armR": 0.42,
+        "legL": 0.36919198033038786,
+        "legR": -0.36919198033038786,
+        "weight": 10.33737544925086
+      },
+      {
+        "id": 3,
+        "x": 866,
+        "y": 1168,
+        "armL": -1.3124497824034103,
+        "armR": 0.42,
+        "legL": 0.48502705565402726,
+        "legR": -0.48502705565402726,
+        "weight": 13.580757558312763
+      },
+      {
+        "id": 4,
+        "x": 348,
+        "y": 1456,
+        "armL": -0.42,
+        "armR": 1.3365266064445986,
+        "legL": -0.49811228611119485,
+        "legR": 0.49811228611119485,
+        "weight": -13.947144011113455
+      },
+      {
+        "id": 0,
+        "x": 742,
+        "y": 1492,
+        "armL": -0.42,
+        "armR": 1.2645341529226,
+        "legL": -0.4589859526753261,
+        "legR": 0.4589859526753261,
+        "weight": -12.851606674909132
+      }
+    ],
+    "demoHidden": true,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "posedArms": [
+    -0.42,
+    -0.9598015343241588,
+    -0.42,
+    -0.44407761936667245,
+    -0.42
+  ],
+  "movedArms": [
+    -0.42,
+    -0.7619257817253029,
+    -1.3208234243404593,
+    -0.42,
+    -0.42
+  ],
+  "armDelta": [
+    0,
+    0.19787575259885593,
+    0.9008234243404594,
+    0.024077619366672465,
+    0
+  ],
+  "distinctPoses": true,
+  "joined": {
+    "state": "running",
+    "dancers": 5,
+    "count": "5",
+    "roster": 20,
+    "current": "join",
+    "who": "คุณพลอย",
+    "mode": "AUTOPILOT: WELCOME",
+    "focus": "✦ THE FLOOR IS YOURS ✦",
+    "camera": {
+      "scale": 1.0550687230833604,
+      "x": 540,
+      "y": 995.7339208809602
+    },
+    "audio": "running",
+    "bpm": 120,
+    "programLocal": true,
+    "party": [
+      {
+        "id": 2,
+        "x": 540,
+        "y": 1104,
+        "armL": -1.2908163838600784,
+        "armR": 0.42,
+        "legL": 0.4732697738369991,
+        "legR": -0.4732697738369991,
+        "weight": 13.251553667435974
+      },
+      {
+        "id": 1,
+        "x": 214,
+        "y": 1168,
+        "armL": -0.42,
+        "armR": 1.3399933447175818,
+        "legL": -0.4999963829986857,
+        "legR": 0.4999963829986857,
+        "weight": -13.9998987239632
+      },
+      {
+        "id": 3,
+        "x": 866,
+        "y": 1168,
+        "armL": -0.42,
+        "armR": 0.925354494646109,
+        "legL": -0.27464918187288534,
+        "legR": 0.27464918187288534,
+        "weight": -7.6901770924407895
+      },
+      {
+        "id": 4,
+        "x": 348,
+        "y": 1456,
+        "armL": -1.1484783445735738,
+        "armR": 0.42,
+        "legL": 0.39591214378998574,
+        "legR": -0.39591214378998574,
+        "weight": 11.0855400261196
+      },
+      {
+        "id": 0,
+        "x": 742,
+        "y": 1492,
+        "armL": -1.2885334864037505,
+        "armR": 0.42,
+        "legL": 0.47202906869769046,
+        "legR": -0.47202906869769046,
+        "weight": 13.216813923535334
+      }
+    ],
+    "demoHidden": false,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "gift": {
+    "mode": "GIFT FOCUS",
+    "scale": 1.6551567794672473,
+    "dancers": 5,
+    "count": "5",
+    "demoHidden": false,
+    "who": "คุณพลอย"
+  },
+  "returned": {
+    "mode": "CLUB: GROOVING",
+    "scale": 1.000000000000003,
+    "focus": "✦ THE FLOOR IS YOURS ✦",
+    "dancers": 5,
+    "count": "5"
+  },
+  "transport": {
+    "beforePause": 20.702999999988076,
+    "paused": "paused",
+    "pausedLater": 20.7515,
+    "pauseHeld": true,
+    "resumed": "running",
+    "resumedLater": 21.08849999997615,
+    "resumeAdvanced": true,
+    "stopped": "stopped"
+  },
+  "pacing": {
+    "frames": 79,
+    "frameDtP50": 33.3,
+    "frameDtP95": 49.9,
+    "paintP50": 0.5,
+    "paintP95": 1
+  },
+  "webmBytes": 3436909,
+  "webmReported": 3436909,
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "floorPixel": [
+    103,
+    38,
+    168
+  ],
+  "audio": {
+    "state": "running",
+    "bpm": 120,
+    "programLocal": true
+  }
+}

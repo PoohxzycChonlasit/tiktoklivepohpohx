@@ -1,0 +1,121 @@
+{
+  "mission": "04F-14-EAST-LOWER-LAYERED-ART",
+  "designOnly": true,
+  "runtimeIntegrated": false,
+  "visualAssessment": "REVISE",
+  "approvedReference": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+  "approvedReferenceSha256": "A27E4A765DA97F78A65866D6D59AEE4E6C064B9327A3034EBC1E7285E4E7C608",
+  "coordinateFrame": {
+    "width": 941,
+    "height": 1672,
+    "crop": {
+      "x": 650,
+      "y": 330,
+      "width": 291,
+      "height": 220,
+      "scale": 3
+    }
+  },
+  "editability": "Six independently compositable RGBA raster layers and per-layer prompts; not vector/path source art.",
+  "renderOrder": [
+    "rear-wall",
+    "windows-illumination",
+    "standing-deck",
+    "ornamental-front-rail",
+    "structural-fascia",
+    "foreground-occlusion-trim"
+  ],
+  "layers": [
+    {
+      "alignedBounds": "650,332-940,443",
+      "sourceSize": "1448x1086",
+      "name": "Rear wall",
+      "id": "rear-wall",
+      "transparentOrigin": true,
+      "stackOrder": 6,
+      "source": "assets/generated/01-rear-wall.png",
+      "sha": "4521A662A3E49943CD355A292C9B78709ABC5B73243F249BC9091CD8276811D6",
+      "export": "evidence/layer-01-rear-wall-941x1672.png"
+    },
+    {
+      "alignedBounds": "678,338-929,425",
+      "sourceSize": "1448x1086",
+      "name": "Windows and illumination",
+      "id": "windows-illumination",
+      "transparentOrigin": true,
+      "stackOrder": 5,
+      "source": "assets/generated/02-windows-illumination.png",
+      "sha": "78575057E7583372CE53BEC3CBF5191BE09A09E54F06FC9DDE367C8127B2321B",
+      "export": "evidence/layer-02-windows-illumination-941x1672.png"
+    },
+    {
+      "alignedBounds": "690,394-940,498",
+      "sourceSize": "1448x1086",
+      "name": "Standing deck",
+      "id": "standing-deck",
+      "transparentOrigin": true,
+      "stackOrder": 4,
+      "source": "assets/generated/03-standing-deck.png",
+      "sha": "26C000064B2BA37DF001F3837D50803FE54A5C9C941D5807CF73AB3B527B859C",
+      "export": "evidence/layer-03-standing-deck-941x1672.png"
+    },
+    {
+      "alignedBounds": "690,443-940,509",
+      "sourceSize": "1448x1086",
+      "name": "Structural fascia",
+      "id": "structural-fascia",
+      "transparentOrigin": true,
+      "stackOrder": 2,
+      "source": "assets/generated/04-structural-fascia.png",
+      "sha": "244BE02B39495FDEA5DAADF9888176E899A40892452DC093BD5B414EF801051A",
+      "export": "evidence/layer-04-structural-fascia-941x1672.png"
+    },
+    {
+      "alignedBounds": "690,420-940,490",
+      "sourceSize": "1448x1086",
+      "name": "Ornamental foreground railing",
+      "id": "ornamental-front-rail",
+      "transparentOrigin": true,
+      "stackOrder": 3,
+      "source": "assets/generated/05-ornamental-front-rail.png",
+      "sha": "E07D1919A025F0044CC12205E91F80E026A2D4CE759E05CC17948FE222EF9642",
+      "export": "evidence/layer-05-ornamental-front-rail-941x1672.png"
+    },
+    {
+      "alignedBounds": "690,455-940,514",
+      "sourceSize": "1448x1086",
+      "name": "Foreground architectural occlusion",
+      "id": "foreground-occlusion-trim",
+      "transparentOrigin": true,
+      "stackOrder": 1,
+      "source": "assets/generated/06-foreground-occlusion-trim.png",
+      "sha": "38728F5EA848F81EB307DBB9B7FECA60EA98B783B17065351F746D9C7B5DEE42",
+      "export": "evidence/layer-06-foreground-occlusion-trim-941x1672.png"
+    }
+  ],
+  "composite": "exports/assembled-east-lower-architecture-transparent-941x1672.png",
+  "compositionLimitations": [
+    "Generated wall, window rhythm and railing materially differ from the approved master.",
+    "The layer-only assembly has visible gaps and disconnected wall/deck/rail planes; it is not a finished continuous balcony module.",
+    "In-context compositions retain people baked into the approved master; the no-added-actors board view is not an empty club background.",
+    "Existing actor anchors and scale are illustrative only and are not validated against this new art."
+  ],
+  "actorInputs": [
+    {
+      "name": "Lumi Starfall",
+      "actorId": 8,
+      "anchor": "current (25,19) plus design-only alternative (24.5,20)",
+      "body": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "portrait": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "runtimeChanged": false
+    },
+    {
+      "name": "Juno Slate",
+      "actorId": 12,
+      "anchor": "current (25,22)",
+      "body": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "portrait": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "runtimeChanged": false
+    }
+  ]
+}

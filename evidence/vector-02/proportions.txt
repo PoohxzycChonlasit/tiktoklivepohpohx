@@ -1,0 +1,18 @@
+Widths are fractions of each figure's full height, including the shadow.
+y15 is the upper head. y30 is the cheek. y45 is the sleeve. y62 is the shirt. y78 is the hem and feet. y90 is the feet or shadow.
+reference box 7,14 439x511
+  width/height 0.859
+  y15 width/height 0.503 parts 3
+  y30 width/height 0.577 parts 2
+  y45 width/height 0.726 parts 1
+  y62 width/height 0.855 parts 5
+  y78 width/height 0.618 parts 1
+  y90 width/height 0.524 parts 5
+vector box 7,16 437x520
+  width/height 0.840
+  y15 width/height 0.500 parts 1
+  y30 width/height 0.615 parts 1
+  y45 width/height 0.683 parts 114
+  y62 width/height 0.838 parts 1
+  y78 width/height 0.515 parts 1
+  y90 width/height 0.512 parts 2

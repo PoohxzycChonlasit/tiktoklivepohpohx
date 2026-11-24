@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="265" height="150" viewBox="676 374 265 150">
+  <defs>
+    <linearGradient id="deck-material" x1="0" y1="0" x2=".88" y2="1">
+      <stop offset="0" stop-color="#773b91"/>
+      <stop offset=".46" stop-color="#5a267d"/>
+      <stop offset="1" stop-color="#32164f"/>
+    </linearGradient>
+    <linearGradient id="fascia-material" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ca36d6"/>
+      <stop offset=".38" stop-color="#681978"/>
+      <stop offset="1" stop-color="#25133d"/>
+    </linearGradient>
+    <linearGradient id="deck-edge-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffca54"/>
+      <stop offset=".48" stop-color="#ff65df"/>
+      <stop offset="1" stop-color="#59eafa"/>
+    </linearGradient>
+    <linearGradient id="floor-wash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff83f3" stop-opacity=".20"/>
+      <stop offset=".55" stop-color="#a74adb" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#5ae9ff" stop-opacity=".22"/>
+    </linearGradient>
+    <pattern id="stone-grain" width="16" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".7" fill="#ffe4ff" opacity=".28"/>
+      <circle cx="12" cy="9" r=".65" fill="#7ff5ff" opacity=".24"/>
+      <path d="M7 2h2" stroke="#ffc95a" stroke-width=".5" opacity=".23"/>
+    </pattern>
+    <clipPath id="walkable-deck-plane">
+      <path d="M690 387 L941 437 L941 504 L690 454 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Opaque source-layer cut replaces the baked lower-bay rail and facade pixels. -->
+  <g id="deck-surface-and-mask">
+    <path d="M690 387 L941 437 L941 504 L690 454 Z" fill="url(#deck-material)" stroke="#210f34" stroke-width="2"/>
+    <g id="isometric-floor-tiles" clip-path="url(#walkable-deck-plane)" fill="none">
+      <path d="M676 389 L941 442 M676 406 L941 459 M676 423 L941 476 M676 440 L941 493 M676 457 L941 510" stroke="#f293ff" stroke-opacity=".64" stroke-width="1.25"/>
+      <path d="M704 374 L704 472 M730 379 L730 477 M756 384 L756 482 M782 389 L782 487 M808 394 L808 492 M834 399 L834 497 M860 404 L860 502 M886 409 L886 507 M912 414 L912 512 M938 419 L938 517" stroke="#b874dc" stroke-opacity=".74" stroke-width=".9"/>
+      <path d="M676 389 L941 442 M676 423 L941 476 M676 457 L941 510" stroke="#fff0a2" stroke-opacity=".36" stroke-width=".55"/>
+      <path d="M690 387 L941 437 L941 504 L690 454 Z" fill="url(#floor-wash)" stroke="none"/>
+      <path d="M690 387 L941 437 L941 504 L690 454 Z" fill="url(#stone-grain)" stroke="none"/>
+    </g>
+    <!-- Rear edge is flush to the preserved wall/window artwork. -->
+    <path id="rear-wall-to-deck-joint" d="M690 387 L941 437" fill="none" stroke="#ff59e9" stroke-width="2"/>
+    <path d="M690 390 L941 440" fill="none" stroke="#ffe39a" stroke-width=".8" opacity=".84"/>
+    <path d="M690 387 L690 454 L941 504" fill="none" stroke="#a22bc4" stroke-width="1.4" opacity=".88"/>
+  </g>
+
+  <!-- Continuous structural edge beneath the walking surface; no furniture overlay. -->
+  <g id="structural-deck-edge">
+    <path d="M690 454 L941 504 L941 515 L690 465 Z" fill="url(#fascia-material)" stroke="#1b0d2d" stroke-width="1.5"/>
+    <path d="M690 454 L941 504" fill="none" stroke="url(#deck-edge-light)" stroke-width="2.5"/>
+    <path d="M690 459 L941 509" fill="none" stroke="#ffd66a" stroke-width="1.1"/>
+    <path d="M690 464 L941 514" fill="none" stroke="#321047" stroke-width="2"/>
+    <path d="M690 454 L690 465 M941 504 L933 512" fill="none" stroke="#6f1d8a" stroke-width="2"/>
+    <g fill="#ffe077" stroke="#461454" stroke-width=".8">
+      <path d="M701 456 L706 457 L706 463 L701 462 Z"/>
+      <path d="M738 463 L743 464 L743 470 L738 469 Z"/>
+      <path d="M775 470 L780 471 L780 477 L775 476 Z"/>
+      <path d="M812 477 L817 478 L817 484 L812 483 Z"/>
+      <path d="M849 485 L854 486 L854 492 L849 491 Z"/>
+      <path d="M886 492 L891 493 L891 499 L886 498 Z"/>
+      <path d="M923 499 L928 500 L928 506 L923 505 Z"/>
+    </g>
+  </g>
+</svg>

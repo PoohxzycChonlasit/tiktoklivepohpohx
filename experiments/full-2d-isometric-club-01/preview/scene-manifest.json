@@ -1,0 +1,79 @@
+{
+  "mission": "FULL-2D-ISOMETRIC-CLUB-01",
+  "preview": "isolated mock-only broadcast scene",
+  "sourceCheckpoint": {
+    "branch": "codex/full-project-recovery-and-github-sync-01",
+    "commit": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0"
+  },
+  "authority": {
+    "visual": "NO_CHILL_CLUB_APPROVED_MASTER_REFERENCE_AND_GAMEPLAY_PACK_2026-11-14/01_FULL_CLUB_VISUAL_MASTER.png",
+    "worldState": "public/src/world-director.mjs",
+    "events": "public/src/mock-event-source.mjs -> public/src/event-normalizer.mjs -> WorldDirector.ingest"
+  },
+  "coordinateSystem": {
+    "canvasPx": [1080, 1920],
+    "referencePx": [941, 1672],
+    "worldGrid": [16, 16],
+    "projectionSource": "experiments/full-2d-isometric-club-01/scene-geometry.mjs#project",
+    "projection": {
+      "x": "540 + (worldX - worldY) * 47",
+      "y": "640 + (worldX + worldY) * 23.5"
+    }
+  },
+  "renderOrder": [
+    "continuous floor",
+    "connected stage and balconies",
+    "registered VIP lounge backing and sofa back",
+    "bar shelves and counter surface",
+    "vegetation",
+    "Director actors, bar front bands, stools and sofa foreground sorted by screen depth",
+    "entrance facade foreground",
+    "mock broadcast HUD and event captions"
+  ],
+  "assets": [
+    {"id":"floor","path":"experiments/full-environment-asset-rebuild-01/assets/floor-base.png","role":"static background"},
+    {"id":"architecture","path":"experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png","role":"static stage, architecture and balcony background"},
+    {"id":"vip-base","path":"experiments/asset-registration-02/assets/vip-layer-registered-base.png","role":"static lounge backing with registered sofa layers removed"},
+    {"id":"sofa-back","path":"experiments/asset-registration-02/assets/vip-sofa-back-seat.png","role":"interactive object rear and seat sprite"},
+    {"id":"sofa-front","path":"experiments/asset-registration-02/assets/vip-sofa-foreground-occluder.png","role":"foreground occluder"},
+    {"id":"bar-shelves","path":"experiments/asset-registration-02/assets/bar-shelves.png","role":"interactive object background"},
+    {"id":"bar-counter-top","path":"experiments/asset-registration-02/assets/bar-counter-top.png","role":"interactive object counter surface"},
+    {"id":"bar-fascia","path":"experiments/asset-registration-02/assets/bar-fascia.png","role":"foreground occluder with 24 depth bands"},
+    {"id":"bar-stools","path":"experiments/asset-registration-02/assets/bar-stool-NN.png","role":"independent furniture sprites depth sorted by foot"},
+    {"id":"vegetation","path":"experiments/full-environment-asset-rebuild-01/assets/vegetation-layer.png","role":"static decorative artwork"},
+    {"id":"entrance","path":"experiments/full-environment-asset-rebuild-01/assets/entrance-foreground.png","role":"foreground environment artwork"},
+    {"id":"viewer-body-atlas","path":"experiments/full-2d-isometric-club-01/preview/assets/viewer-body-atlas.png","role":"transparent body-only sprite atlas with Idle, Walk, Bar and Dance poses"},
+    {"id":"viewer-head","path":"experiments/full-2d-isometric-club-01/assets/mock-portrait-v1.png","role":"local circular profile photo drawn as the viewer's actual head"}
+  ],
+  "actors": {
+    "autonomous": [
+      {"directorActorId":1,"name":"Maya Vale","spriteManifest":"experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json"},
+      {"directorActorId":2,"name":"Kenji Mori","spriteManifest":"experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json"},
+      {"directorActorId":3,"name":"Zuri Kade","spriteManifest":"experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json"},
+      {"directorActorId":4,"name":"Malcolm Rey","spriteManifest":"experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json"},
+      {"directorActorId":5,"name":"Iris Sol","spriteManifest":"experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/manifest.json"}
+    ],
+    "viewerIdentity": {
+      "providerUserId":"mock:viewer:minoz",
+      "displayName":"MinoZ",
+      "avatarRef":"assets/mock-portrait-v1.png",
+      "slotCreation":"existing WorldDirector player resolution"
+    }
+  },
+  "actions": {
+    "bar": "existing Director-owned BAR navigation, reservation, interaction, release and resume contract",
+    "sofa": "existing Director-owned sofa behavior retained; no preview-only navigation or reservations",
+    "gift": ["mock:solo", "mock:party", "mock:chaos"],
+    "zeroViewerActivity": "five autonomous actors remain active before any JOIN"
+  },
+  "capture": {
+    "supportedPngPx": [[360, 640], [1080, 1920]],
+    "video": "15-second 30fps WebM from the rendered broadcast canvas, long enough to include the full JOIN-to-BAR action",
+    "metrics": "rolling browser frame-interval p50/p95/p99 and Director-owned motion trace"
+  },
+  "limits": [
+    "Static balcony silhouettes are approved environment artwork, not simulated actors.",
+    "Generated viewer body sprites are an implementation candidate; owner visual acceptance remains pending.",
+    "The November 15 recovery-master ZIP was not present in the supplied local paths during intake; the direct user prompt and extracted November 14 approved pack guided this preview."
+  ]
+}

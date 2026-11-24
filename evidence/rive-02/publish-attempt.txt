@@ -1,0 +1,4 @@
+exit 
+
+Not logged in. Run: rive login
+

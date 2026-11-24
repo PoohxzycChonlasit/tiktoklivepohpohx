@@ -1,0 +1,81 @@
+{
+  "mission": "04F-ORIGINAL-BALCONY-INTEGRATION-PROOF-12",
+  "mode": "design-only-negative-fit-test",
+  "feasibility": "NOT_FEASIBLE_WITH_AVAILABLE_SOURCE_ART_AND_UNCHANGED_ACTOR_ASSETS",
+  "runtimeIntegrated": false,
+  "approvedReferencesInspected": [
+    {
+      "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+      "role": "available full-club master copy",
+      "limitation": "flattened composition with balcony guests, railing, deck and facade fused"
+    },
+    {
+      "path": "experiments/standing-club-real-motion-02/preview/evidence/approved-visual-master-2026-11-14.png",
+      "role": "owner visual screenshot copy",
+      "limitation": "social-stream UI and scene are a flattened screenshot"
+    }
+  ],
+  "testSubstrate": {
+    "path": "experiments/full-environment-asset-rebuild-01/assets/empty-source.png",
+    "dimensions": [941, 1672],
+    "flattened": true,
+    "provenance": "generator-edited empty composition derived from the approved reference per asset-manifest.json",
+    "isApprovedOriginalPixelSource": false
+  },
+  "otherArchitectureAsset": {
+    "path": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+    "dimensions": [941, 1670],
+    "flattened": true,
+    "railIndependentlySeparated": false
+  },
+  "currentProjectionOnly": {
+    "surfaceId": "east-lower-balcony",
+    "elevation": 1,
+    "supportQuadOnGeneratedSubstrate": [[690, 387], [941, 437], [941, 504], [690, 454]],
+    "frontRailMaskOnGeneratedSubstrate": [[690, 418], [941, 468], [941, 492], [690, 442]],
+    "railHeightPx": 24,
+    "warning": "Existing support geometry is not calibrated to the approved full-club master and is not proof of a visible deck."
+  },
+  "actors": [
+    {
+      "id": 8,
+      "design": "Lumi Starfall / fantasy-fairy",
+      "world": {"x": 25, "y": 19},
+      "footPxOnGeneratedSubstrate": {"x": 715.1, "y": 435.684},
+      "appearanceScale": 0.68,
+      "footMinusRailBasePx": -11.26,
+      "footMinusRailTopPx": 12.74,
+      "runtimeAnchorChanged": false,
+      "approvedMasterCalibration": "not established"
+    },
+    {
+      "id": 12,
+      "design": "Juno Slate / modern-clubwear",
+      "world": {"x": 25, "y": 22},
+      "footPxOnGeneratedSubstrate": {"x": 865.7, "y": 465.684},
+      "appearanceScale": 0.68,
+      "footMinusRailBasePx": -11.26,
+      "footMinusRailTopPx": 12.74,
+      "runtimeAnchorChanged": false,
+      "approvedMasterCalibration": "not established"
+    }
+  ],
+  "mask": {
+    "file": "assets/original-east-lower-rail-band-mask.svg",
+    "semantics": "rough source-band selection, not an independently recovered railing layer",
+    "selectedNontransparentPixels": 6304,
+    "rgbMismatchesAfterCanvasMask": 391,
+    "exactPixelCutoutCertified": false
+  },
+  "evidence": {
+    "full": [1080, 1920],
+    "mobile": [360, 640],
+    "sourceScaleComparison": [1882, 1672],
+    "closeup": [873, 660],
+    "diagnostic": [873, 660],
+    "cutout": [941, 1672],
+    "staticOnly": true,
+    "runtimeScreenshot": false,
+    "motionEvidence": false
+  }
+}

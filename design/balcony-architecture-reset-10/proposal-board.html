@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No Chill Club — Balcony Architecture Reset 10 · Proposal</title>
+<style>
+  :root{color-scheme:dark;font:16px/1.45 system-ui,sans-serif;background:#120a21;color:#f7efff}
+  *{box-sizing:border-box}body{margin:0;padding:24px;background:radial-gradient(ellipse at top,#301049,#120a21 65%)}
+  h1,h2,p{margin:0 0 12px}h1{font-size:24px}h2{font-size:17px;color:#ffce5e}small,.note{color:#d4bfdc}
+  .status{display:inline-block;padding:5px 10px;border:1px solid #ffcc55;border-radius:999px;color:#ffe29c;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:minmax(280px,360px) minmax(320px,1fr);gap:24px;align-items:start}
+  .card{padding:16px;border:1px solid #753795;border-radius:16px;background:#1a0c2c;box-shadow:0 0 24px #7c28b233}
+  .mobile{width:360px;height:640px;overflow:hidden;margin:0 auto;background:#10091a;border:1px solid #8d4bb3;border-radius:12px}
+  .mobile img{width:100%;height:100%;object-fit:cover;object-position:center}
+  .concept{width:100%;max-height:780px;object-fit:contain;object-position:top center;background:#0e0818;border-radius:10px}
+  .svg{display:block;width:100%;max-width:680px;margin:14px auto;background:#10091c;border:1px solid #633184;border-radius:10px}
+  .caption{font-size:13px;color:#cbb5d6;margin-top:8px}
+  @media(max-width:800px){.grid{grid-template-columns:1fr}.mobile{width:min(360px,100%)}body{padding:12px}}
+</style>
+<body>
+  <span class="status">DESIGN PROPOSAL · OWNER REVIEW REQUIRED · NOT IN RUNTIME</span>
+  <h1>East Lower recessed balcony — 04F visual architecture reset</h1>
+  <p class="note">The mobile panel is the recovered flattened baseline. The right panel is a separate proposed architectural bay with two illustrative guests; it is not composited over the building or connected to the preview.</p>
+  <main class="grid">
+    <section class="card"><h2>Recovered owner preview · 360×640</h2><div class="mobile"><img src="../../experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-visual-architecture-reset-10-recovered-baseline-composition-off-360x640.png" alt="Recovered flattened facade at 360 by 640"></div><p class="caption">Fresh capture from the actual preview after disabling 04F-09. The authored deck now requires composition=on explicitly; default view remains flattened.</p></section>
+    <section class="card"><h2>Proposed bay · contextual concept</h2><img class="concept" src="east-lower-integrated-concept.png" alt="East Lower balcony architecture concept with two standing guests"><p class="caption">Concept art only: inset deck, one open-edge rail, rear wall/window plane, connected fascia and side returns. The raster illustrates style and spatial intent, not final editable production art.</p></section>
+  </main>
+  <section class="card" style="margin-top:24px"><h2>Editable geometry prototype · named source layers</h2><object class="svg" type="image/svg+xml" data="east-lower-proposal-layers.svg" aria-label="Editable East Lower architecture source layers"></object><p class="caption">Inspect and edit each named SVG group in an SVG editor. This geometrical proposal is intentionally separate from the owner preview and from the flattened master PNG.</p></section>
+</body>
+</html>

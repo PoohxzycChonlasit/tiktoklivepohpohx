@@ -1,0 +1,168 @@
+{
+  "mission": "04F-ORIGINAL-BALCONY-INTEGRATION-PROOF-12",
+  "identity": "local-04f-original-balcony-integration-proof-12-87aad5d3f2b50c774bf14c1658e2c21e09ed73bffd21b70db5c83c2f202a3c8e",
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "workingTree": "dirty",
+  "gitStatusEntryCountAtCapture": 65,
+  "hashAlgorithm": "SHA-256",
+  "includedFiles": 31,
+  "files": [
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/README.md",
+      "bytes": 6435,
+      "sha256": "da754c0104fe5e121ec1201ce822ce877c91c1accc45bc43a785667b4a84bbd7"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/assets/original-east-lower-rail-band-mask.svg",
+      "bytes": 533,
+      "sha256": "4f299799d65f4051047c17b9417d98c873ca94178062e1dfafbd40fb7814a353"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/calibration.json",
+      "bytes": 3077,
+      "sha256": "2b960df0f8b573c4a2c23540fc6f863640002ef77212d71d5301217561d6a36e"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/capture-server.py",
+      "bytes": 2891,
+      "sha256": "5a6ce4717a412ea4a536e04cf2ef4fd3f9d75317ffe1ff48de382aa1876abc47"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/evidence/ncc-04f12-east-lower-closeup-873x660.png",
+      "bytes": 249227,
+      "sha256": "b67db6bdf15d9f4dec163ecf775ab4475680338898be6e287f7ebfee63306b12"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/evidence/ncc-04f12-full-1080x1920.png",
+      "bytes": 4914831,
+      "sha256": "bac4c8915a051fc2773da8787f8ddb6fcece0b19b324fbabb637031fbf673a32"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/evidence/ncc-04f12-mask-diagnostic-873x660.png",
+      "bytes": 251875,
+      "sha256": "ad829ba571298c96b01fd10c7c3f18647a6208c56b1b4332ab9249b49ced3f76"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/evidence/ncc-04f12-mobile-360x640.png",
+      "bytes": 629891,
+      "sha256": "4fc1e3b71b25eec00517ed117f63c6266d0ab9ff0f448668dcb107bb40a14236"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/evidence/ncc-04f12-original-rail-band-cutout-941x1672.png",
+      "bytes": 60466,
+      "sha256": "92cec0379b9dd5c78efe58831288e77cc3da77991e04b2945a85c2c31884f910"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/evidence/ncc-04f12-source-comparison-1882x1672.png",
+      "bytes": 4325621,
+      "sha256": "ef20fc3164129e7ff3be82c0646ccf5ade1790a040acc0f778407907acc1021d"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/inputs/empty-source-east-lower-crop-4x-nearest.png",
+      "bytes": 231983,
+      "sha256": "1c94997d109b3bf7be72538e44adf26ff2417ddabf2e33b92e75368351091707"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/inputs/original-east-lower-coordinate-grid.png",
+      "bytes": 279414,
+      "sha256": "6fe4661fd69fd320c682cebfb131dfff74a588ec4b5f0e83beaa1278fd11e97a"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/inputs/original-east-lower-source-crop-4x-nearest.png",
+      "bytes": 227341,
+      "sha256": "63884c0ed836007a85e82be3402b46d996c7f7f45bb3a4fbc6614d207e32a96c"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/inputs/original-east-lower-source-crop.png",
+      "bytes": 187617,
+      "sha256": "15a5084a6aeaa88a42e3f80c99445b3705473515adf94f3d3ff41718b991d1a2"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/mockup.html",
+      "bytes": 4215,
+      "sha256": "bddaaad04d3f5f1396f5b440b0d43c8489360a7ae056ae4eed72e347debcfc5f"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/original-balcony-proof.mjs",
+      "bytes": 12975,
+      "sha256": "0a395ff9971d23540c6c5a0c33f1d5dead21bae08704b208e1edd6d2350164c9"
+    },
+    {
+      "path": "design/04f-original-balcony-integration-proof-12/source-identity.py",
+      "bytes": 3753,
+      "sha256": "43ee9b84f7351c4f21452938dd901b172075b9991e261ac92093a2d06b7a3277"
+    },
+    {
+      "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+      "bytes": 4157176,
+      "sha256": "a27e4a765da97f78a65866d6d59aee4e6c064b9327a3034ebc1e7285e4e7c608"
+    },
+    {
+      "path": "experiments/full-2d-isometric-club-01/scene-geometry.mjs",
+      "bytes": 2799,
+      "sha256": "7483487cbd9b63a77ae703bb94fc403ad47d7b2406a3e55db8cd757c6560d85b"
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/asset-manifest.json",
+      "bytes": 3523,
+      "sha256": "1ff0fd7576f41ac8a905d13b96e7d4c0b1f0d98001fa7fc5785e9901c9bd4502"
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "bytes": 1217151,
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/assets/empty-source.png",
+      "bytes": 3032011,
+      "sha256": "570457b1e9f674f0e3210f3501f1fcd483b41a4939ac95b200c98274517ecf2a"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "bytes": 151282,
+      "sha256": "96ab05e626afba60f7c067ce52942666e9dc3c2a2a644b9337eb150797486952"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "bytes": 38167,
+      "sha256": "1e31fc344325a327f0702b118266ddb95d20371ac2adb185df495ed39d5be18d"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "bytes": 95713,
+      "sha256": "3750960eb68280dd167ae0920bbc0eebc5b25c91543131d5c8d9e6b7c69446f9"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "bytes": 33065,
+      "sha256": "01218d3d7352507071cbad906d3f6a4a9abe60aa7b6393097a35d1b0a65ab67c"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-catalog.mjs",
+      "bytes": 3336,
+      "sha256": "410357c798b004f41c495cab7c9f14dff3c72153d08672764e1e06cf71fcb86e"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-runtime-manifest.json",
+      "bytes": 12536,
+      "sha256": "6b82b855da4af9705c623a7af3280b4ac9e79531e96a7d400a821201d1337fb1"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "bytes": 13701,
+      "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c"
+    },
+    {
+      "path": "experiments/standing-club-real-motion-02/preview/evidence/approved-visual-master-2026-11-14.png",
+      "bytes": 3715737,
+      "sha256": "f096c4b1d9c67d023a28ed571e789a74dd7f147b5d15ca84473f80bd4d32d6e2"
+    },
+    {
+      "path": "experiments/standing-club-real-motion-02/preview/motion-library.mjs",
+      "bytes": 14266,
+      "sha256": "420b0e49e85219fbe0067f0f783724dd3c23ce8efed1241406b572da168dcf77"
+    }
+  ],
+  "identityFormula": "SHA256(canonical JSON of gitHead and sorted path/size/SHA-256 entries)",
+  "identityScopeNote": "CHECKPOINT.md and this generated receipt are excluded to avoid a circular hash; the dirty shared tree is retained."
+}

@@ -1,0 +1,65 @@
+{
+  "experiment": "PROCEDURAL-CLUB-POC-01",
+  "status": "OWNER_REVIEW",
+  "not": [
+    "Not the Studio",
+    "Not a visual lock",
+    "Not a replacement for public/ or World Director",
+    "Not a crowd-capacity claim"
+  ],
+  "runtime": {
+    "url": "http://127.0.0.1:4183/experiments/procedural-club-poc-01/",
+    "serveFrom": "repository root",
+    "port": 4183,
+    "studioPortLeftUntouched": 4173
+  },
+  "dependencies": [
+    {
+      "name": "three",
+      "revision": "160",
+      "license": "MIT",
+      "path": "vendor/three.module.js",
+      "bytes": 1272972,
+      "source": "https://unpkg.com/three@0.160.1/build/three.module.js",
+      "loadedBy": "import map in index.html, no runtime CDN"
+    }
+  ],
+  "source": [
+    "index.html",
+    "src/main.js",
+    "src/projection.js",
+    "src/room.js",
+    "src/booth.js",
+    "src/character.js",
+    "src/materials.js",
+    "src/post.js"
+  ],
+  "models": [
+    { "name": "room", "kind": "procedural", "notes": "6x4 instanced floor, two wall runs, gold trim, magenta cove, dark apron plane" },
+    { "name": "dj-booth", "kind": "procedural", "notes": "cabinet, inset, gold top, two speakers, deck, two jog wheels, five faders, neon lip, floor pool. Not a Variant A furniture measurement." },
+    { "name": "adult", "kind": "procedural", "notes": "one modular adult. Hip pivot at 28.42 game px. Camera head check is 74.24 game px times zoom. Not a mesh lock." }
+  ],
+  "materials": [
+    "floor-night", "floor-dance", "floor-grout", "floor-apron",
+    "wall-panel", "wall-trim", "wall-neon",
+    "booth-cabinet", "booth-panel", "booth-gold", "booth-speaker", "booth-cone", "booth-deck",
+    "neon-core", "neon-body", "neon-glow", "booth-pool",
+    "adult-skin", "adult-hair", "adult-jacket", "adult-shirt", "adult-trousers",
+    "adult-shoe", "adult-gold", "adult-eye", "adult-pupil", "adult-neon"
+  ],
+  "textures": [
+    { "name": "wood-plum", "kind": "runtime canvas", "size": "128x256" },
+    { "name": "floor-night", "kind": "runtime canvas", "size": "64x64" }
+  ],
+  "animations": [
+    { "name": "idle", "kind": "procedural", "input": "key 1 or Idle" },
+    { "name": "walk", "kind": "procedural", "input": "key 2, or arrows and WASD" },
+    { "name": "dance", "kind": "procedural", "input": "key 3 or Dance" }
+  ],
+  "outputs": [
+    { "path": "evidence/LOOK_1080x1920.png", "pixels": "1080x1920", "bytes": 96706, "pose": "idle, pixel size 2" },
+    { "path": "evidence/LOOK_360x640.png", "pixels": "360x640", "bytes": 47803, "pose": "idle, pixel size 1" },
+    { "path": "evidence/LOOK_DANCE_1080x1920.png", "pixels": "1080x1920", "bytes": 96413, "pose": "dance, pixel size 2" },
+    { "path": "evidence/MEASUREMENTS.json", "kind": "browser measurement" }
+  ]
+}

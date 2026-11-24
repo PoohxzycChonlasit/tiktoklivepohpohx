@@ -1,0 +1,305 @@
+{
+  "reports": {
+    "LOOK_DANCE_1080x1920.png": {
+      "routine": "dance",
+      "projection": {
+        "zoom": 3,
+        "gx": {
+          "x": 96.00000000000003,
+          "y": 48.00000000000004
+        },
+        "gy": {
+          "x": -96.00000000000004,
+          "y": 47.999999999999986
+        },
+        "expectedGx": {
+          "x": 96,
+          "y": 48
+        },
+        "expectedGy": {
+          "x": -96,
+          "y": 48
+        },
+        "worldYPerGamePx": 0.025515518153991435,
+        "headSpan": 222.71999999999997,
+        "gxError": 5.1237965343830035e-14,
+        "gyError": 4.4938668397781776e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.04449231424951822,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 242,
+        "instanced": 5,
+        "geometries": 98,
+        "materials": 32,
+        "geometryReuse": 144,
+        "sharedCharacterGeometries": 34
+      },
+      "draw": {
+        "calls": 238,
+        "triangles": 16762
+      },
+      "gpuMs": 3.988448,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999818,
+        "p95": 16.799999999999955,
+        "min": 16.40000000000009,
+        "max": 16.90000000000009
+      },
+      "snapshot": {
+        "status": "live",
+        "revision": 1979,
+        "state": "stopped",
+        "worldMode": "AUTOPILOT: STANDBY",
+        "clock": "00:06",
+        "focus": {
+          "id": 0,
+          "alias": "ไอ้ส้มจี๊ด",
+          "color": "#FFAA25"
+        },
+        "characters": 20,
+        "audioRoute": "console",
+        "error": ""
+      },
+      "contacts": {
+        "hero": 0.04449231424951822,
+        "dj": 0.029999999900073238,
+        "guest": 0.020896177205678546
+      },
+      "heap": 8058484
+    },
+    "LOOK_IDLE_1080x1920.png": {
+      "routine": "idle",
+      "projection": {
+        "zoom": 3,
+        "gx": {
+          "x": 96.00000000000003,
+          "y": 48.00000000000004
+        },
+        "gy": {
+          "x": -96.00000000000004,
+          "y": 47.999999999999986
+        },
+        "expectedGx": {
+          "x": 96,
+          "y": 48
+        },
+        "expectedGy": {
+          "x": -96,
+          "y": 48
+        },
+        "worldYPerGamePx": 0.025515518153991435,
+        "headSpan": 222.71999999999997,
+        "gxError": 5.1237965343830035e-14,
+        "gyError": 4.4938668397781776e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.04449231424951822,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 242,
+        "instanced": 5,
+        "geometries": 98,
+        "materials": 32,
+        "geometryReuse": 144,
+        "sharedCharacterGeometries": 34
+      },
+      "draw": {
+        "calls": 238,
+        "triangles": 16762
+      },
+      "gpuMs": 3.301856,
+      "pacing": {
+        "n": 72,
+        "p50": 16.69999999999999,
+        "p95": 16.799999999999955,
+        "min": 16.399999999999977,
+        "max": 16.800000000000182
+      },
+      "snapshot": {
+        "status": "live",
+        "revision": 1979,
+        "state": "stopped",
+        "worldMode": "AUTOPILOT: STANDBY",
+        "clock": "00:06",
+        "focus": {
+          "id": 0,
+          "alias": "ไอ้ส้มจี๊ด",
+          "color": "#FFAA25"
+        },
+        "characters": 20,
+        "audioRoute": "console",
+        "error": ""
+      },
+      "contacts": {
+        "hero": 0.04449231424951822,
+        "dj": 0.029999999900073238,
+        "guest": 0.020896177205678546
+      },
+      "heap": 11741545
+    },
+    "LOOK_WALK_1080x1920.png": {
+      "routine": "walk",
+      "projection": {
+        "zoom": 3,
+        "gx": {
+          "x": 96.00000000000003,
+          "y": 48.00000000000004
+        },
+        "gy": {
+          "x": -96.00000000000004,
+          "y": 47.999999999999986
+        },
+        "expectedGx": {
+          "x": 96,
+          "y": 48
+        },
+        "expectedGy": {
+          "x": -96,
+          "y": 48
+        },
+        "worldYPerGamePx": 0.025515518153991435,
+        "headSpan": 222.71999999999997,
+        "gxError": 5.1237965343830035e-14,
+        "gyError": 4.4938668397781776e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.04449231424951822,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 242,
+        "instanced": 5,
+        "geometries": 98,
+        "materials": 32,
+        "geometryReuse": 144,
+        "sharedCharacterGeometries": 34
+      },
+      "draw": {
+        "calls": 238,
+        "triangles": 16762
+      },
+      "gpuMs": 0.259648,
+      "pacing": {
+        "n": 72,
+        "p50": 16.69999999999999,
+        "p95": 16.799999999999955,
+        "min": 16.5,
+        "max": 16.800000000000068
+      },
+      "snapshot": {
+        "status": "live",
+        "revision": 1979,
+        "state": "stopped",
+        "worldMode": "AUTOPILOT: STANDBY",
+        "clock": "00:06",
+        "focus": {
+          "id": 0,
+          "alias": "ไอ้ส้มจี๊ด",
+          "color": "#FFAA25"
+        },
+        "characters": 20,
+        "audioRoute": "console",
+        "error": ""
+      },
+      "contacts": {
+        "hero": 0.04449231424951822,
+        "dj": 0.029999999900073238,
+        "guest": 0.020896177205678546
+      },
+      "heap": 15181941
+    },
+    "LOOK_DANCE_360x640.png": {
+      "routine": "dance",
+      "projection": {
+        "zoom": 1,
+        "gx": {
+          "x": 32.000000000000014,
+          "y": 16.000000000000014
+        },
+        "gy": {
+          "x": -32.000000000000014,
+          "y": 15.999999999999996
+        },
+        "expectedGx": {
+          "x": 32,
+          "y": 16
+        },
+        "expectedGy": {
+          "x": -32,
+          "y": 16
+        },
+        "worldYPerGamePx": 0.02551551815399143,
+        "headSpan": 74.24,
+        "gxError": 2.0097183471152322e-14,
+        "gyError": 1.464821375527116e-14,
+        "headError": 0,
+        "pass": true
+      },
+      "motion": {
+        "travel": 0.475000000000001,
+        "align": 1,
+        "footMinY": 0.04449231424951822,
+        "pass": true
+      },
+      "reuse": {
+        "meshes": 242,
+        "instanced": 5,
+        "geometries": 98,
+        "materials": 32,
+        "geometryReuse": 144,
+        "sharedCharacterGeometries": 34
+      },
+      "draw": {
+        "calls": 238,
+        "triangles": 16762
+      },
+      "gpuMs": 1.476832,
+      "pacing": {
+        "n": 72,
+        "p50": 16.699999999999932,
+        "p95": 16.800000000000182,
+        "min": 16.299999999999955,
+        "max": 17
+      },
+      "snapshot": {
+        "status": "live",
+        "revision": 1979,
+        "state": "stopped",
+        "worldMode": "AUTOPILOT: STANDBY",
+        "clock": "00:06",
+        "focus": {
+          "id": 0,
+          "alias": "ไอ้ส้มจี๊ด",
+          "color": "#FFAA25"
+        },
+        "characters": 20,
+        "audioRoute": "console",
+        "error": ""
+      },
+      "contacts": {
+        "hero": 0.04449231424951822,
+        "dj": 0.029999999900073238,
+        "guest": 0.020896177205678546
+      },
+      "heap": 16406272
+    }
+  },
+  "exceptions": []
+}

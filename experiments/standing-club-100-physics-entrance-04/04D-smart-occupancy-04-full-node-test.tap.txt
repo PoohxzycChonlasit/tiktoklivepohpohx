@@ -1,0 +1,884 @@
+TAP version 13
+# Subtest: fixture uses an exact 2:1 projection and consistent seat anchor
+ok 1 - fixture uses an exact 2:1 projection and consistent seat anchor
+  ---
+  duration_ms: 3.7631
+  type: 'test'
+  ...
+# Subtest: candidate bar and sofa approach anchors are outside their collision rectangles
+ok 2 - candidate bar and sofa approach anchors are outside their collision rectangles
+  ---
+  duration_ms: 0.4969
+  type: 'test'
+  ...
+# Subtest: registered anchors use the existing director projection and image scale
+ok 3 - registered anchors use the existing director projection and image scale
+  ---
+  duration_ms: 3.4991
+  type: 'test'
+  ...
+# Subtest: bar approach clears the registered fascia footprint and has ten anchored stools
+ok 4 - bar approach clears the registered fascia footprint and has ten anchored stools
+  ---
+  duration_ms: 0.6161
+  type: 'test'
+  ...
+# Subtest: sofa seat anchor is inside its footprint and approach is outside
+ok 5 - sofa seat anchor is inside its footprint and approach is outside
+  ---
+  duration_ms: 0.7548
+  type: 'test'
+  ...
+# Subtest: registered layers preserve visible grouped-bar and sofa pixels with clean alpha
+ok 6 - registered layers preserve visible grouped-bar and sofa pixels with clean alpha
+  ---
+  duration_ms: 0.6411
+  type: 'test'
+  ...
+# Subtest: mock JOIN then BAR keeps one actor, moves through the director, completes and releases
+ok 7 - mock JOIN then BAR keeps one actor, moves through the director, completes and releases
+  ---
+  duration_ms: 42.5766
+  type: 'test'
+  ...
+# Subtest: director state selects idle, alternating walk and drink pose
+ok 8 - director state selects idle, alternating walk and drink pose
+  ---
+  duration_ms: 3.08
+  type: 'test'
+  ...
+# Subtest: each body transition draws exactly one portrait and anchors body feet at projected point
+ok 9 - each body transition draws exactly one portrait and anchors body feet at projected point
+  ---
+  duration_ms: 1.3243
+  type: 'test'
+  ...
+# Subtest: preview binds the one existing Director and mock event gateway
+ok 10 - preview binds the one existing Director and mock event gateway
+  ---
+  duration_ms: 49.6542
+  type: 'test'
+  ...
+# Subtest: scene manifest maps the exact five approved autonomous identities
+ok 11 - scene manifest maps the exact five approved autonomous identities
+  ---
+  duration_ms: 7.9773
+  type: 'test'
+  ...
+# Subtest: viewer body atlas is true-alpha and has four anchor-described poses
+ok 12 - viewer body atlas is true-alpha and has four anchor-described poses
+  ---
+  duration_ms: 50.3462
+  type: 'test'
+  ...
+# Subtest: no fixture render positions or second movement clock are present
+ok 13 - no fixture render positions or second movement clock are present
+  ---
+  duration_ms: 6.4794
+  type: 'test'
+  ...
+# Subtest: bar approach is outside its conservatively blocked footprint
+ok 14 - bar approach is outside its conservatively blocked footprint
+  ---
+  duration_ms: 1.9528
+  type: 'test'
+  ...
+# Subtest: viewer route avoids static NPC cells and blocked counter cells through recovery
+ok 15 - viewer route avoids static NPC cells and blocked counter cells through recovery
+  ---
+  duration_ms: 36.4353
+  type: 'test'
+  ...
+# Subtest: no actor is hidden and bar front is ordered between rear and front actors
+ok 16 - no actor is hidden and bar front is ordered between rear and front actors
+  ---
+  duration_ms: 2.2754
+  type: 'test'
+  ...
+# Subtest: scene starts with distinct spaced actors owned by the director
+ok 17 - scene starts with distinct spaced actors owned by the director
+  ---
+  duration_ms: 4.203
+  type: 'test'
+  ...
+# Subtest: the seeded club preserves the viewer to bar route
+ok 18 - the seeded club preserves the viewer to bar route
+  ---
+  duration_ms: 46.3625
+  type: 'test'
+  ...
+# Subtest: registered activity targets respect actor spacing and preserve each club zone plus the standing bar
+ok 19 - registered activity targets respect actor spacing and preserve each club zone plus the standing bar
+  ---
+  duration_ms: 545.169
+  type: 'test'
+  ...
+# Subtest: 5/20/50/100 actor scenes allow actor pass-through and preserve solid-world capacity invariants
+ok 20 - 5/20/50/100 actor scenes allow actor pass-through and preserve solid-world capacity invariants
+  ---
+  duration_ms: 11698.6759
+  type: 'test'
+  ...
+# CAPACITY 5: moved=3/5, ordinaryWalks=1, dancers=2, expectedOverlapPairs=0, worldCollisions=0, advance p50/p95/p99=0.11/0.94/2.83ms
+# CAPACITY 20: moved=18/20, ordinaryWalks=12, dancers=10, expectedOverlapPairs=34, worldCollisions=0, advance p50/p95/p99=0.18/1.67/11.11ms
+# CAPACITY 50: moved=48/50, ordinaryWalks=35, dancers=36, expectedOverlapPairs=413, worldCollisions=0, advance p50/p95/p99=0.27/1.51/2.96ms
+# CAPACITY 100: moved=98/100, ordinaryWalks=96, dancers=95, expectedOverlapPairs=3857, worldCollisions=0, advance p50/p95/p99=0.45/2.96/5.11ms
+# Subtest: 100-actor mock JOIN -> BAR crosses occupied actors and releases its logical service slot
+ok 21 - 100-actor mock JOIN -> BAR crosses occupied actors and releases its logical service slot
+  ---
+  duration_ms: 342.0962
+  type: 'test'
+  ...
+# Subtest: a viewer walks into and through a stationary NPC at the BAR without actor blocking
+ok 22 - a viewer walks into and through a stationary NPC at the BAR without actor blocking
+  ---
+  duration_ms: 107.823
+  type: 'test'
+  ...
+# Subtest: a Director actor escapes the center of a dense 100-actor overlap group while static-world invariants hold
+ok 23 - a Director actor escapes the center of a dense 100-actor overlap group while static-world invariants hold
+  ---
+  duration_ms: 579.5736
+  type: 'test'
+  ...
+# Subtest: Director owns a two-panel CLOSED -> OPENING -> OPEN -> CLOSING door and an NPC crosses both ways
+ok 24 - Director owns a two-panel CLOSED -> OPENING -> OPEN -> CLOSING door and an NPC crosses both ways
+  ---
+  duration_ms: 389.2043
+  type: 'test'
+  ...
+# Subtest: one Director-owned NPC enters and exits through the sliding entrance without creating another actor
+ok 25 - one Director-owned NPC enters and exits through the sliding entrance without creating another actor
+  ---
+  duration_ms: 227.1955
+  type: 'test'
+  ...
+# Subtest: a viewer navigates through an actor occupying the entrance approach while respecting world and door solids
+ok 26 - a viewer navigates through an actor occupying the entrance approach while respecting world and door solids
+  ---
+  duration_ms: 148.528
+  type: 'test'
+  ...
+# Subtest: mock ENTER and EXIT use the same Director door action and keep viewer identity and avatar stable
+ok 27 - mock ENTER and EXIT use the same Director door action and keep viewer identity and avatar stable
+  ---
+  duration_ms: 172.1309
+  type: 'test'
+  ...
+# Subtest: plain mock JOIN registers one viewer and starts the Director-owned inward entrance route
+ok 28 - plain mock JOIN registers one viewer and starts the Director-owned inward entrance route
+  ---
+  duration_ms: 218.0882
+  type: 'test'
+  ...
+# Subtest: 99-NPC crowd clears the reserved BAR route and completes JOIN -> BAR without actor duplication
+ok 29 - 99-NPC crowd clears the reserved BAR route and completes JOIN -> BAR without actor duplication
+  ---
+  duration_ms: 2377.336
+  type: 'test'
+  ...
+# Subtest: BAR reservation stays logical while an NPC may continue through its route
+ok 30 - BAR reservation stays logical while an NPC may continue through its route
+  ---
+  duration_ms: 123.0272
+  type: 'test'
+  ...
+# Subtest: a mock viewer walks into the proximity sensor while the door closes, crosses safely, and BAR clears the doorway
+ok 31 - a mock viewer walks into the proximity sensor while the door closes, crosses safely, and BAR clears the doorway
+  ---
+  duration_ms: 416.7305
+  type: 'test'
+  ...
+# Subtest: STOP and fresh recovery keep the sliding leaves clear of an actor at the entrance
+ok 32 - STOP and fresh recovery keep the sliding leaves clear of an actor at the entrance
+  ---
+  duration_ms: 34.6983
+  type: 'test'
+  ...
+# Subtest: fresh STOP recovery never resets an NPC onto the viewer occupying the entrance approach
+ok 33 - fresh STOP recovery never resets an NPC onto the viewer occupying the entrance approach
+  ---
+  duration_ms: 169.9454
+  type: 'test'
+  ...
+# Subtest: automatic sensor opens on a real approach, holds for passage, and closes after the actor clears
+ok 34 - automatic sensor opens on a real approach, holds for passage, and closes after the actor clears
+  ---
+  duration_ms: 20.0613
+  type: 'test'
+  ...
+# Subtest: NPC footprint beside the left entrance wall has no walkable support
+ok 35 - NPC footprint beside the left entrance wall has no walkable support
+  ---
+  duration_ms: 9.7766
+  type: 'test'
+  ...
+# Subtest: NPC footprint beside the right entrance wall has no walkable support
+ok 36 - NPC footprint beside the right entrance wall has no walkable support
+  ---
+  duration_ms: 0.4554
+  type: 'test'
+  ...
+# Subtest: entrance pillar footprints match both visible pilasters and reject actors
+ok 37 - entrance pillar footprints match both visible pilasters and reject actors
+  ---
+  duration_ms: 0.5853
+  type: 'test'
+  ...
+# Subtest: door threshold connects supported inside and outside ground without wall or panel intersection
+ok 38 - door threshold connects supported inside and outside ground without wall or panel intersection
+  ---
+  duration_ms: 2.6045
+  type: 'test'
+  ...
+# Subtest: NPC footprints beside the front facade cannot enter either wall wing
+ok 39 - NPC footprints beside the front facade cannot enter either wall wing
+  ---
+  duration_ms: 1.3596
+  type: 'test'
+  ...
+# Subtest: NPCs do not spawn or park on the entrance arch crown or facade wings
+ok 40 - NPCs do not spawn or park on the entrance arch crown or facade wings
+  ---
+  duration_ms: 3.2115
+  type: 'test'
+  ...
+# Subtest: trace-observed wall and pillar cells have no floor support and the arch crown has no destinations
+ok 41 - trace-observed wall and pillar cells have no floor support and the arch crown has no destinations
+  ---
+  duration_ms: 1.0033
+  type: 'test'
+  ...
+# Subtest: door-to-BAR route remains continuous and fully supported around the front walls
+ok 42 - door-to-BAR route remains continuous and fully supported around the front walls
+  ---
+  duration_ms: 49.5842
+  type: 'test'
+  ...
+# Subtest: NPC can walk along the outer floor boundary but its footprint cannot cross the world wall
+ok 43 - NPC can walk along the outer floor boundary but its footprint cannot cross the world wall
+  ---
+  duration_ms: 0.9828
+  type: 'test'
+  ...
+# Subtest: decorative balcony figures have elevated deck support and are never classified as ground-floor actors
+ok 44 - decorative balcony figures have elevated deck support and are never classified as ground-floor actors
+  ---
+  duration_ms: 1.4581
+  type: 'test'
+  ...
+# Subtest: 100 Director-owned actors retain supported footprints through a boundary-heavy crowd replay
+ok 45 - 100 Director-owned actors retain supported footprints through a boundary-heavy crowd replay
+  ---
+  duration_ms: 1924.7521
+  type: 'test'
+  ...
+# Subtest: counterflow replay detects two-way near-passes without counting same-direction or distant traffic
+ok 46 - counterflow replay detects two-way near-passes without counting same-direction or distant traffic
+  ---
+  duration_ms: 18.6861
+  type: 'test'
+  ...
+# Subtest: counterflow replay ignores missing actors and validates its samples
+ok 47 - counterflow replay ignores missing actors and validates its samples
+  ---
+  duration_ms: 5.591
+  type: 'test'
+  ...
+# Subtest: scene solid manifest has unique, typed, indexed collisions for all requested environment classes
+ok 48 - scene solid manifest has unique, typed, indexed collisions for all requested environment classes
+  ---
+  duration_ms: 26.6872
+  type: 'test'
+  ...
+# Subtest: Director actors route around every registered obstacle class without entering its body
+ok 49 - Director actors route around every registered obstacle class without entering its body
+  ---
+  duration_ms: 465.4618
+  type: 'test'
+  ...
+# Subtest: world-space sweeps stop diagonal corner cuts and fast movement through thin solids
+ok 50 - world-space sweeps stop diagonal corner cuts and fast movement through thin solids
+  ---
+  duration_ms: 0.7259
+  type: 'test'
+  ...
+# Subtest: Director routing and swept movement use the same registered prop geometry
+ok 51 - Director routing and swept movement use the same registered prop geometry
+  ---
+  duration_ms: 29.7953
+  type: 'test'
+  ...
+# Subtest: soft actor contact permits head-on crossing and overlapping starts without weakening static collision
+ok 52 - soft actor contact permits head-on crossing and overlapping starts without weakening static collision
+  ---
+  duration_ms: 10.4907
+  type: 'test'
+  ...
+# Subtest: new isolated physics configuration permits actor overlap and retains solid standing-scene geometry
+ok 53 - new isolated physics configuration permits actor overlap and retains solid standing-scene geometry
+  ---
+  duration_ms: 933.6247
+  type: 'test'
+  ...
+# Subtest: entrance wall opening, bouncer starts, floor projection and off-axis panels share one ground basis
+ok 54 - entrance wall opening, bouncer starts, floor projection and off-axis panels share one ground basis
+  ---
+  duration_ms: 175.892
+  type: 'test'
+  ...
+# Subtest: sliding panels share actor depth order so the two foreground guards remain visible
+ok 55 - sliding panels share actor depth order so the two foreground guards remain visible
+  ---
+  duration_ms: 282.9707
+  type: 'test'
+  ...
+# Subtest: visible door panel base extents and Director colliders match at closed, half-open and open fractions
+ok 56 - visible door panel base extents and Director colliders match at closed, half-open and open fractions
+  ---
+  duration_ms: 205.3748
+  type: 'test'
+  ...
+# Subtest: STOP recovery starts a new Director epoch without treating reset placement as walking or counterflow
+ok 57 - STOP recovery starts a new Director epoch without treating reset placement as walking or counterflow
+  ---
+  duration_ms: 1.5858
+  type: 'test'
+  ...
+# Subtest: the existing mock JOIN -> BAR -> RESUME contract remains walkable under world physics
+ok 58 - the existing mock JOIN -> BAR -> RESUME contract remains walkable under world physics
+  ---
+  duration_ms: 302.528
+  type: 'test'
+  ...
+# Subtest: zone-aware soft occupancy spreads a 12-actor pile request across valid activity anchors
+ok 59 - zone-aware soft occupancy spreads a 12-actor pile request across valid activity anchors
+  ---
+  duration_ms: 487.3256
+  type: 'test'
+  ...
+# Subtest: a persistent settled stack is recovered by ordinary movement without teleporting or actor blocking
+ok 60 - a persistent settled stack is recovered by ordinary movement without teleporting or actor blocking
+  ---
+  duration_ms: 170.6346
+  type: 'test'
+  ...
+# Subtest: standing preview registers three solid cocktail groups and walk-up interaction anchors
+ok 61 - standing preview registers three solid cocktail groups and walk-up interaction anchors
+  ---
+  duration_ms: 9.8199
+  type: 'test'
+  ...
+# Subtest: new standing scene does not load or draw legacy seating layers or register a seat layout
+ok 62 - new standing scene does not load or draw legacy seating layers or register a seat layout
+  ---
+  duration_ms: 19.1202
+  type: 'test'
+  ...
+# Subtest: the isolated Director config keeps only standing dance activities and no seat state can be created
+ok 63 - the isolated Director config keeps only standing dance activities and no seat state can be created
+  ---
+  duration_ms: 24.2587
+  type: 'test'
+  ...
+# Subtest: walk cycle has eight distinct articulated poses and phase advances only after world movement
+ok 64 - walk cycle has eight distinct articulated poses and phase advances only after world movement
+  ---
+  duration_ms: 1.1553
+  type: 'test'
+  ...
+# Subtest: all eight isometric movement directions classify separately
+ok 65 - all eight isometric movement directions classify separately
+  ---
+  duration_ms: 0.3014
+  type: 'test'
+  ...
+# Subtest: dance library has twelve distinct clips with multi-pose joint variation
+ok 66 - dance library has twelve distinct clips with multi-pose joint variation
+  ---
+  duration_ms: 1.3207
+  type: 'test'
+  ...
+# Subtest: standing table and bar routes preserve furniture blocks without actor queue blockers
+ok 67 - standing table and bar routes preserve furniture blocks without actor queue blockers
+  ---
+  duration_ms: 6.0453
+  type: 'test'
+  ...
+# Subtest: repaired bar and table assets are independent RGBA PNGs
+ok 68 - repaired bar and table assets are independent RGBA PNGs
+  ---
+  duration_ms: 38.944
+  type: 'test'
+  ...
+# Subtest: five Director-owned NPCs move, dance, and rest for 180 simulated seconds without viewers
+ok 69 - five Director-owned NPCs move, dance, and rest for 180 simulated seconds without viewers
+  ---
+  duration_ms: 627.2727
+  type: 'test'
+  ...
+# Subtest: viewer JOIN reserves a non-NPC identity and the Director completes the existing BAR lifecycle alongside the autonomous cast
+ok 70 - viewer JOIN reserves a non-NPC identity and the Director completes the existing BAR lifecycle alongside the autonomous cast
+  ---
+  duration_ms: 42.0759
+  type: 'test'
+  ...
+# Subtest: viewer JOIN -> BAR passes through the autonomous crowd after 20 seconds of NPC movement
+ok 71 - viewer JOIN -> BAR passes through the autonomous crowd after 20 seconds of NPC movement
+  ---
+  duration_ms: 30.0812
+  type: 'test'
+  ...
+# Subtest: Director defaults to actor pass-through and allows autonomous actors to cross head-on
+ok 72 - Director defaults to actor pass-through and allows autonomous actors to cross head-on
+  ---
+  duration_ms: 2.2519
+  type: 'test'
+  ...
+# Subtest: a stationary NPC in a walking route does not block the mover or cause a route retry
+ok 73 - a stationary NPC in a walking route does not block the mover or cause a route retry
+  ---
+  duration_ms: 4.3579
+  type: 'test'
+  ...
+# Subtest: Director rejects a configuration that re-enables actor-to-actor blocking
+ok 74 - Director rejects a configuration that re-enables actor-to-actor blocking
+  ---
+  duration_ms: 1.9609
+  type: 'test'
+  ...
+# Subtest: autonomy rejects blocked actor starts and preserves a fallback for non-configured legacy Directors
+ok 75 - autonomy rejects blocked actor starts and preserves a fallback for non-configured legacy Directors
+  ---
+  duration_ms: 1.6884
+  type: 'test'
+  ...
+# Subtest: bar flows through director with stable provider identity, movement, release and deduplication
+ok 76 - bar flows through director with stable provider identity, movement, release and deduplication
+  ---
+  duration_ms: 90.9176
+  type: 'test'
+  ...
+# Subtest: fractional route replanning can use the free endpoint of its current grid edge
+ok 77 - fractional route replanning can use the free endpoint of its current grid edge
+  ---
+  duration_ms: 1.589
+  type: 'test'
+  ...
+# Subtest: occupied requests cancel without replacing the active reservation; separate later request can succeed
+ok 78 - occupied requests cancel without replacing the active reservation; separate later request can succeed
+  ---
+  duration_ms: 6.4172
+  type: 'test'
+  ...
+# Subtest: unreachable layout cancels safely; pause freezes and stop releases
+ok 79 - unreachable layout cancels safely; pause freezes and stop releases
+  ---
+  duration_ms: 10.2663
+  type: 'test'
+  ...
+# Subtest: avatars are optional local references and identity fallbacks do not merge distinct provider ids
+ok 80 - avatars are optional local references and identity fallbacks do not merge distinct provider ids
+  ---
+  duration_ms: 3.7689
+  type: 'test'
+  ...
+# Subtest: mock JOIN → vip reserves one sofa seat, moves through Director coordinates, sits, stands, exits and resumes the same avatar actor
+ok 81 - mock JOIN → vip reserves one sofa seat, moves through Director coordinates, sits, stands, exits and resumes the same avatar actor
+  ---
+  duration_ms: 55.9737
+  type: 'test'
+  ...
+# Subtest: the VIP seat is occupied before movement and a second valid viewer fails safely without disturbing the reservation
+ok 82 - the VIP seat is occupied before movement and a second valid viewer fails safely without disturbing the reservation
+  ---
+  duration_ms: 71.8517
+  type: 'test'
+  ...
+# Subtest: cancelling a seated viewer stands and walks out before releasing the sofa
+ok 83 - cancelling a seated viewer stands and walks out before releasing the sofa
+  ---
+  duration_ms: 24.8886
+  type: 'test'
+  ...
+# Subtest: an unreachable walk-up cancels without reserving or moving through the blocked barrier
+ok 84 - an unreachable walk-up cancels without reserving or moving through the blocked barrier
+  ---
+  duration_ms: 2.065
+  type: 'test'
+  ...
+# Subtest: a navigation timeout cancels before entering the seat and releases the reservation
+ok 85 - a navigation timeout cancels before entering the seat and releases the reservation
+  ---
+  duration_ms: 1.5057
+  type: 'test'
+  ...
+# Subtest: one autonomous NPC uses the same reservation and sit action with no viewers
+ok 86 - one autonomous NPC uses the same reservation and sit action with no viewers
+  ---
+  duration_ms: 132.6116
+  type: 'test'
+  ...
+# Subtest: a completed viewer clears the sofa approach so autonomous Maya can reuse the same seat
+ok 87 - a completed viewer clears the sofa approach so autonomous Maya can reuse the same seat
+  ---
+  duration_ms: 126.6208
+  type: 'test'
+  ...
+# Subtest: BAR remains available after the VIP sofa action releases its reservation
+ok 88 - BAR remains available after the VIP sofa action releases its reservation
+  ---
+  duration_ms: 18.8088
+  type: 'test'
+  ...
+# Subtest: the nightclub keeps one 2:1 floor and every zone
+ok 89 - the nightclub keeps one 2:1 floor and every zone
+  ---
+  duration_ms: 82.1625
+  type: 'test'
+  ...
+# Subtest: the overlay still has one director path and the iso club draw
+ok 90 - the overlay still has one director path and the iso club draw
+  ---
+  duration_ms: 57.4942
+  type: 'test'
+  ...
+# Subtest: the lounge corner walks one avatar onto the sofa and keeps the front apron in front
+ok 91 - the lounge corner walks one avatar onto the sofa and keeps the front apron in front
+  ---
+  duration_ms: 12.2192
+  type: 'test'
+  ...
+# Subtest: shared iso sprites exist and the corner page does not open a world director
+ok 92 - shared iso sprites exist and the corner page does not open a world director
+  ---
+  duration_ms: 200.8444
+  type: 'test'
+  ...
+# Subtest: the floor uses a fixed 2:1 projection and one camera
+ok 93 - the floor uses a fixed 2:1 projection and one camera
+  ---
+  duration_ms: 4.12
+  type: 'test'
+  ...
+# Subtest: five small avatars share the room scale and one walker uses the sofa
+ok 94 - five small avatars share the room scale and one walker uses the sofa
+  ---
+  duration_ms: 5.3576
+  type: 'test'
+  ...
+# Subtest: the isometric proof does not open a second world director
+ok 95 - the isometric proof does not open a second world director
+  ---
+  duration_ms: 119.1726
+  type: 'test'
+  ...
+# Subtest: grounded groove meets itself in position and speed
+ok 96 - grounded groove meets itself in position and speed
+  ---
+  duration_ms: 4.193
+  type: 'test'
+  ...
+# Subtest: solo camera glides out and returns to club wide
+ok 97 - solo camera glides out and returns to club wide
+  ---
+  duration_ms: 3.3441
+  type: 'test'
+  ...
+# Subtest: overlay keeps the hoodie rollback and the planted tee groove
+ok 98 - overlay keeps the hoodie rollback and the planted tee groove
+  ---
+  duration_ms: 67.958
+  type: 'test'
+  ...
+# Subtest: loopback snapshots reach a second client without replaying or summing events
+ok 99 - loopback snapshots reach a second client without replaying or summing events
+  ---
+  duration_ms: 1307.0149
+  type: 'test'
+  ...
+# Subtest: five original identities map one-to-one onto Director NPC IDs 1–5
+ok 100 - five original identities map one-to-one onto Director NPC IDs 1–5
+  ---
+  duration_ms: 3.4237
+  type: 'test'
+  ...
+# Subtest: each identity has distinct transparent idle, walk and dance sprites with normalized frame metadata
+ok 101 - each identity has distinct transparent idle, walk and dance sprites with normalized frame metadata
+  ---
+  duration_ms: 10.3492
+  type: 'test'
+  ...
+# Subtest: all 15 pose PNGs have transparent borders, visible art, and feet ending on the common anchor row
+ok 102 - all 15 pose PNGs have transparent borders, visible art, and feet ending on the common anchor row
+  ---
+  duration_ms: 921.8685
+  type: 'test'
+  ...
+# Subtest: the contact sheet is present and the isolated preview renders actor poses from Director projections
+ok 103 - the contact sheet is present and the isolated preview renders actor poses from Director projections
+  ---
+  duration_ms: 6.3944
+  type: 'test'
+  ...
+# Subtest: crowd benchmarks keep the social lounge zones at 5, 10, and 20
+ok 104 - crowd benchmarks keep the social lounge zones at 5, 10, and 20
+  ---
+  duration_ms: 16.7283
+  type: 'test'
+  ...
+# Subtest: a full floor rotates the wait list and keeps the spotlight
+ok 105 - a full floor rotates the wait list and keeps the spotlight
+  ---
+  duration_ms: 8.1318
+  type: 'test'
+  ...
+# Subtest: appearance parts ignore display names and stay on the shared dancer
+ok 106 - appearance parts ignore display names and stay on the shared dancer
+  ---
+  duration_ms: 1.3425
+  type: 'test'
+  ...
+# Subtest: the shared dance articulates opposite limbs on the beat
+ok 107 - the shared dance articulates opposite limbs on the beat
+  ---
+  duration_ms: 7.4303
+  type: 'test'
+  ...
+# Subtest: a DEMO comment is spoken by that viewer and names stay sanitized
+ok 108 - a DEMO comment is spoken by that viewer and names stay sanitized
+  ---
+  duration_ms: 43.8324
+  type: 'test'
+  ...
+# Subtest: a DEMO join is the spotlight and stays inside the drawn crowd
+ok 109 - a DEMO join is the spotlight and stays inside the drawn crowd
+  ---
+  duration_ms: 5.075
+  type: 'test'
+  ...
+# Subtest: lounge paths stay on the walkable floor and avatars move independently
+ok 110 - lounge paths stay on the walkable floor and avatars move independently
+  ---
+  duration_ms: 30.7016
+  type: 'test'
+  ...
+# Subtest: one avatar set exposes three poses without a skeleton
+ok 111 - one avatar set exposes three poses without a skeleton
+  ---
+  duration_ms: 1.6904
+  type: 'test'
+  ...
+# Subtest: studio can request the crowd benchmarks without a second director
+ok 112 - studio can request the crowd benchmarks without a second director
+  ---
+  duration_ms: 100.9414
+  type: 'test'
+  ...
+# Subtest: v0.3 cast stays at 20 and autonomous world activity still runs
+ok 113 - v0.3 cast stays at 20 and autonomous world activity still runs
+  ---
+  duration_ms: 9.2769
+  type: 'test'
+  ...
+# Subtest: normalized mock Gifts use explicit mock IDs and never carry price fields
+ok 114 - normalized mock Gifts use explicit mock IDs and never carry price fields
+  ---
+  duration_ms: 7.9268
+  type: 'test'
+  ...
+# Subtest: duplicate event IDs trigger once and unknown Gift IDs cannot choose an effect
+ok 115 - duplicate event IDs trigger once and unknown Gift IDs cannot choose an effect
+  ---
+  duration_ms: 1.3466
+  type: 'test'
+  ...
+# Subtest: event normalizer enforces lengths, required streak flag, and no money metadata
+ok 116 - event normalizer enforces lengths, required streak flag, and no money metadata
+  ---
+  duration_ms: 2.0197
+  type: 'test'
+  ...
+# Subtest: Gift events are scheduled ahead of Chat without bypassing the Director
+ok 117 - Gift events are scheduled ahead of Chat without bypassing the Director
+  ---
+  duration_ms: 5.9296
+  type: 'test'
+  ...
+# Subtest: 100 synthetic events stay within the queue cap and do not throw
+ok 118 - 100 synthetic events stay within the queue cap and do not throw
+  ---
+  duration_ms: 51.5751
+  type: 'test'
+  ...
+# Subtest: Pause freezes world time; manual Stop clears scheduled work
+ok 119 - Pause freezes world time; manual Stop clears scheduled work
+  ---
+  duration_ms: 1.37
+  type: 'test'
+  ...
+# Subtest: viewer takeovers reuse slots and never grow beyond 20 characters
+ok 120 - viewer takeovers reuse slots and never grow beyond 20 characters
+  ---
+  duration_ms: 11.4147
+  type: 'test'
+  ...
+# Subtest: AudioDirector Stop cancels speech, clears its timer, mutes, and closes Web Audio
+ok 121 - AudioDirector Stop cancels speech, clears its timer, mutes, and closes Web Audio
+  ---
+  duration_ms: 3.2548
+  type: 'test'
+  ...
+# Subtest: accepted gifts are acknowledged in order and are never the overflow victim
+ok 122 - accepted gifts are acknowledged in order and are never the overflow victim
+  ---
+  duration_ms: 3.286
+  type: 'test'
+  ...
+# Subtest: a queue-full Gift can retry with its same event ID after capacity frees
+ok 123 - a queue-full Gift can retry with its same event ID after capacity frees
+  ---
+  duration_ms: 2.3312
+  type: 'test'
+  ...
+# Subtest: overlay snapshots replace state and do not replay gift counts or speech
+ok 124 - overlay snapshots replace state and do not replay gift counts or speech
+  ---
+  duration_ms: 1.2587
+  type: 'test'
+  ...
+# Subtest: DJ speech stays on the selected program output and the same cue plays once
+ok 125 - DJ speech stays on the selected program output and the same cue plays once
+  ---
+  duration_ms: 2.4697
+  type: 'test'
+  ...
+# Subtest: public overlay has only stage elements; transport and audio controls live in console
+ok 126 - public overlay has only stage elements; transport and audio controls live in console
+  ---
+  duration_ms: 145.8689
+  type: 'test'
+  ...
+# Subtest: mock Gift puts one DEMO spotlight on stage and the club is drawn, not pasted
+ok 127 - mock Gift puts one DEMO spotlight on stage and the club is drawn, not pasted
+  ---
+  duration_ms: 52.4712
+  type: 'test'
+  ...
+# Subtest: the studio embeds the public overlay and the existing console director
+ok 128 - the studio embeds the public overlay and the existing console director
+  ---
+  duration_ms: 44.2852
+  type: 'test'
+  ...
+# Subtest: duplicate DEMO gift is ignored and a no-viewer hold is a console guard
+ok 129 - duplicate DEMO gift is ignored and a no-viewer hold is a console guard
+  ---
+  duration_ms: 37.7058
+  type: 'test'
+  ...
+# Subtest: gift focus is temporary and the party returns to club wide
+ok 130 - gift focus is temporary and the party returns to club wide
+  ---
+  duration_ms: 32.6763
+  type: 'test'
+  ...
+# Subtest: autonomous groove, pause, resume, and stop stay on one director
+ok 131 - autonomous groove, pause, resume, and stop stay on one director
+  ---
+  duration_ms: 4.4029
+  type: 'test'
+  ...
+# Subtest: tikfinity url is loopback only and the policy stays bounded
+ok 132 - tikfinity url is loopback only and the policy stays bounded
+  ---
+  duration_ms: 2.5699
+  type: 'test'
+  ...
+# Subtest: a disabled adapter never constructs a socket
+ok 133 - a disabled adapter never constructs a socket
+  ---
+  duration_ms: 94.5752
+  type: 'test'
+  ...
+# Subtest: gift streaks coalesce, duplicate frames are visible, and prices stay off the event
+ok 134 - gift streaks coalesce, duplicate frames are visible, and prices stay off the event
+  ---
+  duration_ms: 6.0321
+  type: 'test'
+  ...
+# Subtest: a non-streak gift and a numeric repeat end each become one final event
+ok 135 - a non-streak gift and a numeric repeat end each become one final event
+  ---
+  duration_ms: 0.8196
+  type: 'test'
+  ...
+# Subtest: an idle streak and the 33rd open streak each get one fallback acknowledgement
+ok 136 - an idle streak and the 33rd open streak each get one fallback acknowledgement
+  ---
+  duration_ms: 8.8132
+  type: 'test'
+  ...
+# Subtest: malformed payloads and unsupported events do not throw or become gifts
+ok 137 - malformed payloads and unsupported events do not throw or become gifts
+  ---
+  duration_ms: 1.8715
+  type: 'test'
+  ...
+# Subtest: reconnects stay on loopback, stop at eight attempts, and a disable opens nothing else
+ok 138 - reconnects stay on loopback, stop at eight attempts, and a disable opens nothing else
+  ---
+  duration_ms: 16.0775
+  type: 'test'
+  ...
+# Subtest: chat is sanitized before it can be spoken, and the roster stays at 20
+ok 139 - chat is sanitized before it can be spoken, and the roster stays at 20
+  ---
+  duration_ms: 21.7324
+  type: 'test'
+  ...
+# Subtest: queue overflow keeps a bounded fallback and never drops an accepted gift quietly
+ok 140 - queue overflow keeps a bounded fallback and never drops an accepted gift quietly
+  ---
+  duration_ms: 6.0499
+  type: 'test'
+  ...
+# Subtest: stop clears open streaks, queued adapter events, playback, and speech
+ok 141 - stop clears open streaks, queued adapter events, playback, and speech
+  ---
+  duration_ms: 3.5629
+  type: 'test'
+  ...
+# Subtest: mock events still ingest beside an adapter that is not connected
+ok 142 - mock events still ingest beside an adapter that is not connected
+  ---
+  duration_ms: 1.0268
+  type: 'test'
+  ...
+# Subtest: streak repeat counts stay cumulative and a reconnect replay does not play twice
+ok 143 - streak repeat counts stay cumulative and a reconnect replay does not play twice
+  ---
+  duration_ms: 1.6764
+  type: 'test'
+  ...
+# Subtest: an acknowledged gift is never marked played, and playback is a separate audit phase
+ok 144 - an acknowledged gift is never marked played, and playback is a separate audit phase
+  ---
+  duration_ms: 0.8272
+  type: 'test'
+  ...
+# Subtest: the overlay stays free of owner controls and the adapter checkbox defaults off
+ok 145 - the overlay stays free of owner controls and the adapter checkbox defaults off
+  ---
+  duration_ms: 5.292
+  type: 'test'
+  ...
+1..145
+# tests 145
+# suites 0
+# pass 145
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18705.4995

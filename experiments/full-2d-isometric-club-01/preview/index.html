@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12091c">
+  <title>No Chill Club · isolated 2D broadcast preview</title>
+  <style>
+    :root{color-scheme:dark;font:14px/1.45 system-ui,sans-serif;background:#10091b;color:#faedff}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#10091b}
+    main{display:flex;align-items:flex-start;justify-content:center;gap:16px;padding:0}
+    .broadcast{position:relative;width:min(100vw,calc(100vh * 9 / 16));flex:none;aspect-ratio:9/16;background:#160923;overflow:hidden}
+    canvas{display:block;width:100%;height:100%;image-rendering:auto}
+    aside{width:310px;max-width:calc(100vw - 20px);margin:12px;padding:14px;border:1px solid #633782;border-radius:14px;background:#1a1025;box-shadow:0 0 22px #54167866}
+    h1{font-size:18px;margin:0 0 4px}p{margin:8px 0;color:#e5d1ef}.flow{font-size:12px;color:#d1b6e2}
+    button{margin:4px 2px;padding:8px 10px;border:1px solid #8f57ad;border-radius:10px;background:#321340;color:#fff;font:inherit;cursor:pointer}
+    button.primary{border-color:#ffbd47;background:linear-gradient(110deg,#5d226a,#351540);font-weight:700}
+    button:hover{filter:brightness(1.2)}button:disabled{opacity:.55;cursor:wait}
+    .evidence-link{display:inline-block;margin:4px 2px;padding:8px 10px;border:1px solid #e6b84e;border-radius:10px;background:#38260e;color:#fff1b4;text-decoration:none;font:inherit}
+    .evidence-link[hidden]{display:none}
+    .buttons{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0}
+    #status{min-height:72px;padding:10px;border-radius:10px;background:#120b19;border:1px solid #443052;color:#fff;font-variant-numeric:tabular-nums}
+    #metrics{font-variant-numeric:tabular-nums;color:#ffd36c}small{color:#c6abda}
+    #event-feed{min-height:68px;max-height:132px;overflow:auto;padding-left:22px;color:#f7dffc;font-size:12px}
+    #mobile-controls{display:none}
+    @media(max-width:700px){main{display:block}.broadcast{width:min(100vw,calc(100dvh * 9 / 16));height:min(100dvh,calc(100vw * 16 / 9));margin:0 auto;aspect-ratio:9/16}aside{margin:10px auto;width:calc(100vw - 20px)}#mobile-controls{position:absolute;display:flex;gap:4px;left:6px;right:6px;bottom:max(8px,env(safe-area-inset-bottom));justify-content:center;padding:6px;border:1px solid #c94bfa99;border-radius:18px;background:#190a2bd9;backdrop-filter:blur(8px)}#mobile-controls button{margin:0;padding:6px 9px;font-size:12px;white-space:nowrap}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="broadcast" aria-label="No Chill Club mock broadcast">
+      <canvas id="club" width="1080" height="1920" aria-label="2D isometric No Chill Club with five autonomous NPCs and a mock viewer"></canvas>
+      <nav id="mobile-controls" aria-label="Mock event controls">
+        <button id="mobile-replay" class="primary">JOIN → BAR</button>
+        <button id="mobile-join">JOIN</button>
+        <button id="mobile-bar">BAR</button>
+        <button id="mobile-gift">GIFT</button>
+      </nav>
+    </section>
+    <aside>
+      <h1>No Chill Club · 2D preview</h1>
+      <p class="flow">Mock gateway → existing World Director → viewer actor → real navigation → BAR interaction → resume. Five autonomous Director NPCs keep moving with zero viewers.</p>
+      <div class="buttons">
+        <button class="primary" id="replay">Replay JOIN → BAR → RESUME</button>
+        <button id="join">Mock JOIN</button><button id="bar">Mock BAR comment</button>
+      </div>
+      <div class="buttons">
+        <button id="gift-solo">Mock Gift · Solo</button>
+        <button id="gift-party">Mock Gift · Party</button>
+        <button id="gift-chaos">Mock Gift · Chaos</button>
+      </div>
+      <div class="buttons">
+        <button id="capture-360">Save 360×640 PNG</button>
+        <button id="capture-1080">Save 1080×1920 PNG</button>
+        <button id="record">Record 15s full replay</button>
+        <button id="trace">Save motion trace</button>
+      </div>
+      <div class="buttons" id="evidence-downloads" aria-live="polite">
+        <a class="evidence-link" id="download-360" hidden>Download 360×640 PNG</a>
+        <a class="evidence-link" id="download-1080" hidden>Download 1080×1920 PNG</a>
+        <a class="evidence-link" id="download-video" hidden>Download 15s replay WebM</a>
+        <a class="evidence-link" id="download-trace" hidden>Download motion trace JSON</a>
+      </div>
+      <p id="status" role="status">Loading approved scene and existing Director…</p>
+      <p id="metrics">Frame interval ms: collecting…</p>
+      <p id="evidence-status" role="status">Browser captures save under preview/evidence/.</p>
+      <small>All incoming events are local mock data. No TikTok LIVE connection or external service is used. Static balcony figures remain part of approved environment artwork; only the five floor NPCs are simulated actors.</small>
+      <h2 style="font-size:14px;margin:12px 0 0">Mock event gateway</h2>
+      <ol id="event-feed" aria-live="polite"><li>Waiting for a local mock event.</li></ol>
+      <small>Viewer identity is stable by provider ID; the circular profile photo is rendered as the viewer's actual head.</small>
+    </aside>
+  </main>
+  <script type="module" src="./scene.mjs?v=full-2d-isometric-club-01"></script>
+</body>
+</html>

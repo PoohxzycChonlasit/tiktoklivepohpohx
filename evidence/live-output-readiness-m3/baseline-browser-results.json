@@ -1,0 +1,113 @@
+{
+  "test": "independent-browser-processes",
+  "port": 4174,
+  "viewport": {
+    "width": 1080,
+    "height": 1920
+  },
+  "steps": [
+    {
+      "name": "Start",
+      "owner": "▶ RUNNING",
+      "overlay": "AUTOPILOT ON"
+    },
+    {
+      "name": "Pause + refresh recovery",
+      "overlay": "PAUSED",
+      "giftCountBefore": 1,
+      "giftCountAfter": 1,
+      "noDuplicate": true
+    },
+    {
+      "name": "100-event burst",
+      "received": 101,
+      "accepted": 91,
+      "processed": 1,
+      "queue": "80 / 80",
+      "overflowAndDisplacement": "10 / 10"
+    },
+    {
+      "name": "Stop",
+      "overlay": "READY TO PLAY",
+      "ownerStopDisabled": true,
+      "loggedGiftCancellation": true,
+      "ownerRoute": "OVERLAY CONNECTED · AUDIO ON OVERLAY"
+    }
+  ],
+  "layout": {
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "right": 1080,
+      "bottom": 1920,
+      "fontSize": "16px"
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1920,
+      "right": 1080,
+      "bottom": 1920,
+      "fontSize": "16px"
+    },
+    "top": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 567.5,
+      "right": 1080,
+      "bottom": 567.5,
+      "fontSize": "16px"
+    },
+    "hud": {
+      "x": 45,
+      "y": 92,
+      "width": 990,
+      "height": 278.5,
+      "right": 1035,
+      "bottom": 370.5,
+      "fontSize": "16px"
+    },
+    "bottom": {
+      "x": 0,
+      "y": 1540.5,
+      "width": 1080,
+      "height": 379.5,
+      "right": 1080,
+      "bottom": 1920,
+      "fontSize": "16px"
+    },
+    "keyFonts": {
+      ".live-stamp": "35px",
+      ".top-hint": "27.5px",
+      ".lounge-title": "27.5px",
+      ".lounge-meters div": "20px",
+      ".lounge-actions span": "20px",
+      ".lounge-cards small": "17.5px",
+      ".lounge-cards strong": "22.5px",
+      ".crowd-note": "25px",
+      ".stage-nameplate": "32.5px",
+      ".subtitle-body p": "37.5px",
+      ".lounge-instruction": "22.5px",
+      ".bottom-strip": "27.5px"
+    },
+    "ownerControlCount": 0,
+    "rosterLabel": "20 / 20"
+  },
+  "processIds": {
+    "owner": 6220,
+    "overlay": 17480
+  },
+  "files": [
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/baseline-overlay-1080x1920.png",
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/baseline-owner-console.png",
+    "F:/Projects/tiktoklivepohpohx/evidence/live-output-readiness-m3/baseline-overlay-stopped-1080x1920.png"
+  ]
+}

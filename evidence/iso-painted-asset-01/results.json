@@ -1,0 +1,17 @@
+{
+  "mission": "ISO-PAINTED-ASSET-01",
+  "method": "A painted isometric sprites",
+  "methodB": "rejected for this direction",
+  "approved": false,
+  "sourceArtBlocker": "The floor/wall swatch is one painted corner. A color split punches holes through the checker and the plaster. A horizontal cut leaves the rear floor on the wall layer. The intact shell is the ground art.",
+  "failedSplits": [
+    "design/iso-pipeline/method-a/split-failed-floor.png",
+    "design/iso-pipeline/method-a/split-failed-wall.png"
+  ],
+  "walk": { "time": 1.29, "state": "WALKING", "gx": 0.24, "gy": 3.2 },
+  "sit": { "time": 6.04, "state": "SITTING", "gx": -1.81, "gy": 1.21 },
+  "zoom": 1.2,
+  "chairRequests": 1,
+  "paint": { "view": "1080x1920", "n": 227, "p50ms": 0.2, "p95ms": 0.6, "note": "blit time, not a frame rate" },
+  "tests": "49 passed"
+}

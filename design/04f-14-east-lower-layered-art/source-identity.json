@@ -1,0 +1,203 @@
+{
+  "identity": "local-04f-14-east-lower-layered-art-d82026bbd668d76f861a67a014ef2fa2455e19d0f39003faa7d3e34d40758410",
+  "created": "2026-11-19",
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "worktreeAtMissionStart": "65 dirty status entries; preserved",
+  "scope": "design/04f-14-east-lower-layered-art plus CHECKPOINT.md",
+  "sourceIdentityMethod": "SHA-256 over sorted repository-relative path and file SHA-256 pairs",
+  "inputsAndEvidence": [
+    {
+      "path": "design/04f-14-east-lower-layered-art/assets/generated/01-rear-wall.png",
+      "bytes": 2020564,
+      "sha256": "4521A662A3E49943CD355A292C9B78709ABC5B73243F249BC9091CD8276811D6"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/assets/generated/02-windows-illumination.png",
+      "bytes": 1119637,
+      "sha256": "78575057E7583372CE53BEC3CBF5191BE09A09E54F06FC9DDE367C8127B2321B"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/assets/generated/03-standing-deck.png",
+      "bytes": 573316,
+      "sha256": "26C000064B2BA37DF001F3837D50803FE54A5C9C941D5807CF73AB3B527B859C"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/assets/generated/04-structural-fascia.png",
+      "bytes": 747098,
+      "sha256": "244BE02B39495FDEA5DAADF9888176E899A40892452DC093BD5B414EF801051A"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/assets/generated/05-ornamental-front-rail.png",
+      "bytes": 649025,
+      "sha256": "E07D1919A025F0044CC12205E91F80E026A2D4CE759E05CC17948FE222EF9642"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/assets/generated/06-foreground-occlusion-trim.png",
+      "bytes": 462470,
+      "sha256": "38728F5EA848F81EB307DBB9B7FECA60EA98B783B17065351F746D9C7B5DEE42"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/capture-server.mjs",
+      "bytes": 3499,
+      "sha256": "9635B277649F18765C4E692F6BC0DC68D082D4AA03C2EE4F6F35E0AC2086D94D"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/layer-01-rear-wall-941x1672.png",
+      "bytes": 80369,
+      "sha256": "F469CE723FC85A7688527E9C13017941348A7B8137046373A9FAC1C673A35DA7"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/layer-02-windows-illumination-941x1672.png",
+      "bytes": 65989,
+      "sha256": "B12A038A16EF40442E91250995AADB189396B1D3D41D985F306F4B8B8E5AF217"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/layer-03-standing-deck-941x1672.png",
+      "bytes": 66737,
+      "sha256": "1F3D887A501A7F74AE224854E01BE506F2A0D3AAE67F8E222346A2F01B3A23AA"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/layer-04-structural-fascia-941x1672.png",
+      "bytes": 50016,
+      "sha256": "13A350B94222EAF26B7C3F3C2589002875809CE7A350D522F0C7869818D3DC2E"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/layer-05-ornamental-front-rail-941x1672.png",
+      "bytes": 50380,
+      "sha256": "6FDE98A35762FC49DF8012431BE5A8A211B8B0A86649FABCA0185DCEBE4E379B"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/layer-06-foreground-occlusion-trim-941x1672.png",
+      "bytes": 45045,
+      "sha256": "DDC219AC5BF5E2944A0718099ECBF9E93267CB6FE0FF567B7C0719531913CE14"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-actors-current-closeup-873x660.png",
+      "bytes": 258375,
+      "sha256": "48E214774E6466DE3FBF156E38D1B392B86956BE995DE9DE00033A3DFD1D7093"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-actors-design-alt-closeup-873x660.png",
+      "bytes": 258432,
+      "sha256": "A82F265977EEDE1EE66291115807BC5959A3D10079AC81640C32E2B6F9160E54"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-anchor-deck-rail-debug-873x660.png",
+      "bytes": 259376,
+      "sha256": "F893DBF75D9DF0F14AADD797E4A43C780D9FA0F078D4CAC399B9AACE9404EFAA"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-assembled-east-lower-without-guests-873x660.png",
+      "bytes": 848579,
+      "sha256": "F718DC7D13528B332B5FA21563C50629ADB4C0FB77F3909ED26015770596D66E"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-current-vs-alt-actors-closeup-1746x660.png",
+      "bytes": 349298,
+      "sha256": "1AE17DE3A7689ED7AB51698670CDC2276409CCC0F7FD7F0B74258706EF46D6C8"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-full-club-master-1080x1920.png",
+      "bytes": 5186701,
+      "sha256": "8EF1DCEE5C0F9FB8C84B587B5BA591F9E51DC8ED69302AC0D3D413617CBD4125"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-full-club-master-vs-proposed-2160x1920.png",
+      "bytes": 5805503,
+      "sha256": "2D2C755F2315210538D7A747E34417AB497AA1362DAB4507C5EC0494B754EE32"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-full-club-proposed-1080x1920.png",
+      "bytes": 5197589,
+      "sha256": "1F19E6FCA1CF4FBA8EC4164A763CEA944D3506C4AFE4ACDA1404AB1364A8F590"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-master-vs-proposed-closeup-1746x660.png",
+      "bytes": 417291,
+      "sha256": "2C408D7256E998DCB0BD178FEC34B2C07741DA3EF43253B710C6B83FF15E9D2A"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-mobile-master-360x640.png",
+      "bytes": 654523,
+      "sha256": "03C4C2055EF2F0719CD36C72B66893B084FD2179AB5227AFF7D3A093B1EB774F"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-mobile-master-vs-proposed-720x640.png",
+      "bytes": 694401,
+      "sha256": "19FB2C5A3A88F1F1741D3AA40D906996F64F4803C5437D710E729D7226E85C26"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-mobile-proposed-360x640.png",
+      "bytes": 655206,
+      "sha256": "E57EBB6CC4CC05A33CEB97E8FD5AC02A96FDD24F1B7B7C56D876B94FFB9358DF"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-proposed-over-master-no-added-actors-1080x1920.png",
+      "bytes": 5196697,
+      "sha256": "F676482512B6EFB8C6DFBDAD3821911B15E9A196940AC26BFBEFB2705205F182"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/evidence/ncc14-proposed-over-master-no-added-actors-closeup-873x660.png",
+      "bytes": 258122,
+      "sha256": "4CDEDD5E9BB50E7FC99C2AAC335AABE33C58A1F158B088BDFA823A0D70469048"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/exports/assembled-east-lower-architecture-transparent-941x1672.png",
+      "bytes": 103829,
+      "sha256": "2632B1CB2D78875D040B97AD6BD0BBD726D5CEA1F801AE954947B6FD181A1682"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/layer-manifest.json",
+      "bytes": 4996,
+      "sha256": "7BD4FB3321E9DB86835A0E7A31A6687D0B55B66A453FD0BB507D588A8F9AC443"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/mockup.html",
+      "bytes": 2156,
+      "sha256": "7C005BDB4BAE2944C28C9EA5E6CE420E093F9F61479ADB3F3E2BA322957D8C88"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/mockup.mjs",
+      "bytes": 10618,
+      "sha256": "3362191010A743E0B148C384C79EDB6B37FAF955C8B841567F751A8A0C8D0B65"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/prompts-and-layers.md",
+      "bytes": 3474,
+      "sha256": "72D0EA7140F0A788AE26D243990A72A22DED358728C5F3CA88EA201182E7955B"
+    },
+    {
+      "path": "design/04f-14-east-lower-layered-art/README.md",
+      "bytes": 3288,
+      "sha256": "AF1D3C2A63941038864345B71C4F88F85E0BBA2C6A3FB98225B191355EAF7E93"
+    },
+    {
+      "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+      "bytes": 4157176,
+      "sha256": "A27E4A765DA97F78A65866D6D59AEE4E6C064B9327A3034EBC1E7285E4E7C608"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+      "bytes": 151282,
+      "sha256": "96AB05E626AFBA60F7C067CE52942666E9DC3C2A2A644B9337EB150797486952"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+      "bytes": 38167,
+      "sha256": "1E31FC344325A327F0702B118266DDB95D20371AC2ADB185DF495ED39D5BE18D"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+      "bytes": 95713,
+      "sha256": "3750960EB68280DD167AE0920BBC0EEBC5B25C91543131D5C8D9E6B7C69446F9"
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+      "bytes": 33065,
+      "sha256": "01218D3D7352507071CBAD906D3F6A4A9ABE60AA7B6393097A35D1B0A65AB67C"
+    }
+  ],
+  "runtimeFilesModified": [],
+  "regressionTests": "NOT RUN: design-only art task",
+  "browser": "Local static design board; 19 original PNG exports plus transparent composite and close-up derived from six aligned raster layers; no runtime simulation"
+}

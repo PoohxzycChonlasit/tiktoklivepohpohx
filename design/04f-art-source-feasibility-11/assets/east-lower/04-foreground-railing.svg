@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<title>East Lower | single foreground railing</title>
+<desc>One open gold and magenta railing aligned to the source isometric front edge. It is composited after the two character sprites.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff9636"/><stop offset=".38" stop-color="#fff39a"/><stop offset=".7" stop-color="#ffc34e"/><stop offset="1" stop-color="#ff9a36"/></linearGradient>
+ <linearGradient id="post" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffcf54"/><stop offset=".28" stop-color="#682684"/><stop offset=".72" stop-color="#44155c"/><stop offset="1" stop-color="#ffe074"/></linearGradient>
+ <filter id="railGlow" x="-.08" y="-.5" width="1.16" height="2"><feGaussianBlur stdDeviation="1.05" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g id="single-front-rail">
+ <path d="M690 442 941 492" fill="none" stroke="#241038" stroke-width="4"/>
+ <path d="M690 419 941 469" fill="none" stroke="#49135d" stroke-width="5"/>
+ <path d="M690 418 941 468" fill="none" stroke="url(#gold)" stroke-width="2.35" filter="url(#railGlow)"/>
+ <path d="M690 442 941 492" fill="none" stroke="#ed39df" stroke-width="1.8" filter="url(#railGlow)"/>
+ <path d="M690 440 941 490" fill="none" stroke="#ffe582" stroke-width=".85"/>
+ <g fill="none" stroke="#d7963f" stroke-width=".55" opacity=".9">
+  <path d="M701 421 711 423 711 438 701 436Z M726 426 736 428 736 443 726 441Z M751 431 761 433 761 448 751 446Z M776 436 786 438 786 453 776 451Z M801 441 811 443 811 458 801 456Z M826 446 836 448 836 463 826 461Z M851 451 861 453 861 468 851 466Z M876 456 886 458 886 473 876 471Z M901 461 911 463 911 478 901 476Z M926 466 936 468 936 483 926 481Z"/>
+  <path d="M704 430l2-4 2 4-2 4Z M729 435l2-4 2 4-2 4Z M754 440l2-4 2 4-2 4Z M779 445l2-4 2 4-2 4Z M804 450l2-4 2 4-2 4Z M829 455l2-4 2 4-2 4Z M854 460l2-4 2 4-2 4Z M879 465l2-4 2 4-2 4Z M904 470l2-4 2 4-2 4Z M929 475l2-4 2 4-2 4Z"/>
+ </g>
+ <g stroke-linecap="round">
+  <path d="M690 419 690 442M715.1 424 715.1 447M740.2 429 740.2 452M765.3 434 765.3 457M790.4 439 790.4 462M815.5 444 815.5 467M840.6 449 840.6 472M865.7 454 865.7 477M890.8 459 890.8 482M915.9 464 915.9 487M941 469 941 492" stroke="#321149" stroke-width="2.65"/>
+  <path d="M690 419 690 442M715.1 424 715.1 447M740.2 429 740.2 452M765.3 434 765.3 457M790.4 439 790.4 462M815.5 444 815.5 467M840.6 449 840.6 472M865.7 454 865.7 477M890.8 459 890.8 482M915.9 464 915.9 487M941 469 941 492" stroke="url(#post)" stroke-width="1.55"/>
+ </g>
+</g>
+</svg>

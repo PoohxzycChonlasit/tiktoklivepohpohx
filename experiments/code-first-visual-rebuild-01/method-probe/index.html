@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NO CHILL CLUB — method probe</title>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "../../procedural-club-poc-01/vendor/three.module.js"
+    }
+  }
+  </script>
+  <style>
+    html, body { margin: 0; height: 100%; background: #4a3148; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    #mark {
+      position: absolute; top: 2.4vh; left: 0; right: 0; margin: 0;
+      text-align: center; letter-spacing: 0.28em;
+      font: 700 clamp(11px, 1.6vh, 20px)/1 "Segoe UI", sans-serif;
+      color: #f0d48a; pointer-events: none;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <p id="mark">NO CHILL CLUB</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

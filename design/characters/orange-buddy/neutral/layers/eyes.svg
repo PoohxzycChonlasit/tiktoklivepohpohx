@@ -1,0 +1,4 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="450" height="540" viewBox="10 170 450 540">
+  <title>eyes.svg</title>
+  <g id="eyes" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"><path id="eye-left" d="M 158 302 C 170 276 206 276 218 302"/><g transform="translate(472 0) scale(-1 1)"><path id="eye-right" d="M 158 302 C 170 276 206 276 218 302"/></g></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <defs>
+    <linearGradient id="masonry" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35134e"/>
+      <stop offset=".56" stop-color="#27103f"/>
+      <stop offset="1" stop-color="#190b30"/>
+    </linearGradient>
+    <pattern id="blocks" width="34" height="18" patternUnits="userSpaceOnUse" patternTransform="skewY(11)">
+      <path d="M0 0H34M0 9H34M0 0V9M17 9V18M34 0V9" fill="none" stroke="#d35ce8" stroke-opacity=".2" stroke-width=".8"/>
+      <circle cx="7" cy="4" r=".7" fill="#71eaff" fill-opacity=".22"/>
+      <circle cx="26" cy="13" r=".7" fill="#ffd46c" fill-opacity=".2"/>
+    </pattern>
+    <linearGradient id="seam" x1="0" y1="0" x2="1" y2=".3">
+      <stop offset="0" stop-color="#45dff4"/>
+      <stop offset=".52" stop-color="#fb3ceb"/>
+      <stop offset="1" stop-color="#ffca45"/>
+    </linearGradient>
+  </defs>
+  <!-- Registered to the existing upper bay sill; this opaque authored
+       masonry band removes the baked lower-bay rail/window pixels beneath
+       the replacement assembly without masking neighboring floors. -->
+  <path d="M680 351 L941 403 L941 446 L703 399 Z" fill="url(#masonry)" stroke="#130920" stroke-width="2"/>
+  <path d="M680 351 L941 403 L941 446 L703 399 Z" fill="url(#blocks)"/>
+  <path d="M680 351 L941 403" fill="none" stroke="url(#seam)" stroke-opacity=".72" stroke-width="2"/>
+  <path d="M687 365 L930 413 M686 380 L918 426" fill="none" stroke="#f042de" stroke-opacity=".18" stroke-width="1"/>
+  <path d="M719 358 L726 403 M762 367 L769 412 M805 376 L812 420 M848 384 L855 429 M891 393 L898 437" fill="none" stroke="#10091e" stroke-opacity=".58" stroke-width="1.5"/>
+</svg>

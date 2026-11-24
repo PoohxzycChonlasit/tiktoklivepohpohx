@@ -1,0 +1,156 @@
+{
+  "mission": "STANDING-CLUB-100-PHYSICS-ENTRANCE-04",
+  "simulationSeconds": 30,
+  "deltaSeconds": 0.1,
+  "results": [
+    {
+      "targetPhysicalActors": 5,
+      "npcActors": 5,
+      "viewerActors": 0,
+      "activeActors": 5,
+      "movedActors": 3,
+      "movedDistanceWorldUnits": 18.816,
+      "collisionViolations": 0,
+      "minimumPairDistance": 2.8284,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 6,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN",
+        "CLOSING"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [],
+      "noMovementActorIds": [
+        1,
+        2
+      ],
+      "advanceFrameMs": {
+        "p50": 0.016,
+        "p95": 0.07,
+        "p99": 0.285,
+        "max": 0.547
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "seed": 261
+    },
+    {
+      "targetPhysicalActors": 20,
+      "npcActors": 19,
+      "viewerActors": 1,
+      "activeActors": 20,
+      "movedActors": 18,
+      "movedDistanceWorldUnits": 98.642,
+      "collisionViolations": 0,
+      "minimumPairDistance": 0.6582,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 20,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [
+        "requested",
+        "waiting",
+        "navigating",
+        "completed",
+        "resumed"
+      ],
+      "noMovementActorIds": [
+        1,
+        2
+      ],
+      "advanceFrameMs": {
+        "p50": 0.042,
+        "p95": 0.376,
+        "p99": 2.24,
+        "max": 9.146
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "seed": 288
+    },
+    {
+      "targetPhysicalActors": 50,
+      "npcActors": 49,
+      "viewerActors": 1,
+      "activeActors": 50,
+      "movedActors": 48,
+      "movedDistanceWorldUnits": 342.225,
+      "collisionViolations": 0,
+      "minimumPairDistance": 0.6267,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 50,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [
+        "requested",
+        "waiting",
+        "navigating",
+        "completed",
+        "resumed"
+      ],
+      "noMovementActorIds": [
+        1,
+        2
+      ],
+      "advanceFrameMs": {
+        "p50": 0.1,
+        "p95": 3.656,
+        "p99": 13.707,
+        "max": 23.729
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "seed": 336
+    },
+    {
+      "targetPhysicalActors": 100,
+      "npcActors": 99,
+      "viewerActors": 1,
+      "activeActors": 100,
+      "movedActors": 92,
+      "movedDistanceWorldUnits": 184.729,
+      "collisionViolations": 0,
+      "minimumPairDistance": 0.6212,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 100,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [
+        "requested",
+        "waiting",
+        "navigating",
+        "completed",
+        "resumed"
+      ],
+      "noMovementActorIds": [
+        1,
+        2,
+        22,
+        28,
+        59,
+        63,
+        68,
+        78
+      ],
+      "advanceFrameMs": {
+        "p50": 0.191,
+        "p95": 5.719,
+        "p99": 19.83,
+        "max": 60.934
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "seed": 409
+    }
+  ]
+}

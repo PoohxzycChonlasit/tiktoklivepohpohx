@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: standing preview registers three solid cocktail groups and walk-up interaction anchors
+ok 1 - standing preview registers three solid cocktail groups and walk-up interaction anchors
+  ---
+  duration_ms: 26.2892
+  type: 'test'
+  ...
+# Subtest: new standing scene does not load or draw legacy seating layers or register a seat layout
+ok 2 - new standing scene does not load or draw legacy seating layers or register a seat layout
+  ---
+  duration_ms: 15.6892
+  type: 'test'
+  ...
+# Subtest: the isolated Director config keeps only standing dance activities and no seat state can be created
+ok 3 - the isolated Director config keeps only standing dance activities and no seat state can be created
+  ---
+  duration_ms: 83.2253
+  type: 'test'
+  ...
+# Subtest: walk cycle has eight distinct articulated poses and phase advances only after world movement
+ok 4 - walk cycle has eight distinct articulated poses and phase advances only after world movement
+  ---
+  duration_ms: 1.1947
+  type: 'test'
+  ...
+# Subtest: all eight isometric movement directions classify separately
+ok 5 - all eight isometric movement directions classify separately
+  ---
+  duration_ms: 1.1868
+  type: 'test'
+  ...
+# Subtest: dance library has twelve distinct clips with multi-pose joint variation
+ok 6 - dance library has twelve distinct clips with multi-pose joint variation
+  ---
+  duration_ms: 20.0407
+  type: 'test'
+  ...
+# Subtest: standing table and bar routes preserve furniture blocks without actor queue blockers
+ok 7 - standing table and bar routes preserve furniture blocks without actor queue blockers
+  ---
+  duration_ms: 5.0732
+  type: 'test'
+  ...
+# Subtest: repaired bar and table assets are independent RGBA PNGs
+ok 8 - repaired bar and table assets are independent RGBA PNGs
+  ---
+  duration_ms: 157.9402
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1083.4524

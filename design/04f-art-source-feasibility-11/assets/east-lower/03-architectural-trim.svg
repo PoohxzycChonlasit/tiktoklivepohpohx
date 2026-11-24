@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<title>East Lower | edge piers and neon architectural trim</title>
+<desc>Separate corner posts and continuous trim reconnect the bay to the neighboring facade edges.</desc>
+<defs>
+ <linearGradient id="pier" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#973ab8"/><stop offset=".27" stop-color="#542071"/><stop offset=".68" stop-color="#32134b"/><stop offset="1" stop-color="#9e38b7"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff9d38"/><stop offset=".45" stop-color="#fff08a"/><stop offset="1" stop-color="#ff9f38"/></linearGradient>
+ <filter id="trimGlow" x="-.1" y="-.5" width="1.2" height="2"><feGaussianBlur stdDeviation="1.05" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g id="side-piers">
+ <path d="M684 352 696 354.4 696 388.4 684 386Z" fill="url(#pier)" stroke="#220e35" stroke-width="1.1"/>
+ <path d="M929 400.6 941 403 941 437 929 434.6Z" fill="url(#pier)" stroke="#220e35" stroke-width="1.1"/>
+ <path d="M687 356 690 356.6V384.6L687 384Z M932 403.2 935 403.8V431.8L932 431.2Z" fill="#d341da" opacity=".76"/>
+ <path d="M688 360 693 361M688 366 693 367M688 372 693 373M688 378 693 379 M933 407 938 408M933 413 938 414M933 419 938 420M933 425 938 426" stroke="#ffc84b" stroke-width=".7" opacity=".86"/>
+</g>
+<g id="upper-and-side-trim" fill="none">
+ <path d="M684 352 941 403" stroke="url(#gold)" stroke-width="1.45" opacity=".9"/>
+ <path d="M684 355 941 406" stroke="#ff47e5" stroke-width="1.05" filter="url(#trimGlow)"/>
+ <path d="M684 383 941 434" stroke="#43dcff" stroke-width=".95" opacity=".78" filter="url(#trimGlow)"/>
+ <path d="M699 389 928 434.5" stroke="#ffb848" stroke-width=".7" opacity=".65"/>
+ <path d="M700 386 929 431.5" stroke="#e738ea" stroke-width="1.35"/>
+</g>
+<g id="ornamental-corner-diamonds">
+ <path d="M688 368l2.3 4-2.3 4-2.3-4Z M935 416.8l2.3 4-2.3 4-2.3-4Z" fill="#fff08a" stroke="#ff9d38" stroke-width=".7" filter="url(#trimGlow)"/>
+</g>
+</svg>

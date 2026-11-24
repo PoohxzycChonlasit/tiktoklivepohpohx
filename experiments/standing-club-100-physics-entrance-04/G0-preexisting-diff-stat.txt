@@ -1,0 +1,10 @@
+ CHECKPOINT.md                                      | 71 +++++++++++++++++++++-
+ README.md                                          | 45 +++++++++++---
+ docs/M5_CODEX_MISSION.txt                          |  6 ++
+ docs/VISUAL_LOCK.md                                | 12 +++-
+ .../full-environment-asset-rebuild-01/README.md    | 33 ++++++----
+ public/src/bar-layout.mjs                          | 12 +++-
+ public/src/world-director.mjs                      | 29 +++++++--
+ tests/director-autonomy.test.mjs                   | 56 +++++++++++++++++
+ tests/director-bar.test.mjs                        |  8 ++-
+ 9 files changed, 238 insertions(+), 34 deletions(-)

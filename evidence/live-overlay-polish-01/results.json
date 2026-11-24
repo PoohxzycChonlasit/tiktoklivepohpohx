@@ -1,0 +1,428 @@
+{
+  "club": {
+    "name": "CLUB: GROOVING",
+    "frame": {
+      "width": 1080,
+      "height": 1920
+    },
+    "audio": "running",
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "current": null,
+    "focus": "✦ THE FLOOR IS YOURS ✦",
+    "nameText": "ไอ้ส้มจี๊ด",
+    "mode": "CLUB: GROOVING",
+    "rects": {
+      "stamp": {
+        "x": 45,
+        "y": 35,
+        "right": 346.25,
+        "bottom": 82,
+        "width": 301.25,
+        "height": 47,
+        "text": "NO CHILL CLUB"
+      },
+      "state": {
+        "x": 813.828125,
+        "y": 40,
+        "right": 1035,
+        "bottom": 77,
+        "width": 221.171875,
+        "height": 37,
+        "text": "AUTOPILOT ON"
+      },
+      "onStage": {
+        "x": 45,
+        "y": 97,
+        "right": 154.84375,
+        "bottom": 142,
+        "width": 109.84375,
+        "height": 45,
+        "text": "1"
+      },
+      "gifts": {
+        "x": 215.84375,
+        "y": 97,
+        "right": 390.671875,
+        "bottom": 142,
+        "width": 174.828125,
+        "height": 45,
+        "text": "0"
+      },
+      "chaos": {
+        "x": 451.671875,
+        "y": 97,
+        "right": 614.625,
+        "bottom": 142,
+        "width": 162.953125,
+        "height": 45,
+        "text": "0"
+      },
+      "spotlight": {
+        "x": 298.96875,
+        "y": 518.390625,
+        "right": 781.03125,
+        "bottom": 576.390625,
+        "width": 482.0625,
+        "height": 58,
+        "text": "✦ THE FLOOR IS YOURS ✦"
+      },
+      "name": {
+        "x": 448.640625,
+        "y": 1608.5,
+        "right": 631.34375,
+        "bottom": 1667.5,
+        "width": 182.703125,
+        "height": 59,
+        "text": "ไอ้ส้มจี๊ด"
+      },
+      "subtitle": {
+        "x": 40,
+        "y": 1685.5,
+        "right": 1040,
+        "bottom": 1823,
+        "width": 1000,
+        "height": 137.5,
+        "text": "DJ ปากแจ๋ว\n            เอ้า! NO CHILL CLUB เปิดแล้ว ใครจะเต้นมั่วก่อนวะเนี่ย!"
+      },
+      "mode": {
+        "x": 788.75,
+        "y": 1838,
+        "right": 1040,
+        "bottom": 1875,
+        "width": 251.25,
+        "height": 37,
+        "text": "CLUB: GROOVING"
+      },
+      "music": {
+        "x": 40,
+        "y": 1838,
+        "right": 405.015625,
+        "bottom": 1875,
+        "width": 365.015625,
+        "height": 37,
+        "text": "♫ ORIGINAL SYNTH LOOP"
+      }
+    },
+    "boxes": {
+      "head": {
+        "x": 369.48,
+        "y": 912.8,
+        "right": 711.1733333333333,
+        "bottom": 1187.2,
+        "width": 341.69333333333327,
+        "height": 274.4000000000001
+      },
+      "eyes": {
+        "x": 445.26666666666665,
+        "y": 1028.44,
+        "right": 636.6933333333334,
+        "bottom": 1070.9066666666668,
+        "width": 191.42666666666673,
+        "height": 42.4666666666667
+      },
+      "chest": {
+        "x": 470.09333333333336,
+        "y": 1248.6133333333332,
+        "right": 613.8266666666667,
+        "bottom": 1392.3466666666666,
+        "width": 143.73333333333335,
+        "height": 143.73333333333335
+      }
+    },
+    "overlaps": [],
+    "covered": []
+  },
+  "gift": {
+    "name": "GIFT FOCUS",
+    "frame": {
+      "width": 1080,
+      "height": 1920
+    },
+    "audio": "running",
+    "camera": {
+      "scale": 1.8477854785082615,
+      "x": 540,
+      "y": 1339.5408344619507
+    },
+    "current": "solo",
+    "focus": "✦ GIFT FOCUS · คุณพลอย ✦",
+    "nameText": "คุณพลอย",
+    "mode": "GIFT FOCUS",
+    "rects": {
+      "stamp": {
+        "x": 45,
+        "y": 35,
+        "right": 346.25,
+        "bottom": 82,
+        "width": 301.25,
+        "height": 47,
+        "text": "NO CHILL CLUB"
+      },
+      "state": {
+        "x": 813.828125,
+        "y": 40,
+        "right": 1035,
+        "bottom": 77,
+        "width": 221.171875,
+        "height": 37,
+        "text": "AUTOPILOT ON"
+      },
+      "onStage": {
+        "x": 45,
+        "y": 97,
+        "right": 154.84375,
+        "bottom": 142,
+        "width": 109.84375,
+        "height": 45,
+        "text": "1"
+      },
+      "gifts": {
+        "x": 215.84375,
+        "y": 97,
+        "right": 390.671875,
+        "bottom": 142,
+        "width": 174.828125,
+        "height": 45,
+        "text": "1"
+      },
+      "chaos": {
+        "x": 451.671875,
+        "y": 97,
+        "right": 614.625,
+        "bottom": 142,
+        "width": 162.953125,
+        "height": 45,
+        "text": "0"
+      },
+      "spotlight": {
+        "x": 287.265625,
+        "y": 1487,
+        "right": 792.734375,
+        "bottom": 1545,
+        "width": 505.46875,
+        "height": 58,
+        "text": "✦ GIFT FOCUS · คุณพลอย ✦"
+      },
+      "name": {
+        "x": 365.28125,
+        "y": 1556,
+        "right": 570.140625,
+        "bottom": 1615,
+        "width": 204.859375,
+        "height": 59,
+        "text": "คุณพลอย"
+      },
+      "demo": {
+        "x": 590.140625,
+        "y": 1561.5,
+        "right": 714.703125,
+        "bottom": 1609.5,
+        "width": 124.5625,
+        "height": 48,
+        "text": "DEMO"
+      },
+      "subtitle": {
+        "x": 40,
+        "y": 1633,
+        "right": 1040,
+        "bottom": 1823,
+        "width": 1000,
+        "height": 190,
+        "text": "DJ ปากแจ๋ว\n            ทุกคนหลบ คุณพลอย จะโชว์เดี่ยว! เอ้า ลองดูดิว่าจะรอดไหม"
+      },
+      "mode": {
+        "x": 873.078125,
+        "y": 1838,
+        "right": 1040,
+        "bottom": 1875,
+        "width": 166.921875,
+        "height": 37,
+        "text": "GIFT FOCUS"
+      },
+      "music": {
+        "x": 40,
+        "y": 1838,
+        "right": 405.015625,
+        "bottom": 1875,
+        "width": 365.015625,
+        "height": 37,
+        "text": "♫ ORIGINAL SYNTH LOOP"
+      }
+    },
+    "boxes": {
+      "head": {
+        "x": 224.9156202047713,
+        "y": 208.4301925648748,
+        "right": 856.2915996411874,
+        "bottom": 715.4625278675419,
+        "width": 631.3759794364162,
+        "height": 507.0323353026671
+      },
+      "eyes": {
+        "x": 364.95312233598395,
+        "y": 422.1081052995703,
+        "right": 718.6685372018923,
+        "bottom": 500.5773952868879,
+        "width": 353.7154148659083,
+        "height": 78.46928998731761
+      },
+      "chest": {
+        "x": 410.8274764824159,
+        "y": 828.9411933876623,
+        "right": 676.4158425933366,
+        "bottom": 1094.5295594985832,
+        "width": 265.58836611092073,
+        "height": 265.5883661109209
+      }
+    },
+    "overlaps": [],
+    "covered": []
+  },
+  "returned": {
+    "name": "CLUB: GROOVING",
+    "frame": {
+      "width": 1080,
+      "height": 1920
+    },
+    "audio": "running",
+    "camera": {
+      "scale": 1.0000000000000002,
+      "x": 540,
+      "y": 980.0000000000001
+    },
+    "current": null,
+    "focus": "✦ THE FLOOR IS YOURS ✦",
+    "nameText": "คุณพลอย",
+    "mode": "CLUB: GROOVING",
+    "rects": {
+      "stamp": {
+        "x": 45,
+        "y": 35,
+        "right": 346.25,
+        "bottom": 82,
+        "width": 301.25,
+        "height": 47,
+        "text": "NO CHILL CLUB"
+      },
+      "state": {
+        "x": 813.828125,
+        "y": 40,
+        "right": 1035,
+        "bottom": 77,
+        "width": 221.171875,
+        "height": 37,
+        "text": "AUTOPILOT ON"
+      },
+      "onStage": {
+        "x": 45,
+        "y": 97,
+        "right": 154.84375,
+        "bottom": 142,
+        "width": 109.84375,
+        "height": 45,
+        "text": "1"
+      },
+      "gifts": {
+        "x": 215.84375,
+        "y": 97,
+        "right": 390.671875,
+        "bottom": 142,
+        "width": 174.828125,
+        "height": 45,
+        "text": "1"
+      },
+      "chaos": {
+        "x": 451.671875,
+        "y": 97,
+        "right": 614.625,
+        "bottom": 142,
+        "width": 162.953125,
+        "height": 45,
+        "text": "0"
+      },
+      "spotlight": {
+        "x": 298.96875,
+        "y": 518.390625,
+        "right": 781.03125,
+        "bottom": 576.390625,
+        "width": 482.0625,
+        "height": 58,
+        "text": "✦ THE FLOOR IS YOURS ✦"
+      },
+      "name": {
+        "x": 437.5625,
+        "y": 1556,
+        "right": 642.421875,
+        "bottom": 1615,
+        "width": 204.859375,
+        "height": 59,
+        "text": "คุณพลอย"
+      },
+      "subtitle": {
+        "x": 40,
+        "y": 1633,
+        "right": 1040,
+        "bottom": 1823,
+        "width": 1000,
+        "height": 190,
+        "text": "DJ ปากแจ๋ว\n            คุณพลอย จะหลับกลางฟลอร์อีกละ เฮ้ย กะปิซ่า ปลุกมันหน่อย!"
+      },
+      "mode": {
+        "x": 788.75,
+        "y": 1838,
+        "right": 1040,
+        "bottom": 1875,
+        "width": 251.25,
+        "height": 37,
+        "text": "CLUB: GROOVING"
+      },
+      "music": {
+        "x": 40,
+        "y": 1838,
+        "right": 405.015625,
+        "bottom": 1875,
+        "width": 365.015625,
+        "height": 37,
+        "text": "♫ ORIGINAL SYNTH LOOP"
+      }
+    },
+    "boxes": {
+      "head": {
+        "x": 369.48,
+        "y": 912.7999999999998,
+        "right": 711.1733333333333,
+        "bottom": 1187.2,
+        "width": 341.69333333333327,
+        "height": 274.4000000000002
+      },
+      "eyes": {
+        "x": 445.26666666666665,
+        "y": 1028.44,
+        "right": 636.6933333333334,
+        "bottom": 1070.9066666666668,
+        "width": 191.42666666666673,
+        "height": 42.4666666666667
+      },
+      "chest": {
+        "x": 470.09333333333336,
+        "y": 1248.6133333333332,
+        "right": 613.8266666666667,
+        "bottom": 1392.3466666666666,
+        "width": 143.73333333333335,
+        "height": 143.73333333333335
+      }
+    },
+    "overlaps": [],
+    "covered": []
+  },
+  "studioDuring": "GIFT FOCUS",
+  "studioEvent": "GIFT FOCUS · คุณพลอย · solo · DEMO",
+  "paused": "00:20",
+  "pausedStill": "00:20",
+  "videoPath": "F:\\Projects\\tiktoklivepohpohx\\evidence\\live-overlay-polish-01\\page@e47b54507087fcc58c212f45cf63ac6a.webm",
+  "errors": []
+}

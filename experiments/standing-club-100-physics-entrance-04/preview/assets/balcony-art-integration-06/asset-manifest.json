@@ -1,0 +1,30 @@
+{
+  "mission": "04F-BALCONY-ART-INTEGRATION-06",
+  "visualAuthority": "Owner-approved NO CHILL CLUB environment art; this is a localized adaptation of its balcony wings.",
+  "sourceArchitecture": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+  "sourceLimitation": "The source layer is flattened and contains baked balcony rails; there are no editable original bay/deck/rail layers.",
+  "referenceSize": [941, 1670],
+  "renderTransform": "The integrated architecture raster, actor anchors, and split foreground rail atlas share the same refScale from the 941x1670 reference plane to the active canvas.",
+  "registeredFrontRailLines": [
+    {"surface":"west-upper-balcony","points":[[0,385],[250,335]]},
+    {"surface":"east-upper-balcony","points":[[690,342],[941,392]]},
+    {"surface":"west-lower-balcony","points":[[0,492],[250,442]]},
+    {"surface":"east-lower-balcony","points":[[690,442],[941,492]]}
+  ],
+  "patches": [
+    {"id":"west-wing","file":"west-wing-generated.png","sourceGeneratedSize":[1220,1289],"destination":{"x":0,"y":245,"width":265,"height":280},"sections":["west-upper-balcony","west-lower-balcony"]},
+    {"id":"east-wing","file":"east-wing-generated.png","sourceGeneratedSize":[1220,1289],"destination":{"x":676,"y":245,"width":265,"height":280},"sections":["east-upper-balcony","east-lower-balcony"]}
+  ],
+  "preprocessedFiles": [
+    {"file":"west-wing-265x280.png","size":[265,280],"filter":"high-quality bicubic; alpha retained"},
+    {"file":"east-wing-265x280.png","size":[265,280],"filter":"high-quality bicubic; alpha retained"}
+  ],
+  "runtimeOutputs": [
+    {"id":"architecture-integrated","file":"architecture-integrated.png","size":[941,1670],"layer":"architecture replacement","alpha":"retained from original architecture outside wing patches"},
+    {"id":"front-rails","file":"front-rails.png","size":[941,1670],"layer":"depth-sorted foreground rail pixel split","alpha":"transparent outside extracted gold railing pixels"}
+  ],
+  "composition": "The two generated wing patches replace the baked architecture in the four active balcony bays. Their connected deck, structural fascia and one coherent rail are part of the replacement artwork. A gold-pixel split of those same replacement pixels is restored after each bay's actors draw; it is clipped to the registered rail line for foreground occlusion. Source pixels are transformed with the same reference-plane scale used by the actor anchors and other environment layers.",
+  "directorChanges": false,
+  "worldGeometryChanges": false,
+  "ownerApproval": "pending; no claim of visual acceptance"
+}

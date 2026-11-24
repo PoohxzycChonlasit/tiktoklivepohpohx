@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="title desc">
+  <title id="title">No Chill Club current isolated preview zone map</title>
+  <desc id="desc">Source-backed transparent annotations over the actual 07M 360 by 640 screenshot. It distinguishes ground support, stage support, initial activity bands, table anchors and static balcony art.</desc>
+  <image href="../../../experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-07m-gift-lifecycle-reconciliation-01-candidate-after-360x640.png" x="0" y="0" width="720" height="1280" preserveAspectRatio="none"/>
+  <g transform="scale(0.765143,0.765550)" font-family="Arial, sans-serif">
+    <rect x="205" y="690" width="795" height="700" fill="#00d9ff" fill-opacity=".09" stroke="#00e7ff" stroke-width="5" stroke-dasharray="16 8"/>
+    <polygon points="330,1390 650,1390 650,1840 330,1840" fill="#8eff53" fill-opacity=".12" stroke="#aaff57" stroke-width="5" stroke-dasharray="16 8"/>
+    <polygon points="380,500 560,500 520,552 420,552" fill="#ffce45" fill-opacity=".24" stroke="#ffe45b" stroke-width="5"/>
+    <rect x="380" y="870" width="380" height="170" fill="#f062ff" fill-opacity=".14" stroke="#ff71ff" stroke-width="4" stroke-dasharray="12 8"/>
+    <rect x="690" y="840" width="300" height="420" fill="#ffad42" fill-opacity=".12" stroke="#ffc052" stroke-width="4" stroke-dasharray="12 8"/>
+    <rect x="280" y="1170" width="460" height="220" fill="#70ff76" fill-opacity=".11" stroke="#9cff78" stroke-width="4" stroke-dasharray="12 8"/>
+    <g fill="#54ffff" stroke="#fff" stroke-width="3">
+      <circle cx="399" cy="851.5" r="12"/><circle cx="258" cy="969" r="12"/><circle cx="352" cy="1110" r="12"/>
+      <circle cx="352" cy="758" r="12"/><circle cx="258" cy="898" r="12"/>
+    </g>
+    <g fill="#ffb5ff" fill-opacity=".06" stroke="#f4a5ff" stroke-width="5" stroke-dasharray="14 8">
+      <rect x="0" y="130" width="250" height="125"/><rect x="0" y="255" width="250" height="125"/><rect x="0" y="380" width="250" height="125"/>
+      <rect x="690" y="130" width="251" height="125"/><rect x="690" y="255" width="251" height="125"/><rect x="690" y="380" width="251" height="125"/>
+    </g>
+    <g font-size="21" font-weight="700" paint-order="stroke" stroke="#13091f" stroke-width="5" fill="#fff">
+      <text x="15" y="160">W1 STATIC</text><text x="15" y="285">W2 STATIC</text><text x="15" y="410">W3 STATIC</text>
+      <text x="710" y="160">E1 STATIC</text><text x="710" y="285">E2 STATIC</text><text x="710" y="410">E3 STATIC</text>
+      <text x="425" y="525">DJ STAGE SUPPORT · ELEVATION 1</text>
+      <text x="395" y="895">STAGE-AUDIENCE START BAND</text>
+      <text x="690" y="865">BAR CUSTOMER BAND</text>
+      <text x="330" y="1200">ENTRANCE-LOBBY START BAND</text>
+      <text x="30" y="715">MAIN FLOOR SUPPORT · GROUND ELEVATION</text>
+      <text x="340" y="1415">SUPPORTED ENTRY THRESHOLD</text>
+      <text x="15" y="620">TABLE ANCHORS ●</text>
+    </g>
+  </g>
+  <rect x="8" y="8" width="704" height="56" rx="12" fill="#10051de8" stroke="#d683ff" stroke-width="2"/>
+  <text x="22" y="32" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">07M CURRENT ISOLATED PREVIEW · SOURCE-BASED OVERLAY</text>
+  <text x="22" y="54" fill="#e4d1ee" font-family="Arial,sans-serif" font-size="14">Scaled annotation only; colored bands are not all collision geometry. Static tiers have no actors.</text>
+</svg>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>04F Source Feasibility · East Lower</title>
+  <style>
+    :root{color-scheme:dark;font:15px/1.5 system-ui,Segoe UI,sans-serif;background:#0e0717;color:#f5efff}
+    *{box-sizing:border-box}body{margin:0 auto;padding:18px;max-width:1420px}h1,h2,p{margin:0 0 9px}h1{font-size:23px}h2{font-size:16px;color:#ffdf83}
+    .notice,.fact{padding:12px 15px;border:1px solid #bc43dc;border-radius:10px;background:#21102d;margin:10px 0}.notice strong{color:#ffe886}.meta,.small{color:#cbbbd9;font-size:13px}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}button{border:1px solid #8b43a5;background:#301447;color:#fff;border-radius:8px;padding:7px 10px;font:inherit;cursor:pointer}button:hover{background:#542169}
+    .status{min-height:23px;color:#9df2fc;font:12px ui-monospace,Consolas,monospace}.pair,.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{min-width:0;padding:11px;background:#170e21;border:1px solid #503765;border-radius:10px;overflow:hidden}.view{display:flex;justify-content:center;max-height:700px;overflow:auto;background:#07040b;border-radius:8px}.full{width:min(100%,390px);height:auto;object-fit:contain}.smallcanvas{width:min(100%,390px);height:auto;object-fit:contain;margin:auto}.wide{grid-column:1/-1}.widecanvas{display:block;width:min(100%,800px);height:auto;margin:auto}.facts{white-space:pre-wrap;font:12px/1.55 ui-monospace,Consolas,monospace;color:#eadbf4;overflow:auto}.layerlist{columns:2}.layerlist li{break-inside:avoid;margin:3px 0}
+    @media(max-width:720px){body{padding:10px}.pair,.details{grid-template-columns:1fr}.wide{grid-column:auto}.view{max-height:620px}.layerlist{columns:1}}
+  </style>
+</head>
+<body>
+  <h1>04F Art-Source Feasibility · East Lower</h1>
+  <p class="meta">Design-only · existing 941×1672 source plane · native SVG + browser compositor · no external packages</p>
+  <div class="notice"><strong>PROTOTYPE ONLY.</strong> This board composes six independently authored transparent SVG layers and the existing actors 8/12. The upper balcony remains the approved source art; no WorldDirector, runtime preview, anchors, physics, event contract or scene manifest is changed.</div>
+  <div class="controls">
+    <button data-capture="ncc-04f-source-feasibility-1080x1920.png">Save 1080×1920</button>
+    <button data-capture="ncc-04f-source-feasibility-360x640.png">Save 360×640</button>
+    <button data-capture="ncc-04f-source-feasibility-current-vs-proposed-2160x1920.png">Save full comparison</button>
+    <button data-capture="ncc-04f-source-feasibility-mobile-comparison-720x640.png">Save mobile comparison</button>
+    <button data-capture="ncc-04f-source-feasibility-east-lower-closeup.png">Save East Lower close-up</button>
+    <button data-capture="ncc-04f-source-feasibility-actor8-anchor-comparison.png">Save actor 8 anchor comparison</button>
+    <button data-capture="ncc-04f-source-feasibility-anchors-debug.png">Save anchor diagnostics</button>
+    <button data-capture="ncc-04f-source-feasibility-layer-00-rear-wall.png">Export rear wall layer</button>
+    <button data-capture="ncc-04f-source-feasibility-layer-01-windows.png">Export window layer</button>
+    <button data-capture="ncc-04f-source-feasibility-layer-02-deck-surface.png">Export deck layer</button>
+    <button data-capture="ncc-04f-source-feasibility-layer-03-architectural-trim.png">Export trim layer</button>
+    <button data-capture="ncc-04f-source-feasibility-layer-04-foreground-railing.png">Export railing layer</button>
+    <button data-capture="ncc-04f-source-feasibility-layer-05-structural-fascia.png">Export fascia layer</button>
+  </div>
+  <div id="status" class="status">Loading source art, six SVGs and actor sprites…</div>
+  <section class="pair">
+    <article class="card"><h2>Current source composition</h2><p class="small">Saved default facade; no module layers applied</p><div class="view"><canvas id="before" class="full" width="1080" height="1920"></canvas></div></article>
+    <article class="card"><h2>Layered East Lower proposal</h2><p class="small">Existing actor 8 and 12 sprites; East Upper source art and anchors preserved</p><div class="view"><canvas id="proposed" class="full" width="1080" height="1920"></canvas></div></article>
+  </section>
+  <section class="details">
+    <article class="card"><h2>Mobile proposal · 360×640</h2><div class="view"><canvas id="mobile" class="smallcanvas" width="360" height="640"></canvas></div></article>
+    <article class="card"><h2>Actor 8: current vs design alternative</h2><div class="view"><canvas id="actor8" class="widecanvas" width="1566" height="930"></canvas></div></article>
+    <article class="card wide"><h2>East Lower module · source close-up</h2><p class="small">Wall, glazing, trim, deck, actor bodies, one foreground rail and fascia</p><div class="view"><canvas id="closeup" class="widecanvas" width="783" height="660"></canvas></div></article>
+    <article class="card wide"><h2>Shared balcony source coordinates · diagnostic only</h2><div class="view"><canvas id="debug" class="widecanvas" width="783" height="750"></canvas></div></article>
+  </section>
+  <article class="card fact"><h2>Authoring pipeline result</h2><div id="facts" class="facts">Coordinates and layer export results will appear after load.</div></article>
+  <script type="module" src="./feasibility.mjs"></script>
+</body>
+</html>

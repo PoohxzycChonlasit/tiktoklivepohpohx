@@ -1,0 +1,197 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:2" viewModelId="0:100" viewModelInstanceId="0:110" width="640" height="820" name="OrangeBuddy" id="0:1">
+        <Fill name="Background">
+            <SolidColor colorValue="FFF7F5FB" name="Color"/>
+        </Fill>
+
+        <Shape name="EyeLeft" id="0:27" x="268" y="208">
+            <PointsPath isClosed="false" name="Path">
+                <StraightVertex x="-30" y="12"/>
+                <CubicMirroredVertex x="0" y="-14" rotation="0" distance="20"/>
+                <StraightVertex x="30" y="12"/>
+            </PointsPath>
+            <Stroke thickness="9" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF1A1A1A" name="Color"/>
+            </Stroke>
+        </Shape>
+        <Shape name="EyeRight" id="0:28" x="372" y="208">
+            <PointsPath isClosed="false" name="Path">
+                <StraightVertex x="-30" y="12"/>
+                <CubicMirroredVertex x="0" y="-14" rotation="0" distance="20"/>
+                <StraightVertex x="30" y="12"/>
+            </PointsPath>
+            <Stroke thickness="9" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FF1A1A1A" name="Color"/>
+            </Stroke>
+        </Shape>
+
+        <Shape name="Ring" id="0:26" x="320" y="468">
+            <Ellipse width="156" height="156" originX="0.5" originY="0.5" name="Path"/>
+            <Stroke thickness="15" cap="round" join="round" name="Stroke">
+                <SolidColor colorValue="FFFF3B3B" name="Color"/>
+            </Stroke>
+        </Shape>
+
+        <Node name="Badge" id="0:24" x="320" y="468">
+            <ClippingShape sourceId="0:23" name="Clip"/>
+            <Image name="PortraitB" id="0:31" assetId="0:71" x="0" y="8" originX="0.5" originY="0.5" scaleX="0.64" scaleY="0.64" opacity="0">
+                <DataBindContext sourcePathIds="0:100-0:105" propertyKey="18"/>
+            </Image>
+            <Image name="PortraitA" id="0:25" assetId="0:70" x="0" y="8" originX="0.5" originY="0.5" scaleX="0.64" scaleY="0.64"/>
+        </Node>
+        <Shape name="PortraitMask" id="0:23" x="320" y="468">
+            <Ellipse width="124" height="124" originX="0.5" originY="0.5" name="Path"/>
+        </Shape>
+        <Shape name="PortraitDisc" id="0:22" x="320" y="468">
+            <Ellipse width="124" height="124" originX="0.5" originY="0.5" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFC5C2DB" name="Color"/>
+            </Fill>
+        </Shape>
+
+        <Shape name="Shirt" id="0:19" x="320" y="478">
+            <Rectangle width="292" height="236" originX="0.5" originY="0.5" cornerRadiusTL="52" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFF7F4FF" name="Color" id="0:202">
+                    <DataBindContext sourcePathIds="0:100-0:102" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+        <Shape name="SleeveLeft" id="0:20" x="188" y="412">
+            <Rectangle width="132" height="96" originX="0.5" originY="0.5" cornerRadiusTL="40" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFF7F4FF" name="Color" id="0:203">
+                    <DataBindContext sourcePathIds="0:100-0:102" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+        <Shape name="SleeveRight" id="0:21" x="452" y="412">
+            <Rectangle width="132" height="96" originX="0.5" originY="0.5" cornerRadiusTL="40" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFF7F4FF" name="Color" id="0:204">
+                    <DataBindContext sourcePathIds="0:100-0:102" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+
+        <Shape name="FootLeft" id="0:17" x="262" y="608">
+            <Rectangle width="116" height="108" originX="0.5" originY="0.5" linkCornerRadius="false" cornerRadiusTL="34" cornerRadiusTR="34" cornerRadiusBL="48" cornerRadiusBR="48" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFFF8A00" name="Color" id="0:205">
+                    <DataBindContext sourcePathIds="0:100-0:101" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+        <Shape name="FootRight" id="0:18" x="378" y="608">
+            <Rectangle width="116" height="108" originX="0.5" originY="0.5" linkCornerRadius="false" cornerRadiusTL="34" cornerRadiusTR="34" cornerRadiusBL="48" cornerRadiusBR="48" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFFF8A00" name="Color" id="0:206">
+                    <DataBindContext sourcePathIds="0:100-0:101" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+
+        <Node name="ArmLeft" id="0:13" x="188" y="424" rotation="0">
+            <Shape name="ArmLeftShape" id="0:15" x="0" y="0">
+                <Rectangle width="104" height="132" originX="0.5" originY="0.28" cornerRadiusTL="52" name="Path"/>
+                <Fill name="Fill">
+                    <SolidColor colorValue="FFFF8A00" name="Color" id="0:207">
+                        <DataBindContext sourcePathIds="0:100-0:101" propertyKey="37"/>
+                    </SolidColor>
+                </Fill>
+            </Shape>
+        </Node>
+        <Node name="ArmRight" id="0:14" x="452" y="424" rotation="0">
+            <Shape name="ArmRightShape" id="0:16" x="0" y="0">
+                <Rectangle width="104" height="132" originX="0.5" originY="0.28" cornerRadiusTL="52" name="Path"/>
+                <Fill name="Fill">
+                    <SolidColor colorValue="FFFF8A00" name="Color" id="0:208">
+                        <DataBindContext sourcePathIds="0:100-0:101" propertyKey="37"/>
+                    </SolidColor>
+                </Fill>
+            </Shape>
+        </Node>
+
+        <Shape name="BodyTorso" id="0:12" x="320" y="470">
+            <Rectangle width="250" height="280" originX="0.5" originY="0.5" cornerRadiusTL="48" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFFF8A00" name="Color" id="0:209">
+                    <DataBindContext sourcePathIds="0:100-0:101" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+        <Shape name="BodyHead" id="0:11" x="320" y="250">
+            <Rectangle width="286" height="240" originX="0.5" originY="0.5" cornerRadiusTL="118" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFFF8A00" name="Color" id="0:210">
+                    <DataBindContext sourcePathIds="0:100-0:101" propertyKey="37"/>
+                </SolidColor>
+            </Fill>
+        </Shape>
+
+        <Shape name="Shadow" id="0:29" x="320" y="690">
+            <Ellipse width="300" height="36" originX="0.5" originY="0.5" name="Path"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFE6E0F5" name="Color"/>
+            </Fill>
+        </Shape>
+
+        <StateMachine name="State Machine 1" id="0:2">
+            <StateMachineLayer name="Layer 1" id="0:3">
+                <AnyState/>
+                <ExitState/>
+                <EntryState>
+                    <StateTransition stateToId="0:4"/>
+                </EntryState>
+                <AnimationState animationId="0:5" id="0:4"/>
+            </StateMachineLayer>
+        </StateMachine>
+        <LinearAnimation loopValue="loop" fps="60" duration="120" name="Groove" id="0:5">
+            <KeyedObject objectId="0:13">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.19799" frame="15" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.28" frame="30" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.19799" frame="45" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="60" interpolationType="linear"/>
+                    <KeyFrameDouble value="-0.19799" frame="75" interpolationType="linear"/>
+                    <KeyFrameDouble value="-0.28" frame="90" interpolationType="linear"/>
+                    <KeyFrameDouble value="-0.19799" frame="105" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="120" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:14">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear"/>
+                    <KeyFrameDouble value="-0.15556" frame="15" interpolationType="linear"/>
+                    <KeyFrameDouble value="-0.22" frame="30" interpolationType="linear"/>
+                    <KeyFrameDouble value="-0.15556" frame="45" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="60" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.15556" frame="75" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.22" frame="90" interpolationType="linear"/>
+                    <KeyFrameDouble value="0.15556" frame="105" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="120" interpolationType="linear"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+
+    <ImageAsset file="demo-a.jpg" name="demo-a" id="0:70"/>
+    <ImageAsset file="demo-b.jpg" name="demo-b" id="0:71"/>
+
+    <ViewModel defaultInstanceId="0:110" name="Buddy" id="0:100">
+        <ViewModelPropertyColor name="bodyColor" id="0:101"/>
+        <ViewModelPropertyColor name="shirtColor" id="0:102"/>
+        <ViewModelPropertyNumber name="showDemoB" id="0:105"/>
+        <ViewModelInstance exports="true" name="Orange" id="0:110">
+            <ViewModelInstanceColor propertyValue="FFFF8A00" viewModelPropertyId="0:101"/>
+            <ViewModelInstanceColor propertyValue="FFF7F4FF" viewModelPropertyId="0:102"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:105"/>
+        </ViewModelInstance>
+        <ViewModelInstance exports="true" name="Blue" id="0:111">
+            <ViewModelInstanceColor propertyValue="FF4DA3FF" viewModelPropertyId="0:101"/>
+            <ViewModelInstanceColor propertyValue="FFF7F4FF" viewModelPropertyId="0:102"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:105"/>
+        </ViewModelInstance>
+    </ViewModel>
+</Rive>

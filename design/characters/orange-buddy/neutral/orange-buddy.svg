@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="450" height="540" viewBox="10 170 450 540">
+  <title>Orange Buddy — neutral vector master</title>
+  <desc>Sheet-aligned to concept-mascot.png. Center x=236. Mirrored parts use x' = 472 - x. Palette from the concept sheet.</desc>
+  <rect x="10" y="170" width="450" height="540" fill="#FFFFFF"/>
+
+  <defs>
+    <linearGradient id="body-fill" gradientUnits="userSpaceOnUse" x1="236" y1="180" x2="236" y2="680">
+      <stop offset="0" stop-color="#FFB15A"/>
+      <stop offset="0.42" stop-color="#FF8A00"/>
+      <stop offset="1" stop-color="#F07800"/>
+    </linearGradient>
+    <radialGradient id="body-highlight" gradientUnits="userSpaceOnUse" cx="206" cy="250" r="120">
+      <stop offset="0" stop-color="#FFE0A8" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#FFB15A" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FF8A00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt-fill" gradientUnits="userSpaceOnUse" x1="236" y1="370" x2="236" y2="610">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F7F4FF"/>
+      <stop offset="1" stop-color="#E7E0F6"/>
+    </linearGradient>
+    <clipPath id="portrait-clip">
+      <circle cx="236" cy="496" r="62"/>
+    </clipPath>
+    <clipPath id="body-clip">
+      <use href="#body-path"/>
+    </clipPath>
+
+    <path id="body-path" d="
+      M 236 186
+      C 192 186 154 206 132 234
+      C 108 258 90 288 82 318
+      C 74 344 74 368 78 394
+      C 84 412 124 420 168 422
+      C 196 424 216 424 236 424
+      C 256 424 276 424 304 422
+      C 348 420 388 412 394 394
+      C 398 368 398 344 390 318
+      C 382 288 364 258 340 234
+      C 318 206 280 186 236 186
+      Z"/>
+    <path id="sleeve-path" d="
+      M 136 384
+      C 104 392 70 408 48 428
+      C 32 444 36 466 58 478
+      C 86 492 122 484 148 466
+      C 166 452 168 424 154 408
+      C 146 396 140 384 136 384
+      Z"/>
+    <path id="arm-path" d="
+      M 64 456
+      C 38 466 16 490 18 516
+      C 20 540 46 558 80 556
+      C 112 554 140 534 142 508
+      C 144 484 124 460 96 454
+      C 82 450 72 452 64 456
+      Z"/>
+    <path id="foot-path" d="
+      M 126 594
+      C 104 594 96 612 98 634
+      C 100 658 118 676 152 678
+      C 184 680 210 666 214 642
+      C 218 620 208 600 186 596
+      C 164 592 146 592 126 594
+      Z"/>
+    <path id="eye-path" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round" d="
+      M 158 302
+      C 170 276 206 276 218 302"/>
+    <path id="shirt-path" d="
+      M 146 408
+      C 176 424 206 432 236 434
+      C 266 432 296 424 326 408
+      C 350 398 370 412 378 436
+      C 384 472 388 530 386 572
+      C 384 588 356 602 314 608
+      C 280 614 258 616 236 616
+      C 214 616 192 614 158 608
+      C 116 602 88 588 86 572
+      C 84 530 88 472 94 436
+      C 102 412 122 398 146 408
+      Z"/>
+  </defs>
+
+  <g id="shadow">
+    <ellipse cx="236" cy="684" rx="172" ry="22" fill="#DDD6EF"/>
+  </g>
+
+  <g id="feet" fill="url(#body-fill)">
+    <use id="foot-left" href="#foot-path"/>
+    <use id="foot-right" href="#foot-path" transform="translate(472 0) scale(-1 1)"/>
+  </g>
+
+  <g id="arms" fill="url(#body-fill)">
+    <use id="arm-left" href="#arm-path"/>
+    <use id="arm-right" href="#arm-path" transform="translate(472 0) scale(-1 1)"/>
+  </g>
+
+  <g id="body" fill="url(#body-fill)">
+    <use href="#body-path"/>
+    <g clip-path="url(#body-clip)">
+      <ellipse cx="206" cy="246" rx="92" ry="48" fill="url(#body-highlight)"/>
+    </g>
+  </g>
+
+  <g id="shirt" fill="url(#shirt-fill)">
+    <use href="#shirt-path"/>
+    <use id="sleeve-left" href="#sleeve-path"/>
+    <use id="sleeve-right" href="#sleeve-path" transform="translate(472 0) scale(-1 1)"/>
+  </g>
+
+  <g id="portrait">
+    <circle id="portrait-disc" cx="236" cy="496" r="62" fill="#C5C2DB"/>
+    <image id="portrait-a" href="../../../rive/orange-buddy/demo-a.jpg" x="166" y="426" width="140" height="140" clip-path="url(#portrait-clip)" preserveAspectRatio="xMidYMid slice"/>
+    <image id="portrait-b" href="../../../rive/orange-buddy/demo-b.jpg" x="166" y="426" width="140" height="140" clip-path="url(#portrait-clip)" preserveAspectRatio="xMidYMid slice" opacity="0"/>
+    <circle id="ring" cx="236" cy="496" r="76" fill="none" stroke="#FF3B3B" stroke-width="15"/>
+  </g>
+
+  <g id="eyes" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round">
+    <use id="eye-left" href="#eye-path"/>
+    <use id="eye-right" href="#eye-path" transform="translate(472 0) scale(-1 1)"/>
+  </g>
+</svg>

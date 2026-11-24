@@ -1,0 +1,196 @@
+{
+  "gpu": false,
+  "plateOnly": {
+    "n": 24,
+    "paint": {
+      "p50": 16.7,
+      "p95": 33.6
+    },
+    "frame": {
+      "p50": 16.7,
+      "p95": 49.9
+    },
+    "draw": {
+      "p50": 16.6,
+      "p95": 33.5
+    },
+    "chrome": {
+      "p50": 0,
+      "p95": 0.2
+    },
+    "sections": {
+      "frames": 23,
+      "plate": 0,
+      "people": 0,
+      "props": 0,
+      "blit": 0,
+      "badge": 0,
+      "tint": 0,
+      "shadow": 0,
+      "kinds": {
+        "flushEnd": 18.98
+      },
+      "misses": 0,
+      "hits": 0
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ropeInfo": null,
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "mode": "CLUB: GROOVING",
+    "heap": 12642658,
+    "wallMs": 562.1,
+    "cpuMs": 581.8,
+    "jsHeap": 5955356
+  },
+  "roomNoRope": {
+    "n": 24,
+    "paint": {
+      "p50": 20.1,
+      "p95": 25.8
+    },
+    "frame": {
+      "p50": 33.3,
+      "p95": 33.4
+    },
+    "draw": {
+      "p50": 20,
+      "p95": 25.5
+    },
+    "chrome": {
+      "p50": 0,
+      "p95": 0.2
+    },
+    "sections": {
+      "frames": 23,
+      "plate": 0.03,
+      "people": 0,
+      "props": 0.3,
+      "blit": 0,
+      "badge": 0,
+      "tint": 0,
+      "shadow": 0,
+      "kinds": {
+        "vine": 0.04,
+        "sign": 0.07,
+        "dj-booth": 0.02,
+        "eq": 0.02,
+        "plant": 0.01,
+        "speakers": 0.03,
+        "decks": 0.02,
+        "sofa": 0.03,
+        "word": 0.01,
+        "stool": 0.03,
+        "table": 0,
+        "bar": 0.02,
+        "chair": 0.01,
+        "flushEnd": 19.34
+      },
+      "misses": 0,
+      "hits": 0
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ropeInfo": null,
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "mode": "CLUB: GROOVING",
+    "heap": 12408018,
+    "wallMs": 597.2,
+    "cpuMs": 587.2,
+    "jsHeap": 5597592
+  },
+  "paintedLive": {
+    "n": 24,
+    "paint": {
+      "p50": 21.8,
+      "p95": 26
+    },
+    "frame": {
+      "p50": 33.3,
+      "p95": 33.4
+    },
+    "draw": {
+      "p50": 21.8,
+      "p95": 26
+    },
+    "chrome": {
+      "p50": 0,
+      "p95": 0.2
+    },
+    "sections": {
+      "frames": 23,
+      "plate": 0.01,
+      "people": 0.86,
+      "props": 20.34,
+      "blit": 0.12,
+      "badge": 0.17,
+      "tint": 0,
+      "shadow": 0.51,
+      "kinds": {
+        "vine": 0.05,
+        "sign": 0.08,
+        "dj-booth": 0.02,
+        "eq": 0.01,
+        "plant": 0.03,
+        "speakers": 0.01,
+        "person": 0.86,
+        "decks": 0.01,
+        "sofa": 0.01,
+        "word": 0.02,
+        "stool": 0.04,
+        "table": 0.03,
+        "bar": 0,
+        "chair": 0.01,
+        "r0": 0.01,
+        "rope": 20.01,
+        "r1": 20,
+        "r2": 0,
+        "r3": 0
+      },
+      "misses": 0,
+      "hits": 460
+    },
+    "canvas": [
+      1080,
+      1920
+    ],
+    "ropeInfo": {
+      "w": 1024,
+      "h": 1024,
+      "dw": 184.3,
+      "dh": 184.3,
+      "scale": 0.18,
+      "shadowBlur": 0,
+      "alpha": 1,
+      "filter": "none",
+      "op": "source-over",
+      "smooth": true,
+      "quality": "high"
+    },
+    "dancers": 20,
+    "camera": {
+      "scale": 1,
+      "x": 540,
+      "y": 980
+    },
+    "mode": "CLUB: GROOVING",
+    "heap": 12725184,
+    "wallMs": 643.5,
+    "cpuMs": 641.3,
+    "jsHeap": 5978552
+  }
+}

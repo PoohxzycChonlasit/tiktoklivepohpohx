@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<title>East Lower | structural deck fascia</title>
+<desc>Independent closed deck-front fascia, inset to the existing lower-facade band.</desc>
+<defs>
+ <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8833a1"/><stop offset=".34" stop-color="#5b1d7a"/><stop offset=".76" stop-color="#35124e"/><stop offset="1" stop-color="#230e3a"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff9e3d"/><stop offset=".5" stop-color="#ffec83"/><stop offset="1" stop-color="#ff9e3d"/></linearGradient>
+ <filter id="fasciaGlow" x="-.05" y="-.5" width="1.1" height="2"><feGaussianBlur stdDeviation="1.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g id="closed-structural-fascia">
+ <path d="M690 454 941 504 941 516 690 466Z" fill="url(#face)" stroke="#26103b" stroke-width="1.5"/>
+ <path d="M690 454 941 504" stroke="url(#gold)" stroke-width="1.65" filter="url(#fasciaGlow)"/>
+ <path d="M690 459 941 509" stroke="#ee3de5" stroke-width="1.85" filter="url(#fasciaGlow)"/>
+ <path d="M690 463 941 513" stroke="#44205c" stroke-width="1.2"/>
+ <path d="M690 465 941 515" stroke="#38dfff" stroke-width=".75" opacity=".88" filter="url(#fasciaGlow)"/>
+ <g fill="none" stroke="#d68ee2" stroke-width=".75" opacity=".7">
+  <path d="M702 456.4 702 468.4M750 466 750 478M800 476 800 488M850 486 850 498M900 496 900 508M930 502 930 514"/>
+ </g>
+ <g fill="#ffcc59" opacity=".9">
+  <path d="M711 461l2 2-2 2-2-2Z M761 471l2 2-2 2-2-2Z M811 481l2 2-2 2-2-2Z M861 491l2 2-2 2-2-2Z M911 501l2 2-2 2-2-2Z"/>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "projection": "2:1",
+  "unitPx": 32,
+  "method": "textured-blender-prerender",
+  "assets": [
+    {
+      "id": "sofa",
+      "file": "sofa.png",
+      "width": 199,
+      "height": 132,
+      "anchorX": 106.2,
+      "anchorY": 55.76
+    },
+    {
+      "id": "chair",
+      "file": "chair.png",
+      "width": 50,
+      "height": 81,
+      "anchorX": 25.0,
+      "anchorY": 53.64
+    },
+    {
+      "id": "swatch",
+      "file": "swatch.png",
+      "width": 210,
+      "height": 186,
+      "anchorX": 105.0,
+      "anchorY": 86.2
+    },
+    {
+      "id": "person",
+      "file": "person.png",
+      "width": 34,
+      "height": 104,
+      "anchorX": 16.0,
+      "anchorY": 84.27
+    }
+  ]
+}

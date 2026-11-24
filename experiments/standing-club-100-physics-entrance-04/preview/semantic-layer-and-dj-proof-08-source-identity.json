@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "mission": "04F-SEMANTIC-LAYER-AND-DJ-PROOF-08",
+  "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+  "branch": "codex/full-project-recovery-and-github-sync-01",
+  "workingTree": "dirty local snapshot; no commit",
+  "sourceRevision": "local-99d5bb2ef6d374e4b70f35e66400816ea2987c0d7807c14efeebc290b4cfbb7d",
+  "generatedAt": "2026-11-18T14:07:56.3274974Z",
+  "balconyAnchorOverride": {
+    "eastLower": [
+      {
+        "actorId": 8,
+        "y": 19,
+        "x": 24
+      },
+      {
+        "actorId": 12,
+        "y": 22,
+        "x": 24
+      }
+    ],
+    "allOtherMissionStartsPreserved": true
+  },
+  "sourceArtwork": {
+    "eastLowerGeneratedFrom": "NPC and architecture are from local references; generated wall layer is candidate art, not owner-approved",
+    "djPoseInput": "npc-04-idle.png",
+    "imageGeneration": "Built-in image_gen; no external downloads"
+  },
+  "sources": [
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+      "sha256": "2befb7a4e89a87a100d95bf3a1500741fe6f674e933aa4bc5292d97325d49ce0"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/index.html",
+      "sha256": "1db2e54a3ba8eca21a70e798f705e12d4aeea30d0bacca0f69053dc2389fe120"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/capture-server.py",
+      "sha256": "d277cc72cce5f35eb6174b2d2a7b70f0973b979090e6828a16896254edc176d9"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/semantic-layer-and-dj-proof-08.mjs",
+      "sha256": "0295cb7483a302e0b143c2723c74876ff0dab7cf3cfaf294140f9bab39610224"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/semantic-layer-and-dj-proof-08.test.mjs",
+      "sha256": "4d1817511f69e862d0ea90c629f19154dc0bb787edf478ed561bc3d87a3235ad"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/semantic-layer-and-dj-proof-08-source-identity.ps1",
+      "sha256": "e5a2050c9d045e372f9f5643c56ea0d87cabeb025a0a956a0250f7971be99d09"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/physics-config.mjs",
+      "sha256": "3c8efb39c7a633d59c7b6b2cf81616bdd5c675312480cc692dbf2227f73a7585"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+      "sha256": "3cd742fa448bd0d6eab0589bd05fe6b50bcb7f2e321fe268f69eb07143d55cc2"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-composition.mjs",
+      "sha256": "646d3e45fe2a84087e6c543bd9dd5502d76ae616c91996a69cf61eb870f40e43"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/balcony-real-deck-proof-07.mjs",
+      "sha256": "44ffaaca818785174c040653072ec9f49f90dad5cadfe55b1af695eeb5c0dd12"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/east-lower-backwall.png",
+      "sha256": "8b1713283cf566941d5445a0e385a4eb112fbbbf85df6538894e057395acba7d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/east-lower-deck.svg",
+      "sha256": "2017e594f6ff9966208f1a041a70dae460ae793ab374ef70adc4d28a5627672e"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/east-lower-front-rail.svg",
+      "sha256": "2f9a0cae069ad99f69f020d9cd59e1ebcae6a173763c96f4b905f2d66877fc1d"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/east-lower-building-trim.svg",
+      "sha256": "0a88ae753f91913dea035aded55492e5f324dbce85cc93529a4086d34992b2cd"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/dj-stage-floor.svg",
+      "sha256": "3f7f832980fef45dfaa5cea3732c4531cb5f2b1689c2e0659f400d9828201144"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/dj-mixer-deck.svg",
+      "sha256": "dbd3c902499cedcb4c2caef953f72f4e5544bf33251318d63da794d967f02958"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/dj-console-front.svg",
+      "sha256": "3ca07d2a330e674ce23afe087f59d16de57c77f2be81139d3af09c2c1f39cdf0"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/dj-mixer-hand.png",
+      "sha256": "d043903a061a1c6d96a9fdc20a8ee0f06990615df153f0cd6c330b76cf012788"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/dj-adjust-controls.png",
+      "sha256": "3995dd54bce81abc2bde477e5f70fd42fca05dd69dd7c36a13cbf1c2d3779415"
+    },
+    {
+      "id": "experiments/standing-club-100-physics-entrance-04/preview/assets/semantic-layer-and-dj-proof-08/dj-audience-gesture.png",
+      "sha256": "14b79f065624c0f2329d6da7761d81b289b9d4ed9acc1d752fee4ca6a943e936"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+    },
+    {
+      "id": "experiments/full-environment-asset-rebuild-01/assets/npc-art-correction-01/sprites/npc-04-idle.png",
+      "sha256": "48fadf9ef9c9ebebade12a145b745ca82037ff6bdb6d821df2dc89d0f9c55b5c"
+    }
+  ]
+}

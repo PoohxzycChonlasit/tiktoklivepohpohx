@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>East Lower recessed isometric balcony — editable design prototype</title>
+  <desc>Design-only architecture module. Each named group is separately editable. No runtime registration or character art.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35104f"/><stop offset=".48" stop-color="#200a39"/><stop offset="1" stop-color="#120925"/></linearGradient>
+    <linearGradient id="pier" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#661c86"/><stop offset=".42" stop-color="#35104f"/><stop offset="1" stop-color="#180b2c"/></linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#532079"/><stop offset=".55" stop-color="#32104f"/><stop offset="1" stop-color="#210c3a"/></linearGradient>
+    <linearGradient id="fascia" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9023bb"/><stop offset=".28" stop-color="#58117d"/><stop offset="1" stop-color="#220a3b"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fa38ed"/><stop offset=".45" stop-color="#9f27c8"/><stop offset="1" stop-color="#321267"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffbf43"/><stop offset=".48" stop-color="#fff17a"/><stop offset="1" stop-color="#ff8b31"/></linearGradient>
+    <pattern id="tile" width="92" height="54" patternUnits="userSpaceOnUse" patternTransform="skewY(-5)"><path d="M0 0H92M0 0L0 54M46 0V54" fill="none" stroke="#a640db" stroke-opacity=".25" stroke-width="2"/><path d="M2 3H43" stroke="#35eaff" stroke-opacity=".22" stroke-width="2"/></pattern>
+    <filter id="glow" x="-.35" y="-.5" width="1.7" height="2"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <g id="layer-rear-wall" inkscape:label="01 Rear wall and structural returns">
+    <path d="M118 132 942 43 1090 126 1090 390 273 478 118 393Z" fill="url(#wall)" stroke="#120925" stroke-width="12"/>
+    <path d="M118 132 273 214 273 478 118 393Z" fill="url(#pier)" stroke="#8b32b4" stroke-width="6"/>
+    <path d="M942 43 1090 126 1090 390 942 307Z" fill="url(#pier)" stroke="#8b32b4" stroke-width="6"/>
+    <path d="M142 154 258 215V431L142 367Z" fill="#16092a" stroke="#9a39c0" stroke-width="5"/>
+    <path d="M968 72 1066 128V361L968 307Z" fill="#17092b" stroke="#9a39c0" stroke-width="5"/>
+    <path d="M118 132 942 43 1090 126" fill="none" stroke="#ffca55" stroke-width="8"/>
+    <path d="M133 139 941 54 1075 129" fill="none" stroke="#f332e8" stroke-width="5" filter="url(#glow)"/>
+    <path d="M168 238 216 264M168 292 216 318M168 346 216 372M1001 164 1040 186M1001 220 1040 242M1001 276 1040 298" stroke="#fb9f36" stroke-width="5" opacity=".8"/>
+  </g>
+
+  <g id="layer-window-system" inkscape:label="02 Recessed arched windows">
+    <g fill="url(#glass)" stroke="#150a28" stroke-width="13">
+      <path d="M335 159V342Q335 282 398 274L559 257V122Z"/>
+      <path d="M592 131V254L789 233V108Z"/>
+      <path d="M816 104V230L915 220V93Z"/>
+    </g>
+    <g fill="none" stroke="#ac45c7" stroke-width="8">
+      <path d="M335 191 559 167M335 237 559 213M592 177 789 154M816 148 915 137"/>
+      <path d="M414 151V334M489 143V326M657 124V247M724 117V240M859 100V226"/>
+    </g>
+    <g fill="#ff73eb" opacity=".48">
+      <circle cx="385" cy="205" r="15"/><circle cx="455" cy="241" r="11"/><circle cx="526" cy="190" r="13"/>
+      <circle cx="635" cy="191" r="12"/><circle cx="754" cy="167" r="14"/><circle cx="879" cy="176" r="11"/>
+    </g>
+    <path d="M319 348 927 283" stroke="#ffcc55" stroke-width="9"/>
+  </g>
+
+  <g id="layer-inset-deck" inkscape:label="03 Recessed usable deck plane">
+    <path d="M254 380 966 304 1052 423 339 506Z" fill="url(#deck)" stroke="#17092a" stroke-width="10"/>
+    <path d="M254 380 966 304 1052 423 339 506Z" fill="url(#tile)" opacity=".92"/>
+    <path d="M279 389 954 318M300 432 984 359M319 470 1012 396" fill="none" stroke="#ca43ed" stroke-opacity=".4" stroke-width="3"/>
+    <path d="M333 397 356 501M456 384 478 487M579 371 601 473M702 357 724 459M825 344 847 445M948 331 970 431" fill="none" stroke="#8140b4" stroke-opacity=".5" stroke-width="3"/>
+    <path d="M281 385 960 312" stroke="#51efff" stroke-opacity=".55" stroke-width="4"/>
+  </g>
+
+  <g id="layer-structural-fascia" inkscape:label="04 Continuous integrated fascia">
+    <path d="M339 506 1052 423 1052 470 339 555Z" fill="url(#fascia)" stroke="#200936" stroke-width="8"/>
+    <path d="M339 506 1052 423" fill="none" stroke="#ffbd43" stroke-width="8"/>
+    <path d="M342 519 1050 436" fill="none" stroke="#f334ef" stroke-width="7" filter="url(#glow)"/>
+    <path d="M354 540 1045 458" fill="none" stroke="#662183" stroke-width="8"/>
+    <path d="M339 555 1052 470" fill="none" stroke="#150a28" stroke-width="8"/>
+  </g>
+
+  <g id="layer-single-front-railing" inkscape:label="05 One open-edge railing">
+    <path d="M259 381 339 494M966 305 1050 414" stroke="#36124e" stroke-width="14"/>
+    <path d="M259 379 966 304 1050 414 339 493Z" fill="none" stroke="#d48be6" stroke-opacity=".5" stroke-width="4"/>
+    <path d="M259 379 966 304 1050 414 339 493Z" fill="none" stroke="url(#gold)" stroke-width="10"/>
+    <path d="M278 383 351 486M382 368 455 475M486 357 559 463M590 346 663 451M694 335 767 439M798 324 871 427M902 313 975 415" stroke="#ffb63b" stroke-width="7"/>
+    <path d="M278 383 351 486M382 368 455 475M486 357 559 463M590 346 663 451M694 335 767 439M798 324 871 427M902 313 975 415" stroke="#f447e8" stroke-opacity=".8" stroke-width="3"/>
+    <path d="M254 372 966 297 1057 410" fill="none" stroke="#fff18b" stroke-width="4"/>
+  </g>
+
+  <g id="layer-foreground-trim" inkscape:label="06 End returns and foreground trim">
+    <path d="M245 370 261 375 343 490 339 506 324 495 251 394Z" fill="#4a155f" stroke="#fbb84b" stroke-width="4"/>
+    <path d="M957 294 972 301 1058 408 1052 423 1038 416 963 319Z" fill="#411254" stroke="#fbb84b" stroke-width="4"/>
+    <path d="M339 555 1052 470" stroke="#42eaff" stroke-width="6" opacity=".8"/>
+    <path d="M338 563 1052 478" stroke="#120925" stroke-width="14"/>
+  </g>
+</svg>

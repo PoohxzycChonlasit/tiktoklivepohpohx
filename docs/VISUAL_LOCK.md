@@ -1,7 +1,13 @@
-# NO CHILL CLUB — VISUAL LOCK V1
+# SUPERSEDED — HISTORICAL VISUAL LOCK V1
 
-**Status:** OWNER APPROVED visual target on 2026-11-10.  
-**Reference:** `design/reference/no-chill-club-approved-concept.png`.  
+This 2026-11-10 blob-character concept is historical and conflicts with the current owner-approved 2026-11-14 master pack. The current pack is outside the repository; use it as visual authority. Keep this file as project history, not as current art direction.
+
+---
+
+# NO CHILL CLUB — VISUAL LOCK V1 (HISTORICAL)
+
+**Status:** OWNER APPROVED visual target on 2026-11-10.
+**Reference:** `design/reference/no-chill-club-approved-concept.png`.
 **Scope:** Broadcast-facing visual direction, not authorization to connect TikTok accounts, launch broadcasts, purchase gifts, install software, or deploy.
 
 ## 1. Product visual identity — LOCKED

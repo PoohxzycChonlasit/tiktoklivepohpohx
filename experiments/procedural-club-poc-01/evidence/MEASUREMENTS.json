@@ -1,0 +1,551 @@
+{
+  "big": {
+    "file": "F:\\Projects\\tiktoklivepohpohx\\experiments\\procedural-club-poc-01\\evidence\\LOOK_1080x1920.png",
+    "report": {
+      "view": [
+        1080,
+        1920
+      ],
+      "zoom": 3,
+      "gx": {
+        "x": 96.00000000000001,
+        "y": 48.000000000000014
+      },
+      "gy": {
+        "x": -96.00000000000004,
+        "y": 48
+      },
+      "expectedGx": {
+        "x": 96,
+        "y": 48
+      },
+      "expectedGy": {
+        "x": -96,
+        "y": 48
+      },
+      "gxErrorPx": 2.0097183471152322e-14,
+      "gyErrorPx": 4.263256414560601e-14,
+      "worldYPerGamePx": 0.025515518153991435,
+      "headSpanPx": 222.72000000000006,
+      "expectedHeadSpanPx": 222.71999999999997,
+      "headErrorPx": 8.526512829121202e-14,
+      "pass": true
+    },
+    "step": {
+      "distance": 0.5000000000000021,
+      "align": 1,
+      "faceAlign": 0.9999501707655907,
+      "yaw": -0.7853981633974483
+    },
+    "perf": {
+      "frames": 72,
+      "frameP50": 16.699999999999818,
+      "frameP95": 16.90000000000009,
+      "gpuFrameMs": 0.15872,
+      "calls": 86,
+      "triangles": 12294,
+      "geometries": 67,
+      "textures": 5,
+      "jsHeap": 7051768,
+      "note": "gpuFrameMs is one world-plus-present pass. calls and triangles are the world pass only."
+    },
+    "inventory": {
+      "materials": [
+        {
+          "name": "floor-night",
+          "color": "#4a2c68",
+          "roughness": 0.62,
+          "metalness": 0.1,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "floor-dance",
+          "color": "#6a3488",
+          "roughness": 0.4,
+          "metalness": 0.14,
+          "emissive": "#4a1860",
+          "transparent": false
+        },
+        {
+          "name": "floor-grout",
+          "color": "#2a1838",
+          "roughness": 0.86,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "wall-panel",
+          "color": "#3a2458",
+          "roughness": 0.66,
+          "metalness": 0.04,
+          "emissive": "#241038",
+          "transparent": false
+        },
+        {
+          "name": "wall-trim",
+          "color": "#c6a15a",
+          "roughness": 0.38,
+          "metalness": 0.45,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "wall-neon",
+          "color": "#ff4fa3",
+          "roughness": 0.25,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": false
+        },
+        {
+          "name": "floor-apron",
+          "color": "#1a1028",
+          "roughness": 0.9,
+          "metalness": 0.02,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-cabinet",
+          "color": "#ffffff",
+          "roughness": 0.55,
+          "metalness": 0.08,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-panel",
+          "color": "#2a1230",
+          "roughness": 0.48,
+          "metalness": 0.06,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-gold",
+          "color": "#d7b15a",
+          "roughness": 0.32,
+          "metalness": 0.72,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-speaker",
+          "color": "#141418",
+          "roughness": 0.7,
+          "metalness": 0.2,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-cone",
+          "color": "#2a2a30",
+          "roughness": 0.4,
+          "metalness": 0.35,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-deck",
+          "color": "#1a1c22",
+          "roughness": 0.35,
+          "metalness": 0.55,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "neon-core",
+          "color": "#fff2f8",
+          "roughness": 0.2,
+          "metalness": 0.04,
+          "emissive": "#fff4fb",
+          "transparent": false
+        },
+        {
+          "name": "neon-body",
+          "color": "#ff3d92",
+          "roughness": 0.25,
+          "metalness": 0.04,
+          "emissive": "#ff1f78",
+          "transparent": false
+        },
+        {
+          "name": "neon-glow",
+          "color": "#ff4fa3",
+          "roughness": 0.62,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": true
+        },
+        {
+          "name": "booth-pool",
+          "color": "#ff4fa3",
+          "roughness": 0.62,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": true
+        },
+        {
+          "name": "adult-skin",
+          "color": "#c48b6a",
+          "roughness": 0.58,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-hair",
+          "color": "#2a160f",
+          "roughness": 0.72,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-jacket",
+          "color": "#9a3a62",
+          "roughness": 0.48,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-shirt",
+          "color": "#f0e2c4",
+          "roughness": 0.62,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-trousers",
+          "color": "#1c2744",
+          "roughness": 0.6,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-shoe",
+          "color": "#16141c",
+          "roughness": 0.4,
+          "metalness": 0.15,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-gold",
+          "color": "#d7b15a",
+          "roughness": 0.3,
+          "metalness": 0.7,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-eye",
+          "color": "#f4efe8",
+          "roughness": 0.35,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-pupil",
+          "color": "#1a120e",
+          "roughness": 0.3,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-neon",
+          "color": "#ff4fa3",
+          "roughness": 0.3,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": false
+        }
+      ],
+      "geometries": 67,
+      "textures": 5
+    },
+    "exception": null
+  },
+  "small": {
+    "file": "F:\\Projects\\tiktoklivepohpohx\\experiments\\procedural-club-poc-01\\evidence\\LOOK_360x640.png",
+    "report": {
+      "view": [
+        360,
+        640
+      ],
+      "zoom": 1,
+      "gx": {
+        "x": 32.00000000000001,
+        "y": 16.000000000000007
+      },
+      "gy": {
+        "x": -32.000000000000014,
+        "y": 16
+      },
+      "expectedGx": {
+        "x": 32,
+        "y": 16
+      },
+      "expectedGy": {
+        "x": -32,
+        "y": 16
+      },
+      "gxErrorPx": 1.0048591735576161e-14,
+      "gyErrorPx": 1.4210854715202004e-14,
+      "worldYPerGamePx": 0.02551551815399143,
+      "headSpanPx": 74.24000000000001,
+      "expectedHeadSpanPx": 74.24,
+      "headErrorPx": 1.4210854715202004e-14,
+      "pass": true
+    },
+    "step": {
+      "distance": 0.5000000000000021,
+      "align": 1,
+      "faceAlign": 0.9994693826220722,
+      "yaw": -0.7853981633974483
+    },
+    "perf": {
+      "frames": 72,
+      "frameP50": 16.699999999999818,
+      "frameP95": 16.799999999999955,
+      "gpuFrameMs": 0.054112,
+      "calls": 86,
+      "triangles": 12294,
+      "geometries": 67,
+      "textures": 5,
+      "jsHeap": 10787159,
+      "note": "gpuFrameMs is one world-plus-present pass. calls and triangles are the world pass only."
+    },
+    "inventory": {
+      "materials": [
+        {
+          "name": "floor-night",
+          "color": "#4a2c68",
+          "roughness": 0.62,
+          "metalness": 0.1,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "floor-dance",
+          "color": "#6a3488",
+          "roughness": 0.4,
+          "metalness": 0.14,
+          "emissive": "#4a1860",
+          "transparent": false
+        },
+        {
+          "name": "floor-grout",
+          "color": "#2a1838",
+          "roughness": 0.86,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "wall-panel",
+          "color": "#3a2458",
+          "roughness": 0.66,
+          "metalness": 0.04,
+          "emissive": "#241038",
+          "transparent": false
+        },
+        {
+          "name": "wall-trim",
+          "color": "#c6a15a",
+          "roughness": 0.38,
+          "metalness": 0.45,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "wall-neon",
+          "color": "#ff4fa3",
+          "roughness": 0.25,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": false
+        },
+        {
+          "name": "floor-apron",
+          "color": "#1a1028",
+          "roughness": 0.9,
+          "metalness": 0.02,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-cabinet",
+          "color": "#ffffff",
+          "roughness": 0.55,
+          "metalness": 0.08,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-panel",
+          "color": "#2a1230",
+          "roughness": 0.48,
+          "metalness": 0.06,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-gold",
+          "color": "#d7b15a",
+          "roughness": 0.32,
+          "metalness": 0.72,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-speaker",
+          "color": "#141418",
+          "roughness": 0.7,
+          "metalness": 0.2,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-cone",
+          "color": "#2a2a30",
+          "roughness": 0.4,
+          "metalness": 0.35,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "booth-deck",
+          "color": "#1a1c22",
+          "roughness": 0.35,
+          "metalness": 0.55,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "neon-core",
+          "color": "#fff2f8",
+          "roughness": 0.2,
+          "metalness": 0.04,
+          "emissive": "#fff4fb",
+          "transparent": false
+        },
+        {
+          "name": "neon-body",
+          "color": "#ff3d92",
+          "roughness": 0.25,
+          "metalness": 0.04,
+          "emissive": "#ff1f78",
+          "transparent": false
+        },
+        {
+          "name": "neon-glow",
+          "color": "#ff4fa3",
+          "roughness": 0.62,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": true
+        },
+        {
+          "name": "booth-pool",
+          "color": "#ff4fa3",
+          "roughness": 0.62,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": true
+        },
+        {
+          "name": "adult-skin",
+          "color": "#c48b6a",
+          "roughness": 0.58,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-hair",
+          "color": "#2a160f",
+          "roughness": 0.72,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-jacket",
+          "color": "#9a3a62",
+          "roughness": 0.48,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-shirt",
+          "color": "#f0e2c4",
+          "roughness": 0.62,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-trousers",
+          "color": "#1c2744",
+          "roughness": 0.6,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-shoe",
+          "color": "#16141c",
+          "roughness": 0.4,
+          "metalness": 0.15,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-gold",
+          "color": "#d7b15a",
+          "roughness": 0.3,
+          "metalness": 0.7,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-eye",
+          "color": "#f4efe8",
+          "roughness": 0.35,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-pupil",
+          "color": "#1a120e",
+          "roughness": 0.3,
+          "metalness": 0.04,
+          "emissive": "#000000",
+          "transparent": false
+        },
+        {
+          "name": "adult-neon",
+          "color": "#ff4fa3",
+          "roughness": 0.3,
+          "metalness": 0.04,
+          "emissive": "#ff2a88",
+          "transparent": false
+        }
+      ],
+      "geometries": 67,
+      "textures": 5
+    },
+    "exception": null
+  },
+  "logs": []
+}

@@ -1,0 +1,44 @@
+{
+  "running": {
+    "dancers": 20,
+    "audio": "running",
+    "time": -0.007900000023841813
+  },
+  "joined": {
+    "id": 0,
+    "label": "คุณพลอย",
+    "x": 74,
+    "y": 1588,
+    "state": "ENTERING"
+  },
+  "walked": {
+    "id": 0,
+    "label": "คุณพลอย",
+    "x": 116,
+    "y": 1588,
+    "state": "ENTERING"
+  },
+  "gifted": {
+    "who": "คุณพลอย",
+    "banner": "AUTOPILOT ON",
+    "state": "running",
+    "dancers": 20
+  },
+  "othersMoved": 1,
+  "pauseHeld": true,
+  "resumeMoved": 2,
+  "pausedState": "paused",
+  "resumedState": "running",
+  "banner": "AUTOPILOT ON",
+  "webmLength": 66184,
+  "frameDt": {
+    "p50": 50,
+    "p95": 50.1,
+    "n": 2
+  },
+  "paintMs": {
+    "p50": 5.5,
+    "p95": 14.5,
+    "n": 100
+  }
+}

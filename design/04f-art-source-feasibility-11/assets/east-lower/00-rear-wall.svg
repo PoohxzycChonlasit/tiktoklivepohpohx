@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<title>East Lower | recessed rear wall</title>
+<desc>Independent opaque wall plane within the existing lower balcony bay. Coordinates match the flattened source frame; this is design-only.</desc>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55206f"/><stop offset=".38" stop-color="#3b165c"/><stop offset="1" stop-color="#291044"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#71348d" stop-opacity=".5"/><stop offset="1" stop-color="#1b0c30" stop-opacity=".12"/></linearGradient>
+ <pattern id="micro" width="11" height="9" patternUnits="userSpaceOnUse" patternTransform="skewY(11)">
+  <path d="M0 8.5H11" stroke="#a543c5" stroke-opacity=".18" stroke-width=".6"/>
+  <circle cx="2" cy="2" r=".55" fill="#fa4ce8" fill-opacity=".28"/>
+ </pattern>
+</defs>
+<g id="recessed-wall">
+ <path d="M684 352 941 403 941 437 684 386Z" fill="url(#wall)" stroke="#24103b" stroke-width="1.5"/>
+ <path d="M684 352 941 403 941 437 684 386Z" fill="url(#micro)" opacity=".72"/>
+ <path d="M690 355.2 935 403.8 935 433.8 690 385.2Z" fill="url(#panel)" stroke="#6c3187" stroke-width=".8"/>
+ <path d="M695 356.2V385.2M740 365.2V394.2M790 375.1V404.1M840 385V414M890 394.9V423.9M930 402.8V431.8" stroke="#24103e" stroke-width="2.2" opacity=".8"/>
+ <path d="M684 352 941 403M684 386 941 437" stroke="#9c43ba" stroke-width="1.15" opacity=".7"/>
+ <path d="M687 354.2 938 404" stroke="#ffbd4d" stroke-width="1.15" opacity=".76"/>
+ <path d="M687 383.8 938 433.6" stroke="#ef3be5" stroke-width="1.35" opacity=".68"/>
+ <path d="M690 359 935 407.6M690 378.5 935 427.1" stroke="#d65de9" stroke-width=".55" opacity=".3"/>
+</g>
+</svg>

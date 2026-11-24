@@ -1,0 +1,556 @@
+{
+  "mission": "04F-15-ARCHITECTURE-GEOMETRY-MAP",
+  "assessment": "Geometry baseline prepared for owner review",
+  "sourceIdentityAtInspection": {
+    "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+    "worktree": "already dirty; existing changes preserved",
+    "gitWrites": "none"
+  },
+  "approvedMaster": {
+    "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+    "frame": {
+      "width": 941,
+      "height": 1672
+    },
+    "sha256": "A27E4A765DA97F78A65866D6D59AEE4E6C064B9327A3034EBC1E7285E4E7C608"
+  },
+  "latestRecoveredRuntime": {
+    "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-visual-architecture-reset-10-recovered-baseline-composition-off-360x640.png",
+    "frame": {
+      "width": 360,
+      "height": 640
+    },
+    "capture": "2026-11-19 02:24 local saved baseline, static image, not a fresh run",
+    "sha256": "7F959B258D20B9388F6E8165595720E9DF0ECC25677F977450DF426D0DBC131D"
+  },
+  "prior1080RoleRuntime": {
+    "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-east-lower-authored-art-proof-09-100-before-1080x1920.png",
+    "frame": {
+      "width": 1080,
+      "height": 1920
+    },
+    "capture": "04F-09 before capture; older cross-check showing the role actors, not latest baseline",
+    "sha256": "AD366D1429757DFB046A991E75098B5F339B0D75D269389DA1B0A782B0A5F715"
+  },
+  "currentGeneratedArchitecture": {
+    "path": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+    "frame": {
+      "width": 941,
+      "height": 1670
+    },
+    "sha256": "FB4773A43D7AD1CA89B775509E224858F52ED81458697DE2647E3226B07195CC",
+    "limitation": "flattened generated architecture; 2 px shorter than approved master"
+  },
+  "projection": {
+    "referenceFrame": {
+      "width": 941,
+      "height": 1672
+    },
+    "runtimeCanvas": {
+      "width": 1080,
+      "height": 1920
+    },
+    "scaleTo1080": {
+      "x": 1.147715,
+      "y": 1.148325
+    },
+    "scaleTo360": {
+      "x": 0.382572,
+      "y": 0.382775
+    },
+    "baseFloor": "project(x,y) = (540 + 47*(x-y), 640 + 23.5*(x+y))",
+    "balcony": "roleSurfaceScreenPoint bilinearly maps Director-space bounds into each authored screen quad; elevated role projection is separate from the ground-floor isometric transform"
+  },
+  "visualTraceMethod": "Approximate front-gold-rail centerlines traced from fused approved raster; ±8 reference pixels. They are visual guides, not authored deck or collision boundaries.",
+  "approvedVisualBands": [
+    {
+      "id": "W1",
+      "wing": "west",
+      "ordinal": 1,
+      "position": "uppermost",
+      "frontRailTracePx": [
+        [
+          0,
+          270
+        ],
+        [
+          205,
+          195
+        ]
+      ],
+      "traceUncertaintyPx": 8
+    },
+    {
+      "id": "W2",
+      "wing": "west",
+      "ordinal": 2,
+      "position": "middle",
+      "frontRailTracePx": [
+        [
+          0,
+          371
+        ],
+        [
+          251,
+          279
+        ]
+      ],
+      "traceUncertaintyPx": 8
+    },
+    {
+      "id": "W3",
+      "wing": "west",
+      "ordinal": 3,
+      "position": "lower",
+      "frontRailTracePx": [
+        [
+          20,
+          495
+        ],
+        [
+          219,
+          421
+        ]
+      ],
+      "traceUncertaintyPx": 8
+    },
+    {
+      "id": "E1",
+      "wing": "east",
+      "ordinal": 1,
+      "position": "uppermost",
+      "frontRailTracePx": [
+        [
+          746,
+          195
+        ],
+        [
+          941,
+          270
+        ]
+      ],
+      "traceUncertaintyPx": 8
+    },
+    {
+      "id": "E2",
+      "wing": "east",
+      "ordinal": 2,
+      "position": "middle",
+      "frontRailTracePx": [
+        [
+          690,
+          280
+        ],
+        [
+          941,
+          370
+        ]
+      ],
+      "traceUncertaintyPx": 8
+    },
+    {
+      "id": "E3",
+      "wing": "east",
+      "ordinal": 3,
+      "position": "lower",
+      "frontRailTracePx": [
+        [
+          719,
+          421
+        ],
+        [
+          919,
+          495
+        ]
+      ],
+      "traceUncertaintyPx": 8
+    }
+  ],
+  "currentDirectorSupportPolygons": [
+    {
+      "id": "west-upper-balcony",
+      "elevation": 2,
+      "worldBounds": {
+        "maxX": 17.4,
+        "minX": 11.8,
+        "minY": 23.52,
+        "maxY": 25.32
+      },
+      "supportPolygonPx": [
+        [
+          0,
+          334.02
+        ],
+        [
+          250,
+          284.02
+        ],
+        [
+          250,
+          332.26
+        ],
+        [
+          0,
+          382.26
+        ]
+      ],
+      "frontRailLinePx": [
+        [
+          0,
+          384.94
+        ],
+        [
+          250,
+          334.94
+        ]
+      ],
+      "assignedActorIds": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "east-upper-balcony",
+      "elevation": 2,
+      "worldBounds": {
+        "maxX": 25.32,
+        "minX": 23.52,
+        "minY": 12,
+        "maxY": 17
+      },
+      "supportPolygonPx": [
+        [
+          690,
+          291.02
+        ],
+        [
+          941,
+          341.02
+        ],
+        [
+          941,
+          389.26
+        ],
+        [
+          690,
+          339.26
+        ]
+      ],
+      "frontRailLinePx": [
+        [
+          690,
+          341.94
+        ],
+        [
+          941,
+          391.94
+        ]
+      ],
+      "assignedActorIds": [
+        6,
+        10
+      ]
+    },
+    {
+      "id": "west-lower-balcony",
+      "elevation": 1,
+      "worldBounds": {
+        "maxX": 18,
+        "minX": 13.8,
+        "minY": 21.52,
+        "maxY": 23.32
+      },
+      "supportPolygonPx": [
+        [
+          0,
+          441.02
+        ],
+        [
+          250,
+          391.02
+        ],
+        [
+          250,
+          439.26
+        ],
+        [
+          0,
+          489.26
+        ]
+      ],
+      "frontRailLinePx": [
+        [
+          0,
+          491.94
+        ],
+        [
+          250,
+          441.94
+        ]
+      ],
+      "assignedActorIds": [
+        7,
+        11
+      ]
+    },
+    {
+      "id": "east-lower-balcony",
+      "elevation": 1,
+      "worldBounds": {
+        "maxX": 25.32,
+        "minX": 23.52,
+        "minY": 18.5,
+        "maxY": 23.5
+      },
+      "supportPolygonPx": [
+        [
+          690,
+          391.02
+        ],
+        [
+          941,
+          441.02
+        ],
+        [
+          941,
+          489.26
+        ],
+        [
+          690,
+          439.26
+        ]
+      ],
+      "frontRailLinePx": [
+        [
+          690,
+          441.94
+        ],
+        [
+          941,
+          491.94
+        ]
+      ],
+      "assignedActorIds": [
+        8,
+        12
+      ]
+    }
+  ],
+  "currentActorAnchors": [
+    {
+      "id": 5,
+      "zone": "west-upper-balcony",
+      "world": {
+        "y": 25,
+        "x": 13
+      },
+      "projectedFootPx": {
+        "y": 362.97,
+        "x": 53.571
+      }
+    },
+    {
+      "id": 6,
+      "zone": "east-upper-balcony",
+      "world": {
+        "y": 13,
+        "x": 25
+      },
+      "projectedFootPx": {
+        "y": 340.684,
+        "x": 740.2
+      }
+    },
+    {
+      "id": 7,
+      "zone": "west-lower-balcony",
+      "world": {
+        "y": 23,
+        "x": 15
+      },
+      "projectedFootPx": {
+        "y": 466.398,
+        "x": 71.429
+      }
+    },
+    {
+      "id": 8,
+      "zone": "east-lower-balcony",
+      "world": {
+        "y": 19,
+        "x": 25
+      },
+      "projectedFootPx": {
+        "y": 435.684,
+        "x": 715.1
+      }
+    },
+    {
+      "id": 9,
+      "zone": "west-upper-balcony",
+      "world": {
+        "y": 25,
+        "x": 16
+      },
+      "projectedFootPx": {
+        "y": 336.184,
+        "x": 187.5
+      }
+    },
+    {
+      "id": 10,
+      "zone": "east-upper-balcony",
+      "world": {
+        "y": 16,
+        "x": 25
+      },
+      "projectedFootPx": {
+        "y": 370.684,
+        "x": 890.8
+      }
+    },
+    {
+      "id": 11,
+      "zone": "west-lower-balcony",
+      "world": {
+        "y": 23,
+        "x": 17
+      },
+      "projectedFootPx": {
+        "y": 442.589,
+        "x": 190.476
+      }
+    },
+    {
+      "id": 12,
+      "zone": "east-lower-balcony",
+      "world": {
+        "y": 22,
+        "x": 25
+      },
+      "projectedFootPx": {
+        "y": 465.684,
+        "x": 865.7
+      }
+    }
+  ],
+  "observedMismatch": {
+    "approvedVisibleLevels": 6,
+    "directorSupportSections": 4,
+    "missingRoleSurfaces": [
+      "W1",
+      "E1"
+    ],
+    "currentUpperSectionsAppearNear": "middle visual tiers W2/E2",
+    "currentLowerSectionsAppearNear": "lower visual tiers W3/E3",
+    "geometryAssessment": "Current Director frontRailLine compared with approximate master visual front-rail traces: West upper +14 to +56 px, East upper +62 to +22 px; West lower -7 to +27 px, East lower +27 to -7 px. Trace uncertainty ±8 px. Current role support and rail lines were calibrated on generated runtime art; these offsets do not validate feet on the approved master.",
+    "actorScale": "Balcony role multiplier is 0.68; customer runtime manifest nominal renderHeightPx is 100, giving a 68 reference-pixel nominal actor height before canvas scaling. Master guests are fused, visibly smaller decorative figures; exact source-pixel scale cannot be recovered or independently verified."
+  },
+  "proposedEightGuestDistribution": [
+    {
+      "level": "W1",
+      "count": 1,
+      "actorIds": [
+        5
+      ]
+    },
+    {
+      "level": "W2",
+      "count": 2,
+      "actorIds": [
+        7,
+        9
+      ]
+    },
+    {
+      "level": "W3",
+      "count": 1,
+      "actorIds": [
+        11
+      ]
+    },
+    {
+      "level": "E1",
+      "count": 1,
+      "actorIds": [
+        6
+      ]
+    },
+    {
+      "level": "E2",
+      "count": 2,
+      "actorIds": [
+        8,
+        10
+      ]
+    },
+    {
+      "level": "E3",
+      "count": 1,
+      "actorIds": [
+        12
+      ]
+    }
+  ],
+  "distributionNote": "One / two / one across uppermost, middle, lower on each wing. This is only a layout proposal; retain existing Director assignments and anchors until the owner approves art and geometry calibration.",
+  "minimumCleanAssets": [
+    "Empty pixel-aligned 941×1672 approved-master backplate with baked balcony guests removed from all six guest bays while preserving original facade, lighting, windows and rail pattern.",
+    "Six clean deck plane masks/layers, including rear edge, usable depth and structural fascia, mapped to the original tiers.",
+    "Six separable original-ornament foreground rail masks or vector paths with front-edge/depth boundaries and end joins.",
+    "Foreground occlusion masks for railings and intersecting foliage/facade trim.",
+    "Per-level reference-pixel deck polygons, safe standing anchors, elevation labels and projection/scale registration."
+  ],
+  "limitations": [
+    "The approved master is flattened: guest, railing, deck, wall, windows and lighting pixels overlap; exact deck boundaries are approximate.",
+    "Current scene support has four role surfaces, two elevations and eight anchors, not six role surfaces.",
+    "No runtime or renderer modifications are authorized in this mission."
+  ],
+  "outputs": [
+    "evidence/ncc-04f-15-approved-master-six-level-map-941x1672.png",
+    "evidence/ncc-04f-15-approved-vs-current-runtime-annotated-720x684.png"
+  ],
+  "runtimeModified": false,
+  "worldDirectorModified": false,
+  "actorAnchorsModified": false,
+  "gitWrites": false,
+  "railTraceComparisons": [
+    {
+      "currentRailEndDeltaPx": 55.57,
+      "currentRailStartDeltaPx": 13.94,
+      "surface": "west-upper-balcony vs W2"
+    },
+    {
+      "currentRailEndDeltaPx": 21.94,
+      "currentRailStartDeltaPx": 61.94,
+      "surface": "east-upper-balcony vs E2"
+    },
+    {
+      "currentRailEndDeltaPx": 27.14,
+      "currentRailStartDeltaPx": -7.06,
+      "surface": "west-lower-balcony vs W3"
+    },
+    {
+      "currentRailEndDeltaPx": -7.4,
+      "currentRailStartDeltaPx": 26.72,
+      "surface": "east-lower-balcony vs E3"
+    }
+  ],
+  "anchorCompatibility": {
+    "currentDirectorAssignment": "Two actors on each of four existing role surfaces: W upper, E upper, W lower, E lower; current support levels are elevation 2 and 1.",
+    "currentRoleFootRailOffsetPx": -11.26,
+    "offsetConvention": "Projected actor foot y minus current authored frontRailLine y; negative is screen-upstage/behind the current rail.",
+    "applicability": "This value is measured only against generated current-scene geometry. It does not establish deck support or rail placement in the approved master.",
+    "missingApprovedTierAnchors": [
+      "W1",
+      "E1"
+    ],
+    "masterActorCompatibility": "The approved master fuses small decorative balcony figures with the architecture. No independent master character anchors or exact sprite scale can be measured.",
+    "proposalRequires": "Reassign the eight stationary guest roles across six tiers and recalibrate their positions, elevations, support polygons, rail occlusion, scale, and foliage clearance after source art is approved."
+  },
+  "visualGeometryLimits": {
+    "sourceRaster": "Approved master is one flattened 941x1672 raster.",
+    "deckBoundaries": "Approximate only; visible rail traces do not reveal the hidden rear deck edge or exact walkable polygon.",
+    "projection": "Six rail traces are manually sampled screen-space lines. They are not asserted to share one mathematically exact floor plane.",
+    "scale": "Reference image includes fused illustrative guests, not reusable runtime sprites; compare scale visually only."
+  }
+}

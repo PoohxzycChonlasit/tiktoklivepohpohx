@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <title>East Lower structural fascia</title>
+  <desc>Short fascia contained within the existing lower facade band; it joins the deck edge to the building.</desc>
+  <defs><linearGradient id="fascia" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#76268f"/><stop offset=".36" stop-color="#47135f"/><stop offset="1" stop-color="#1b0a30"/></linearGradient></defs>
+  <g id="structural-fascia">
+    <path d="M690 454 941 504 941 516 690 466Z" fill="url(#fascia)" stroke="#120820" stroke-width="2"/>
+    <path d="M690 455.5 941 505.5" fill="none" stroke="#ffbf48" stroke-width="1.8"/>
+    <path d="M690 463 941 513" fill="none" stroke="#ee31e8" stroke-width="2.2"/>
+    <path d="M690 465 941 515" fill="none" stroke="#37dfff" stroke-width="1" opacity=".84"/>
+    <path d="M706 458 706 469M754 468 754 479M805 478 805 489M856 488 856 499M908 498 908 509" stroke="#b249d0" stroke-width="1.2" opacity=".7"/>
+  </g>
+</svg>

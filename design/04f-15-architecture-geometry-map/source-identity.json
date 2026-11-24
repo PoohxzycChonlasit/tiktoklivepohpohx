@@ -1,0 +1,100 @@
+{
+  "mission": "04F-15-ARCHITECTURE-GEOMETRY-MAP",
+  "identity": "local-04f15-geometry-map-03c133d32f2893884bd0836e4039d37c04f84998c3962526f1d66e31d827b7f0",
+  "identitySha256": "03c133d32f2893884bd0836e4039d37c04f84998c3962526f1d66e31d827b7f0",
+  "sourceCheckpoint": {
+    "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+    "worktreeStatusEntriesObserved": 67,
+    "statusCountIncludesThisMissionDesignFiles": true,
+    "gitWrites": "none"
+  },
+  "scope": {
+    "runtimeModified": false,
+    "worldDirectorModified": false,
+    "actorAnchorsModified": false,
+    "newArtGenerated": false
+  },
+  "identityMethod": "SHA-256 over path-sorted repo-relative path, tab, file SHA-256 rows joined by LF; receipt excludes itself.",
+  "files": [
+    {
+      "path": "design/04f-15-architecture-geometry-map/evidence/ncc-04f-15-approved-master-six-level-map-941x1672.png",
+      "sha256": "2b97c7a268e3efc1aacad240698414d7010f2780ea57f1cb4bd9dac54f060dba",
+      "bytes": 5004898
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/evidence/ncc-04f-15-approved-vs-current-runtime-annotated-720x684.png",
+      "sha256": "94ef9bb4ef07e1137802abefbab1ee6035352e22dd310b8a18bd034e1132560c",
+      "bytes": 1488768
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/geometry-map.json",
+      "sha256": "6a03dd0e1bad249c0989150d1287eb144f96c67d9b0924b4e44c7646810c8f71",
+      "bytes": 14197
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/inputs/approved-east-wing-coordinate-grid.png",
+      "sha256": "24e04f15d5fe1e414095fafed257000acdbf40d423725816be66ebc0a74d4668",
+      "bytes": 455887
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/inputs/approved-east-wing-crop-3x.png",
+      "sha256": "49a550f82e6e4038b516a23f033b6e315360dad4ede45a7481b2d78ac70d4f84",
+      "bytes": 405204
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/inputs/approved-west-wing-crop-3x.png",
+      "sha256": "eb2d95871e5cd05194f13d0e9deee09b98317f0aeab29c7c84193a2ef90bcc0f",
+      "bytes": 404791
+    },
+    {
+      "path": "design/04f-15-architecture-geometry-map/README.md",
+      "sha256": "708ddde89b351c4ed48ca7e5b8ebaac41a3c6940888acfca074ac966f61d722b",
+      "bytes": 6478
+    },
+    {
+      "path": "experiments/full-2d-isometric-club-01/preview/evidence/approved-full-club-master-copy.png",
+      "sha256": "a27e4a765da97f78a65866d6d59aee4e6c064b9327a3034ebc1e7285e4e7c608",
+      "bytes": 4157176
+    },
+    {
+      "path": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+      "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc",
+      "bytes": 1217151
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+      "sha256": "3cd742fa448bd0d6eab0589bd05fe6b50bcb7f2e321fe268f69eb07143d55cc2",
+      "bytes": 3306
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/customer-character-runtime-manifest.json",
+      "sha256": "6b82b855da4af9705c623a7af3280b4ac9e79531e96a7d400a821201d1337fb1",
+      "bytes": 12536
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-east-lower-authored-art-proof-09-100-before-1080x1920.png",
+      "sha256": "ad366d1429757dfb046a991e75098b5f339b0d75d269389da1b0a782b0a5f715",
+      "bytes": 4836110
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/evidence/ncc-04f-visual-architecture-reset-10-recovered-baseline-composition-off-360x640.png",
+      "sha256": "7f959b258d20b9388f6e8165595720e9df0ecc25677f977450df426d0dbc131d",
+      "bytes": 614371
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/physics-config.mjs",
+      "sha256": "3c8efb39c7a633d59c7b6b2cf81616bdd5c675312480cc692dbf2227f73a7585",
+      "bytes": 24826
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+      "sha256": "090ad87989e148801527665fc32077a379ace3d55c825143019030c224f6e4b5",
+      "bytes": 169747
+    },
+    {
+      "path": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+      "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c",
+      "bytes": 13701
+    }
+  ]
+}

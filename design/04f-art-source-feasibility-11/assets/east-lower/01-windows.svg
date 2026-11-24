@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<title>East Lower | arched illuminated windows</title>
+<desc>Independent glazing, mullions, colored panes and glow marks; five windows follow the east-wing diagonal.</desc>
+<defs>
+ <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b43ad0"/><stop offset=".3" stop-color="#32104c"/><stop offset=".75" stop-color="#190b2c"/><stop offset="1" stop-color="#8c31ad"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2=".35" y2="1"><stop stop-color="#ec55ee"/><stop offset=".28" stop-color="#9d31cc"/><stop offset=".72" stop-color="#42156e"/><stop offset="1" stop-color="#200d3d"/></linearGradient>
+ <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff16d"/><stop offset=".4" stop-color="#ff9c39" stop-opacity=".9"/><stop offset="1" stop-color="#fa36da" stop-opacity="0"/></linearGradient>
+ <filter id="glow" x="-.5" y="-.4" width="2" height="1.8"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <g id="window">
+  <path d="M0 26V8C0-2 29-2 29 8V26Z" fill="#180a2a" stroke="#120820" stroke-width="1.8"/>
+  <path d="M2.4 24.5V8.5C2.4 1 26.6 1 26.6 8.5V24.5Z" fill="url(#glass)" stroke="#aa42ca" stroke-width="1.1"/>
+  <path d="M14.5 3V25M3 13H26" stroke="#27103d" stroke-width="2.2"/>
+  <path d="M5 5.4V22.5M23 6V23" stroke="#ff77ed" stroke-width=".75" opacity=".75"/>
+  <path d="M4 15H12V23H4ZM17 4H24V11H17Z" fill="url(#warm)" opacity=".75"/>
+  <path d="M6 8H10M18 17H24M8 19H11" stroke="#fff36b" stroke-width=".85" opacity=".78" filter="url(#glow)"/>
+  <path d="M5 12l2-2 2 2-2 2Z M18 13l2-2 2 2-2 2Z" fill="#fff7a5" opacity=".85"/>
+  <path d="M2.4 24.5H26.6" stroke="#ffb844" stroke-width="1.2"/>
+ </g>
+</defs>
+<g id="individual-window-units">
+ <use href="#window" x="700" y="358"/>
+ <use href="#window" x="747" y="367.4"/>
+ <use href="#window" x="794" y="376.8"/>
+ <use href="#window" x="841" y="386.2"/>
+ <use href="#window" x="888" y="395.6"/>
+</g>
+</svg>

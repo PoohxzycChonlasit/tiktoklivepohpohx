@@ -1,0 +1,47 @@
+{
+  "mission": "04F-10B-IN-CONTEXT-BALCONY-DESIGN",
+  "artifactMode": "static-design-only",
+  "referenceFramePx": { "width": 941, "height": 1672 },
+  "captureFramesPx": {
+    "mobile": { "width": 360, "height": 640 },
+    "full": { "width": 1080, "height": 1920 }
+  },
+  "sourceGeometry": {
+    "surfaceId": "east-lower-balcony",
+    "elevation": 1,
+    "worldBounds": { "minX": 23.52, "maxX": 25.32, "minY": 18.5, "maxY": 23.5 },
+    "axisOrder": "yx",
+    "artScreenVerticesRearLeftRearRightFrontRightFrontLeft": [[690,387],[941,437],[941,504],[690,454]],
+    "projectedSupportQuad": [[690,391.02],[941,441.02],[941,489.26],[690,439.26]],
+    "usableQuad": [[710.08,399.844],[920.92,441.844],[920.92,480.436],[710.08,438.436]],
+    "frontRailBase": [[690,441.94],[941,491.94]],
+    "frontRailHeightPx": 24,
+    "designClearRearWallTop": [[684,352],[941,403]],
+    "designFasciaBottom": [[684,465],[941,516]]
+  },
+  "actors": [
+    {
+      "actorId": 8,
+      "appearanceId": "fantasy-fairy",
+      "world": { "x": 25, "y": 19 },
+      "elevation": 1,
+      "referenceFootPx": { "x": 715.1, "y": 435.68 },
+      "outputFootPx1080x1920": { "x": 820.73, "y": 500.31 },
+      "renderScale": 0.68,
+      "bodyFramePxAtReference": { "width": 45.33, "height": 68 },
+      "railClearancePxAtReference": 11.26
+    },
+    {
+      "actorId": 12,
+      "appearanceId": "modern-clubwear",
+      "world": { "x": 25, "y": 22 },
+      "elevation": 1,
+      "referenceFootPx": { "x": 865.7, "y": 465.68 },
+      "outputFootPx1080x1920": { "x": 993.58, "y": 534.76 },
+      "renderScale": 0.68,
+      "bodyFramePxAtReference": { "width": 45.33, "height": 68 },
+      "railClearancePxAtReference": 11.26
+    }
+  ],
+  "interpretation": "Foot points are computed from the existing roleSurfaceScreenPoint mapping on the projected support quad. The art proposal uses the larger existing bay polygon and the current front rail datum; no world coordinates, role surfaces, actor assignments, runtime renderer or physics are changed."
+}

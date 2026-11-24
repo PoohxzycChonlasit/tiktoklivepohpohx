@@ -1,0 +1,362 @@
+[
+  {
+    "id": "vampire-aristocrat",
+    "sourceFile": "assets/customer-redesign-02/source/01-vampire-aristocrat-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/01-vampire-aristocrat-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/01-vampire-aristocrat-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 2665679,
+    "bodyBytes": 167754,
+    "portraitBytes": 40208,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "layered-witch",
+    "sourceFile": "assets/customer-redesign-02/source/02-layered-witch-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/02-layered-witch-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/02-layered-witch-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 2376235,
+    "bodyBytes": 141314,
+    "portraitBytes": 36651,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "banana-partygoer",
+    "sourceFile": "assets/customer-redesign-02/source/03-banana-partygoer-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/03-banana-partygoer-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/03-banana-partygoer-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 1958084,
+    "bodyBytes": 99219,
+    "portraitBytes": 36439,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "astronaut",
+    "sourceFile": "assets/customer-redesign-02/source/04-astronaut-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/04-astronaut-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/04-astronaut-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 252,
+    "sourceBytes": 2295989,
+    "bodyBytes": 146588,
+    "portraitBytes": 43271,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "glam-disco",
+    "sourceFile": "assets/customer-redesign-02/source/05-glam-disco-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/05-glam-disco-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/05-glam-disco-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 2253211,
+    "bodyBytes": 123398,
+    "portraitBytes": 39036,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "cyberpunk-streetwear",
+    "sourceFile": "assets/customer-redesign-02/source/06-cyberpunk-streetwear-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/06-cyberpunk-streetwear-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/06-cyberpunk-streetwear-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 2005893,
+    "bodyBytes": 104622,
+    "portraitBytes": 33554,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "gothic-formalwear",
+    "sourceFile": "assets/customer-redesign-02/source/07-gothic-formalwear-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/07-gothic-formalwear-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/07-gothic-formalwear-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 252,
+    "sourceBytes": 1893848,
+    "bodyBytes": 94462,
+    "portraitBytes": 32275,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "fantasy-fairy",
+    "sourceFile": "assets/customer-redesign-02/source/08-fantasy-fairy-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/08-fantasy-fairy-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/08-fantasy-fairy-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 2495551,
+    "bodyBytes": 151282,
+    "portraitBytes": 38167,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "plush-red-panda",
+    "sourceFile": "assets/customer-redesign-02/source/09-plush-animal-mascot-source.png",
+    "sourceWidth": 1086,
+    "sourceHeight": 1448,
+    "bodyFile": "assets/customer-redesign-02/runtime/09-plush-animal-mascot-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/09-plush-animal-mascot-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 252,
+    "sourceBytes": 1896550,
+    "bodyBytes": 142805,
+    "portraitBytes": 43966,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 42.67,
+      "width": 256.0,
+      "height": 341.33
+    }
+  },
+  {
+    "id": "pirate-party",
+    "sourceFile": "assets/customer-redesign-02/source/10-pirate-party-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/10-pirate-party-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/10-pirate-party-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 253,
+    "sourceBytes": 2458050,
+    "bodyBytes": 144574,
+    "portraitBytes": 39578,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "luxury-masquerade",
+    "sourceFile": "assets/customer-redesign-02/source/11-luxury-masquerade-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/11-luxury-masquerade-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/11-luxury-masquerade-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 43,
+    "sourceBytes": 2284007,
+    "bodyBytes": 139480,
+    "portraitBytes": 27387,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  },
+  {
+    "id": "modern-clubwear",
+    "sourceFile": "assets/customer-redesign-02/source/12-modern-clubwear-source.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1536,
+    "bodyFile": "assets/customer-redesign-02/runtime/12-modern-clubwear-body.png",
+    "bodyWidth": 256,
+    "bodyHeight": 384,
+    "headHoleCenterAlpha": 0,
+    "bodyCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFile": "assets/customer-redesign-02/runtime/12-modern-clubwear-portrait.png",
+    "portraitWidth": 128,
+    "portraitHeight": 128,
+    "portraitCornerAlpha": 0,
+    "portraitCenterAlpha": 252,
+    "sourceBytes": 1859722,
+    "bodyBytes": 95713,
+    "portraitBytes": 33065,
+    "bodyContentTransform": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 256.0,
+      "height": 384.0
+    }
+  }
+]

@@ -1,0 +1,749 @@
+{
+  "mission": "07M-GIFT-LIFECYCLE-RECONCILIATION-01",
+  "captureArm": "candidate",
+  "runId": "ncc-07m-gift-lifecycle-reconciliation-01-candidate-1-2026-11-24T06-40-36-557Z",
+  "startedAt": "2026-11-24T06:40:36.559Z",
+  "browser": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "viewport": {
+      "width": 950,
+      "height": 866
+    },
+    "devicePixelRatio": 1,
+    "canvas": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "scenario": {
+    "seed": 409,
+    "requestedPhysicalActorCount": 100,
+    "actorCount": 100,
+    "npcCount": 98,
+    "viewerSlots": [
+      0,
+      99
+    ],
+    "viewers": [
+      {
+        "id": 0,
+        "identityKey": "id:mock:viewer:a",
+        "position": {
+          "x": 10,
+          "y": 16
+        },
+        "action": {
+          "objectId": "club-entrance",
+          "eventId": "mock:standing:1",
+          "direction": "in",
+          "state": "resumed",
+          "phase": "crossing",
+          "index": 13,
+          "elapsed": 4.933333333333326,
+          "blockedFor": 0,
+          "retryElapsed": 0,
+          "clearInside": true
+        }
+      },
+      {
+        "id": 99,
+        "identityKey": "id:mock:viewer:b",
+        "position": {
+          "x": 12,
+          "y": 15
+        },
+        "action": {
+          "objectId": "club-entrance",
+          "eventId": "mock:standing:2",
+          "direction": "in",
+          "state": "resumed",
+          "phase": "crossing",
+          "index": 10,
+          "elapsed": 3.933333333333329,
+          "blockedFor": 0,
+          "retryElapsed": 0,
+          "clearInside": true,
+          "clearInsideTarget": {
+            "x": 12,
+            "y": 15
+          }
+        }
+      }
+    ],
+    "directorState": "running",
+    "current": null
+  },
+  "source": {
+    "currentResourceHashes": {
+      "algorithm": "SHA-256; sorted resource path<TAB>hash rows",
+      "revision": "local-d4bd2ae4b5843d46618308a6ce6628f4baa0f048f846869b977a1c84bda3a297",
+      "expectedResourceCount": 10,
+      "resources": [
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/index.html",
+          "sha256": "729c59df04e16e411e15ec3c59f3e08942b2378e89a978a7fae1fd713b9b3112"
+        },
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/thai-mock-live-test-panel.css?mission=07l-minimal-local-audio-integration-01",
+          "sha256": "353c502c6f862059d7536f77ef13acf0757d71993b99baa6a1fc6d497e3fceb6"
+        },
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+          "sha256": "7b3ab942a0f3adeb23767816bb6f46cc6546334e5b5cc242a0d43e2d25179852"
+        },
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/local-audio-session.mjs",
+          "sha256": "8032f95a488f5579747adf6871420e7a23f8395636aceff69cc7b7296e432b07"
+        },
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/physics-config.mjs",
+          "sha256": "6915364027bb8dd9ac1a62ac6f6abc7629e8bda53a0b27d665bb198ad5e27bfb"
+        },
+        {
+          "path": "/public/src/audio-director.mjs",
+          "sha256": "10c9b1ed67b9595536d7fc1b7a87dc84036681c50b1ef181ade75da980d4bbaf"
+        },
+        {
+          "path": "/public/src/world-director.mjs",
+          "sha256": "831a522a33c9829f5f992319b11e8df3ae86179c4d13e55be20913ce93ff4548"
+        },
+        {
+          "path": "/public/src/mock-event-source.mjs",
+          "sha256": "cf29e448e21e00dff36f0d86086a5b7666c40f96434cb8315b0309eb3c063dc7"
+        },
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/thai-mock-live-test-panel.mjs",
+          "sha256": "9302c7ed343ea376b2482c1046b7e3c241351eb746b83749bee0a732b4ee3322"
+        },
+        {
+          "path": "/experiments/standing-club-100-physics-entrance-04/preview/thai-mock-live-event-lifecycle.mjs",
+          "sha256": "facd57a8193f169f7abfd186c082ecf3077a8a6227952fd0e6d2e69b15d18939"
+        }
+      ],
+      "errors": []
+    },
+    "historicalPreviewManifest": {
+      "status": "stale historical manifest; not used as current source identity",
+      "sourceRevision": "local-d4ad27625cc2f97803504d8774d579a7750b619e80c65d95b79668b618cddfe2"
+    }
+  },
+  "audio": {
+    "requested": true,
+    "state": "running",
+    "contextState": "running",
+    "audioEnabled": true,
+    "bpm": 120,
+    "sampleRate": 48000,
+    "error": null,
+    "voiceEnabled": false,
+    "outputTrack": [
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      }
+    ]
+  },
+  "capture": {
+    "sequence": 1,
+    "audioIncluded": true,
+    "videoOnlyReason": null,
+    "requestedFrameRate": 30,
+    "durationLimitMs": 12000,
+    "trackCounts": {
+      "video": 1,
+      "audio": 1
+    },
+    "inputTracks": [
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      },
+      {
+        "kind": "video",
+        "label": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "aspectRatio": 0.5625,
+          "deviceId": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+          "frameRate": 30,
+          "height": 1920,
+          "resizeMode": "none",
+          "width": 1080
+        }
+      }
+    ],
+    "mimeType": "video/webm;codecs=vp9,opus",
+    "blobType": "video/webm;codecs=vp9,opus",
+    "blobBytes": 4632235,
+    "blobSha256": "fc5f49b828e1d69417b8bc02a3d6b071e9d091cb4ee303457eda6d027f840d99",
+    "tracksBeforeCleanup": [
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      },
+      {
+        "kind": "video",
+        "label": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "aspectRatio": 0.5625,
+          "deviceId": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+          "frameRate": 30,
+          "height": 1920,
+          "resizeMode": "none",
+          "width": 1080
+        }
+      }
+    ],
+    "ownedTracksBeforeCleanup": [
+      {
+        "kind": "video",
+        "label": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "aspectRatio": 0.5625,
+          "deviceId": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+          "frameRate": 30,
+          "height": 1920,
+          "resizeMode": "none",
+          "width": 1080
+        }
+      },
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      }
+    ],
+    "sourceTracksBeforeCleanup": [
+      {
+        "kind": "video",
+        "label": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "aspectRatio": 0.5625,
+          "deviceId": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+          "frameRate": 30,
+          "height": 1920,
+          "resizeMode": "none",
+          "width": 1080
+        }
+      }
+    ],
+    "sharedAudioTracksBeforeCleanup": [
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      }
+    ]
+  },
+  "mediaInspection": {
+    "audio": {
+      "available": true,
+      "channels": 2,
+      "sampleRate": 48000,
+      "sampleFrames": 576000,
+      "durationSeconds": 12,
+      "rms": 0.00457062,
+      "peak": 0.05784884,
+      "nonSilent": true,
+      "method": "AudioContext.decodeAudioData"
+    },
+    "video": {
+      "available": true,
+      "videoWidth": 1080,
+      "videoHeight": 1920,
+      "durationSeconds": null,
+      "presentedFrameCount": 12,
+      "frameSamples": [
+        {
+          "presentedAtMs": 114602.5,
+          "mediaTime": 0,
+          "presentedFrames": 1,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114702.5,
+          "mediaTime": 0.029,
+          "presentedFrames": 2,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114719.2,
+          "mediaTime": 0.066,
+          "presentedFrames": 3,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114785.9,
+          "mediaTime": 0.121,
+          "presentedFrames": 4,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114819.2,
+          "mediaTime": 0.15,
+          "presentedFrames": 5,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114835.9,
+          "mediaTime": 0.177,
+          "presentedFrames": 6,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114935.9,
+          "mediaTime": 0.283,
+          "presentedFrames": 7,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 114969.3,
+          "mediaTime": 0.31,
+          "presentedFrames": 8,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 115002.5,
+          "mediaTime": 0.352,
+          "presentedFrames": 9,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 115035.9,
+          "mediaTime": 0.38,
+          "presentedFrames": 10,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 115069.2,
+          "mediaTime": 0.414,
+          "presentedFrames": 11,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "presentedAtMs": 115102.5,
+          "mediaTime": 0.45,
+          "presentedFrames": 12,
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "advancingTimestamps": true,
+      "decodable": true
+    }
+  },
+  "cleanup": {
+    "ownedTrackStates": [
+      {
+        "kind": "video",
+        "label": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+        "readyState": "ended",
+        "enabled": true,
+        "settings": {
+          "deviceId": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw=="
+        }
+      },
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "ended",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      }
+    ],
+    "sourceTrackStates": [
+      {
+        "kind": "video",
+        "label": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw==",
+        "readyState": "ended",
+        "enabled": true,
+        "settings": {
+          "deviceId": "ot1b0yy977EjUwwgIhg1Jrfx7qnYd+vxS8x0wV0nnhCzZAn06HmD9nUrftRsVEVqzW6i6CEANyD6JAplzBWGKw=="
+        }
+      }
+    ],
+    "sharedAudioTrackStates": [
+      {
+        "kind": "audio",
+        "label": "MediaStreamAudioDestinationNode",
+        "readyState": "live",
+        "enabled": true,
+        "settings": {
+          "channelCount": 2,
+          "deviceId": "WebAudio-4f61b512-0b82-428e-a8f8-f5af2a478ccb",
+          "latency": 0.01,
+          "sampleRate": 48000,
+          "sampleSize": 16
+        }
+      }
+    ],
+    "audioSession": {
+      "requested": true,
+      "state": "running",
+      "contextState": "running",
+      "audioEnabled": true,
+      "bpm": 120,
+      "sampleRate": 48000,
+      "error": null
+    }
+  },
+  "runtime": {
+    "actorCount": 100,
+    "npcCount": 98,
+    "viewers": [
+      {
+        "id": 0,
+        "identityKey": "id:mock:viewer:a",
+        "position": {
+          "x": 10,
+          "y": 16
+        },
+        "action": {
+          "objectId": "club-entrance",
+          "eventId": "mock:standing:1",
+          "direction": "in",
+          "state": "resumed",
+          "phase": "crossing",
+          "index": 13,
+          "elapsed": 4.933333333333326,
+          "blockedFor": 0,
+          "retryElapsed": 0,
+          "clearInside": true
+        }
+      },
+      {
+        "id": 99,
+        "identityKey": "id:mock:viewer:b",
+        "position": {
+          "x": 12,
+          "y": 15
+        },
+        "action": {
+          "objectId": "club-entrance",
+          "eventId": "mock:standing:2",
+          "direction": "in",
+          "state": "resumed",
+          "phase": "crossing",
+          "index": 10,
+          "elapsed": 3.933333333333329,
+          "blockedFor": 0,
+          "retryElapsed": 0,
+          "clearInside": true,
+          "clearInsideTarget": {
+            "x": 12,
+            "y": 15
+          }
+        }
+      }
+    ],
+    "current": null,
+    "bar": {
+      "occupantId": 51,
+      "approach": {
+        "x": 11,
+        "y": 3
+      }
+    },
+    "door": {
+      "id": "main-sliding-entrance",
+      "state": "CLOSED",
+      "openFraction": 0,
+      "occupantId": null,
+      "reservedBy": null,
+      "insideApproach": {
+        "x": 15,
+        "y": 17
+      },
+      "outsideApproach": {
+        "x": 17,
+        "y": 19
+      },
+      "bouncerIds": [
+        1,
+        2
+      ]
+    },
+    "eventReceipts": [
+      [
+        "mock:standing:1",
+        {
+          "accepted": true,
+          "reason": "accepted",
+          "queueDepth": 1,
+          "sequence": 2,
+          "eventId": "mock:standing:1"
+        }
+      ],
+      [
+        "mock:standing:2",
+        {
+          "accepted": true,
+          "reason": "accepted",
+          "queueDepth": 1,
+          "sequence": 4,
+          "eventId": "mock:standing:2"
+        }
+      ]
+    ],
+    "eventJournal": [
+      "Viewer B: JOIN · sent",
+      "Viewer A: JOIN · sent"
+    ],
+    "diagnostics": [],
+    "collisionViolations": 0,
+    "groundingViolations": 0,
+    "groundSupportViolations": 0
+  },
+  "ownerLifecycle": {
+    "state": "100/100 ตัว · ยังไม่ JOIN · Viewer B · ไม่มี Director action · actor: idle · BAR: actor 52 · ทางเข้า: CLOSED · lease ว่าง",
+    "selectedViewer": {
+      "providerUserId": "mock:viewer:b",
+      "displayName": "Viewer B"
+    },
+    "events": [
+      {
+        "viewer": {
+          "providerUserId": "mock:viewer:b",
+          "displayName": "Viewer B"
+        },
+        "input": "JOIN",
+        "kind": "join",
+        "status": "COMPLETED",
+        "detail": "JOIN completed · entrance completed and actor resumed",
+        "gatewayAcceptance": "ACCEPTED",
+        "directorAcceptance": "ACCEPTED",
+        "eventId": "mock:standing:2",
+        "sequence": 4,
+        "actorIdentity": "id:mock:viewer:b",
+        "actorName": "Viewer B",
+        "directorReceipt": {
+          "accepted": true,
+          "reason": "accepted",
+          "queueDepth": 1,
+          "sequence": 4,
+          "eventId": "mock:standing:2"
+        },
+        "directorStarted": {
+          "action": {
+            "source": "chat",
+            "type": "join",
+            "label": "JOIN",
+            "who": "Viewer B",
+            "actors": [
+              99
+            ],
+            "startedAt": 42.56666666666681,
+            "endsAt": 43.11666666666681
+          },
+          "actor": {
+            "id": 99,
+            "identityKey": "id:mock:viewer:b",
+            "user": {
+              "0": "V",
+              "1": "i",
+              "2": "e",
+              "3": "w",
+              "4": "e",
+              "5": "r",
+              "6": " ",
+              "7": "B"
+            },
+            "position": {
+              "x": 17,
+              "y": 19
+            }
+          }
+        },
+        "receivedAtIso": "2026-11-24T06:40:09.143Z",
+        "timeline": [
+          {
+            "state": "RECEIVED",
+            "at": "13:40:09",
+            "atMs": 1795502409143,
+            "sceneTime": null
+          },
+          {
+            "state": "QUEUED",
+            "at": "13:40:09",
+            "atMs": 1795502409144,
+            "sceneTime": null
+          },
+          {
+            "state": "ACTIVE",
+            "at": "13:40:09",
+            "atMs": 1795502409168,
+            "sceneTime": 42.56666666666681
+          },
+          {
+            "state": "COMPLETED",
+            "at": "13:40:13",
+            "atMs": 1795502413221,
+            "sceneTime": 46.63333333333325
+          }
+        ],
+        "actualAction": "JOIN · Director effect continues",
+        "result": "JOIN completed · entrance completed and actor resumed",
+        "reaction": "",
+        "before": "99/100 ตัว · ยังไม่ JOIN · Viewer B · ไม่มี Director action · actor: idle · BAR: ว่าง · ทางเข้า: CLOSED · lease ว่าง",
+        "after": "100/100 ตัว · Viewer B · ตัวละคร 100 · (12.0, 15.0) · แอบหลับกลางฟลอร์ · nap · actor: club-entrance · resumed · BAR: actor 55 · ทางเข้า: OPEN · lease ว่าง"
+      },
+      {
+        "viewer": {
+          "providerUserId": "mock:viewer:a",
+          "displayName": "Viewer A"
+        },
+        "input": "JOIN",
+        "kind": "join",
+        "status": "COMPLETED",
+        "detail": "JOIN completed · entrance completed and actor resumed",
+        "gatewayAcceptance": "ACCEPTED",
+        "directorAcceptance": "ACCEPTED",
+        "eventId": "mock:standing:1",
+        "sequence": 2,
+        "actorIdentity": "id:mock:viewer:a",
+        "actorName": "Viewer A",
+        "directorReceipt": {
+          "accepted": true,
+          "reason": "accepted",
+          "queueDepth": 1,
+          "sequence": 2,
+          "eventId": "mock:standing:1"
+        },
+        "directorStarted": {
+          "action": {
+            "source": "chat",
+            "type": "join",
+            "label": "JOIN",
+            "who": "Viewer A",
+            "actors": [
+              0
+            ],
+            "startedAt": 20.066666666666823,
+            "endsAt": 20.616666666666823
+          },
+          "actor": {
+            "id": 0,
+            "identityKey": "id:mock:viewer:a",
+            "user": {
+              "0": "V",
+              "1": "i",
+              "2": "e",
+              "3": "w",
+              "4": "e",
+              "5": "r",
+              "6": " ",
+              "7": "A"
+            },
+            "position": {
+              "x": 17,
+              "y": 19
+            }
+          }
+        },
+        "receivedAtIso": "2026-11-24T06:39:46.632Z",
+        "timeline": [
+          {
+            "state": "RECEIVED",
+            "at": "13:39:46",
+            "atMs": 1795502386632,
+            "sceneTime": null
+          },
+          {
+            "state": "QUEUED",
+            "at": "13:39:46",
+            "atMs": 1795502386635,
+            "sceneTime": null
+          },
+          {
+            "state": "ACTIVE",
+            "at": "13:39:46",
+            "atMs": 1795502386716,
+            "sceneTime": 20.066666666666823
+          },
+          {
+            "state": "COMPLETED",
+            "at": "13:39:51",
+            "atMs": 1795502391624,
+            "sceneTime": 25.033333333333736
+          }
+        ],
+        "actualAction": "JOIN · Director effect continues",
+        "result": "JOIN completed · entrance completed and actor resumed",
+        "reaction": "",
+        "before": "98/100 ตัว · ยังไม่ JOIN · Viewer A · ไม่มี Director action · actor: idle · BAR: ว่าง · ทางเข้า: CLOSED · lease ว่าง",
+        "after": "99/100 ตัว · Viewer A · ตัวละคร 1 · (10.0, 16.0) · หมุนจนโลกงง · spin · actor: club-entrance · resumed · BAR: actor 50 · ทางเข้า: OPEN · lease ว่าง"
+      }
+    ]
+  },
+  "saved": {
+    "file": "ncc-07m-gift-lifecycle-reconciliation-01-candidate-audio-video.webm",
+    "bytes": 4632235
+  }
+}

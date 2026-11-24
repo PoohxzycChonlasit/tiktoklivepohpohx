@@ -1,0 +1,189 @@
+{
+  "benches": {
+    "5": {
+      "dancers": 5,
+      "waiting": 15,
+      "roster": 20,
+      "note": "15 waiting · 20 roster",
+      "floor": [
+        36,
+        24,
+        47
+      ],
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "looks": {
+        "hairs": [
+          "bob",
+          "spikes",
+          "bun",
+          "crop",
+          "long"
+        ],
+        "tops": [
+          "jacket",
+          "hoodie",
+          "vest",
+          "tee"
+        ],
+        "pants": [
+          "wide",
+          "shorts",
+          "slim"
+        ],
+        "accessories": [
+          "chain",
+          "shades",
+          "cap-band",
+          "none",
+          "earring"
+        ],
+        "rows": [
+          "rear",
+          "middle",
+          "front"
+        ],
+        "phases": 4
+      },
+      "frameDtP50": 50,
+      "frameDtP95": 50.1,
+      "paintP50": 1.1,
+      "paintP95": 3.5,
+      "frames": 39
+    },
+    "10": {
+      "dancers": 10,
+      "waiting": 10,
+      "roster": 20,
+      "note": "10 waiting · 20 roster",
+      "floor": [
+        203,
+        165,
+        64
+      ],
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "looks": {
+        "hairs": [
+          "spikes",
+          "bun",
+          "long",
+          "shaved",
+          "crop",
+          "bob"
+        ],
+        "tops": [
+          "hoodie",
+          "vest",
+          "tee",
+          "jacket"
+        ],
+        "pants": [
+          "shorts",
+          "slim",
+          "wide"
+        ],
+        "accessories": [
+          "shades",
+          "cap-band",
+          "earring",
+          "none",
+          "chain"
+        ],
+        "rows": [
+          "rear",
+          "middle",
+          "front"
+        ],
+        "phases": 5
+      },
+      "frameDtP50": 50,
+      "frameDtP95": 66.7,
+      "paintP50": 1.2,
+      "paintP95": 3.5,
+      "frames": 33
+    },
+    "20": {
+      "dancers": 20,
+      "waiting": 0,
+      "roster": 20,
+      "note": "0 waiting · 20 roster",
+      "floor": [
+        36,
+        24,
+        47
+      ],
+      "canvas": {
+        "width": 1080,
+        "height": 1920
+      },
+      "looks": {
+        "hairs": [
+          "crop",
+          "bob",
+          "spikes",
+          "bun",
+          "long",
+          "shaved"
+        ],
+        "tops": [
+          "tee",
+          "jacket",
+          "hoodie",
+          "vest"
+        ],
+        "pants": [
+          "slim",
+          "wide",
+          "shorts"
+        ],
+        "accessories": [
+          "none",
+          "chain",
+          "shades",
+          "cap-band",
+          "earring"
+        ],
+        "rows": [
+          "rear",
+          "middle",
+          "front"
+        ],
+        "phases": 10
+      },
+      "frameDtP50": 50,
+      "frameDtP95": 50.1,
+      "paintP50": 1.4,
+      "paintP95": 3.5,
+      "frames": 35
+    }
+  },
+  "joined": {
+    "who": "คุณพลอย",
+    "dancers": 20,
+    "label": "front"
+  },
+  "gift": {
+    "mode": "GIFT FOCUS",
+    "scale": 1.66727857791027,
+    "dancers": 20,
+    "count": "20"
+  },
+  "returned": {
+    "mode": "CLUB: GROOVING",
+    "scale": 1.0432430423282162,
+    "focus": "✦ THE FLOOR IS YOURS ✦",
+    "dancers": 20
+  },
+  "audio": {
+    "state": "running",
+    "bpm": 120
+  },
+  "studioText": "20 drawn · 0 waiting · 20 roster",
+  "webmBytes": 374885,
+  "webmReported": 374885
+}

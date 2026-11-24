@@ -1,0 +1,23 @@
+{
+  "before": {
+    "time": 5.530666000000008,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0
+  },
+  "zoomed": {
+    "time": 5.797366000000011,
+    "zoom": 1.2,
+    "panX": 0,
+    "panY": 0
+  },
+  "panned": {
+    "time": 6.263966000000016,
+    "zoom": 1.2,
+    "panX": -48,
+    "panY": 0
+  },
+  "webmLength": 461012,
+  "zoomGrew": true,
+  "panMoved": true
+}

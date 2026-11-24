@@ -1,0 +1,39 @@
+✔ observer deadline does not become a terminal gameplay outcome while Gift is active (24.7021ms)
+✔ a timed-out active Gift reconciles to completed from later Director simulation time (2.331ms)
+✔ queued Gift remains queued past deadline, then its active action remains observable as timed out (0.6355ms)
+✔ normal Gift completion remains authoritative and terminal (0.5369ms)
+✔ a genuinely rejected Gift remains rejected and is never made successful by later projection (0.7695ms)
+✔ a mismatched playback identity is rejected rather than attached to Viewer B (0.8328ms)
+✔ a stale playback receipt for the same viewer cannot claim a newer Gift event (0.639ms)
+✔ local audio is disabled by default and creates one dormant AudioDirector (2.3882ms)
+✔ enable starts the existing AudioDirector once and reports its real running state (0.5281ms)
+✔ capture clones one audio and one video track and preserves the shared audio destination (0.5207ms)
+✔ disabled and unavailable capture paths truthfully fall back to the source video stream (0.293ms)
+✔ disable closes the context and returns to disabled state (0.4134ms)
+✔ reset and repeat recording reuse the one Director without killing its destination track (0.3395ms)
+✔ missing running context reports failure/fallback instead of an audio success (0.3984ms)
+✔ only recorder clones are owned by a take; shared audio is not stopped twice (0.3642ms)
+✔ opt-in audio controls remain visible in the Thai mock panel (10.5741ms)
+✔ Thai and English dance inputs map explicitly to the existing Director DANCE comment (8.6491ms)
+✔ JOIN control reaches the existing mock gateway and creates one viewer actor (0.4711ms)
+✔ ordinary mock COMMENT remains chat and does not become a gameplay command (0.5956ms)
+✔ unsupported command is labeled locally and never dispatched to the Director (0.4601ms)
+✔ gateway admission is QUEUED, not COMPLETED; the actual Director DANCE window reaches ACTIVE then COMPLETED (27.7033ms)
+✔ JOIN completes only after its Director welcome action is no longer current (0.8805ms)
+✔ owner JOIN preflight rejection truthfully records that no gateway event was sent (0.4086ms)
+✔ 20-actor entrance contract rejects a real occupied JOIN, retries the same viewer, and closes safely after entry (126.5511ms)
+✔ one mock viewer completes JOIN → BAR → EXIT through the gateway with real reservations and stable capacity (171.598ms)
+✔ the same mock viewer can EXIT and re-JOIN without Reset using the same actor slot (110.596ms)
+✔ COMMENT reports a real speech reaction and waits until the Director speech window ends (0.9329ms)
+✔ mock GIFT stays active for the Director gift-show duration before completion (1.3327ms)
+✔ an admitted event with no queue or playback becomes TIMEOUT rather than false completion (0.4688ms)
+✔ unsupported command records UNSUPPORTED and never obtains gateway acceptance (0.3582ms)
+✔ mock GIFT control uses the preexisting Solo Dance gift contract (0.364ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 608.5014

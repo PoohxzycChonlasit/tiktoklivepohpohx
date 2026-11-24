@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="orange-buddy" class="buddy" width="460" height="542" viewBox="8 168 460 542" fill="none">
+  <title>Orange Buddy master, front neutral</title>
+  <desc>Shared geometry in concept-mascot.png sheet pixels. Not visually approved. Default fills are presentation attributes so the file renders without CSS variables. Add tone-blue or tone-purple on the root to recolor the body. A viewer stylesheet may retarget .fill-body, .fill-shirt, .fill-ring, .fill-disc, .fill-bust, and .ink without copying paths. Neutral preview hides pivots and non-default faces.</desc>
+  <style>
+    .buddy.tone-blue .fill-body { fill: #4DA3FF; }
+    .buddy.tone-purple .fill-body { fill: #9B7BFF; }
+    .ink {
+      fill: none;
+      stroke-width: 12;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    #pivots,
+    #expr-excited,
+    #expr-surprised,
+    #expr-wink,
+    #face-library { display: none; }
+  </style>
+  <defs>
+    <radialGradient id="shadow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#C9BFDE" stop-opacity="0.7"/>
+      <stop offset="0.62" stop-color="#C9BFDE" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#C9BFDE" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="portrait-mask" clipPathUnits="userSpaceOnUse">
+      <circle cx="236" cy="498" r="66"/>
+    </clipPath>
+  </defs>
+
+  <g id="character">
+    <g id="shadow">
+      <ellipse cx="236" cy="674" rx="178" ry="30" fill="url(#shadow-grad)"/>
+    </g>
+
+    <g id="feet">
+      <path id="foot-left" class="fill-body" fill="#FF8A00" d="M 158 593
+        C 122 591 100 600 99 618
+        C 98 640 108 662 136 672
+        C 148 676 168 676 180 672
+        C 208 662 220 640 219 618
+        C 218 600 194 591 158 593 Z"/>
+      <use id="foot-right" href="#foot-left" transform="translate(472 0) scale(-1 1)"/>
+    </g>
+
+    <g id="arms">
+      <path id="arm-left" class="fill-body" fill="#FF8A00" d="M 54 446
+        C 30 454 20 472 21 492
+        C 22 512 34 528 50 536
+        C 60 542 72 540 78 530
+        C 86 518 92 502 91 484
+        C 90 466 74 450 54 446 Z"/>
+      <use id="arm-right" href="#arm-left" transform="translate(472 0) scale(-1 1)"/>
+    </g>
+
+    <g id="body">
+      <path id="body-head" class="fill-body" fill="#FF8A00" d="M 236 398.5
+        C 210 398.5 140 392 121 380
+        C 108 372 92.93 371.94 91.45 352
+        C 91.15 348.01 91 344 91 340
+        C 91 299.44 106.29 260.49 133.47 231.81
+        C 160.65 203.13 197.56 187 236 187
+        C 274.44 187 311.35 203.13 338.53 231.81
+        C 365.71 260.49 381 299.44 381 340
+        C 381 344 380.85 348.01 380.55 352
+        C 379.07 371.94 364 372 351 380
+        C 332 392 262 398.5 236 398.5 Z"/>
+      <path id="body-torso" class="fill-body" fill="#FF8A00" d="M 200 390
+        C 168 430 160 520 176 575
+        C 186 598 210 606 236 606
+        C 262 606 286 598 296 575
+        C 312 520 304 430 272 390
+        C 248 376 224 376 200 390 Z"/>
+    </g>
+
+    <g id="shirt">
+      <path id="shirt-body" class="fill-shirt" fill="#F7F4FF" d="M 236 400
+        C 190 396 150 394 118 410
+        C 100 422 88 452 82 492
+        C 76 548 74 570 84 580
+        C 118 594 168 604 200 609
+        C 220 611 230 611 236 611
+        C 242 611 252 611 272 609
+        C 304 604 354 594 388 580
+        C 398 570 396 548 390 492
+        C 384 452 372 422 354 410
+        C 322 394 282 396 236 400 Z"/>
+    </g>
+
+    <g id="sleeves">
+      <path id="sleeve-left" class="fill-shirt" fill="#F7F4FF" d="M 146 400
+        C 141.3 392 121.7 381.3 112 376
+        C 102.3 370.7 96 365.3 88 368
+        C 80 370.7 71 383.7 64 392
+        C 57 400.3 50.3 410.7 46 418
+        C 41.7 425.3 38.3 430.7 38 436
+        C 37.7 441.3 39.7 445.3 44 450
+        C 52 460 70 470 88 466
+        C 106 462 124 450 136 432
+        C 144 420 150 408 146 400 Z"/>
+      <use id="sleeve-right" href="#sleeve-left" transform="translate(472 0) scale(-1 1)"/>
+    </g>
+
+    <g id="portrait">
+      <circle id="portrait-disc" class="fill-disc" fill="#C5C2DB" cx="236" cy="498" r="66"/>
+      <g id="portrait-bust" clip-path="url(#portrait-mask)">
+        <circle class="fill-bust" fill="#F4F0FC" cx="236" cy="482" r="23"/>
+        <path class="fill-bust" fill="#F4F0FC" d="M 228 500
+          C 214 510 202 524 198 536
+          C 194 552 214 562 236 562
+          C 258 562 278 552 274 536
+          C 270 524 258 510 244 500
+          C 240 496 232 496 228 500 Z"/>
+      </g>
+    </g>
+
+    <g id="ring">
+      <circle id="ring-stroke" class="fill-ring" cx="236" cy="498" r="73" fill="none" stroke="#FF3B3B" stroke-width="14"/>
+    </g>
+
+    <g id="faces">
+      <g id="expr-happy">
+        <path id="eye-left" class="ink" stroke="#1A1620" d="M 164 294 C 164 268 211 268 211 294"/>
+        <use id="eye-right" href="#eye-left" transform="translate(472 0) scale(-1 1)"/>
+      </g>
+
+      <g id="expr-excited">
+        <path class="ink" stroke="#1A1620" d="M 166 276 L 206 290 L 166 304"/>
+        <path class="ink" stroke="#1A1620" d="M 306 276 L 266 290 L 306 304"/>
+        <path class="fill-mouth" fill="#FF4B6E" d="M 188 328
+          C 200 352 272 352 284 328
+          C 272 346 200 346 188 328 Z"/>
+        <ellipse class="fill-tongue" fill="#FF8FA3" cx="236" cy="342" rx="16" ry="10"/>
+        <ellipse fill="#FF8A80" opacity="0.45" cx="150" cy="336" rx="14" ry="8"/>
+        <ellipse fill="#FF8A80" opacity="0.45" cx="322" cy="336" rx="14" ry="8"/>
+      </g>
+
+      <g id="expr-surprised">
+        <ellipse fill="#1A1620" cx="188" cy="284" rx="8" ry="16"/>
+        <ellipse fill="#1A1620" cx="284" cy="284" rx="8" ry="16"/>
+        <ellipse fill="#FF4B6E" cx="236" cy="342" rx="12" ry="14"/>
+      </g>
+
+      <g id="expr-wink">
+        <use href="#eye-left"/>
+        <path class="ink" stroke="#1A1620" d="M 262 286 C 280 300 304 300 312 286"/>
+        <path class="ink" stroke="#1A1620" d="M 214 338 C 226 350 246 350 258 338"/>
+      </g>
+
+      <g id="face-library">
+        <g id="eyes-line">
+          <path class="ink" stroke="#1A1620" d="M 186 270 V 300"/>
+          <path class="ink" stroke="#1A1620" d="M 286 270 V 300"/>
+        </g>
+        <g id="eyes-soft">
+          <path class="ink" stroke="#1A1620" d="M 166 286 C 176 276 200 276 210 286"/>
+          <path class="ink" stroke="#1A1620" d="M 262 286 C 272 276 296 276 306 286"/>
+        </g>
+        <g id="eyes-joy">
+          <path class="ink" stroke="#1A1620" d="M 170 292 C 180 274 198 274 208 292"/>
+          <path class="ink" stroke="#1A1620" d="M 264 292 C 274 274 292 274 302 292"/>
+        </g>
+        <g id="mouth-o">
+          <circle fill="#FF4B6E" cx="236" cy="340" r="9"/>
+        </g>
+        <g id="mouth-smile">
+          <path fill="#FF4B6E" d="M 200 326
+            C 208 348 264 348 272 326
+            C 260 340 212 340 200 326 Z"/>
+        </g>
+        <g id="mouth-soft">
+          <path class="ink" stroke="#1A1620" d="M 214 334 C 226 346 246 346 258 334"/>
+        </g>
+        <g id="mouth-open">
+          <path fill="#FF4B6E" d="M 186 322
+            C 196 356 276 356 286 322
+            C 270 344 202 344 186 322 Z"/>
+          <ellipse fill="#FF8FA3" cx="236" cy="346" rx="18" ry="9"/>
+        </g>
+        <g id="mouth-wave">
+          <path class="ink" stroke="#1A1620" d="M 200 338 C 212 328 224 348 236 338 C 248 328 260 348 272 338"/>
+        </g>
+        <g id="mouth-flat">
+          <path class="ink" stroke="#1A1620" d="M 206 338 H 266"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g id="pivots" fill="none" stroke="#5C4D86" stroke-width="1.5" stroke-linecap="round">
+    <g id="pivot-body" data-xy="236,673" transform="translate(236 673)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-foot-left" data-xy="158,593" transform="translate(158 593)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-foot-right" data-xy="313,593" transform="translate(313 593)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-arm-left" data-xy="56,444" transform="translate(56 444)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-arm-right" data-xy="416,445" transform="translate(416 445)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-sleeve-left" data-xy="118,384" transform="translate(118 384)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-sleeve-right" data-xy="354,384" transform="translate(354 384)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-eyes" data-xy="236,284" transform="translate(236 284)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+    <g id="pivot-portrait" data-xy="236,498" transform="translate(236 498)"><path d="M -8 0 H 8 M 0 -8 V 8"/></g>
+  </g>
+</svg>

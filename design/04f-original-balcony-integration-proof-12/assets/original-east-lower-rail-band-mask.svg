@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <title>Original East Lower railing-band pixel mask</title>
+  <desc>Editable selection mask for copying unchanged pixels from the owner's original flattened source. The selected band follows the current East Lower rail projection. It includes source pixels behind the rail and is not an independently recovered semantic rail layer.</desc>
+  <path id="east-lower-front-rail-band" d="M690 418 L941 468 L941 492 L690 442 Z" fill="#fff"/>
+</svg>

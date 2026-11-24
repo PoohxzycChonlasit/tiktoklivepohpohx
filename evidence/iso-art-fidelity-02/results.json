@@ -1,0 +1,35 @@
+{
+  "walk": {
+    "state": "WALKING",
+    "gx": 4.43960031220923,
+    "gy": 3.3654702050379384,
+    "time": 0.6666000000000001
+  },
+  "sit": {
+    "state": "SITTING",
+    "gx": 1.95,
+    "gy": 1.48,
+    "time": 5.4167,
+    "zoom": 1
+  },
+  "zoom": 1.44,
+  "pan": {
+    "zoom": 1,
+    "panX": -48
+  },
+  "perf": {
+    "paintN": 240,
+    "paintP50": 0.19999998807907104,
+    "paintP95": 0.30000001192092896,
+    "state": "WALKING"
+  },
+  "shots": [
+    "corner-walk.png",
+    "corner-sit.png",
+    "corner-zoom.png",
+    "corner-pan.png",
+    "corner-360.png",
+    "comparison.png",
+    "playback.webm"
+  ]
+}

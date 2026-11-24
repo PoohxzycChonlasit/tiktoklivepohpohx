@@ -1,0 +1,1699 @@
+{
+  "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+  "flowProfile": "default",
+  "activityTargetSpacing": 0.62,
+  "startingZoneShares": "default-current",
+  "actorMinimumSpacing": 0.62,
+  "collisionMatrix": {
+    "actorActor": "pass-through",
+    "staticWorld": "solid",
+    "doorPanels": "solid",
+    "floorSupport": "required",
+    "barReservation": "logical-exclusive",
+    "decorativeCharacters": "nonphysical"
+  },
+  "deltaSeconds": 0.1,
+  "commonSeed": 409,
+  "targetPhysicalActors": 100,
+  "simulationSeconds": 60,
+  "runInputs": {
+    "seedsByActorCount": {
+      "5": 261,
+      "20": 288,
+      "50": 336,
+      "100": 409
+    },
+    "simulationSecondsByActorCount": {
+      "5": 30,
+      "20": 30,
+      "50": 30,
+      "100": 60
+    },
+    "deltaSeconds": 0.1,
+    "balconyGuestsEnabled": true
+  },
+  "sourceRevision": "local-7be47d7466385cc8f8d79d432e2429b39d680fb86d2eb215a54b81656184fada",
+  "sourceIdentity": {
+    "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+    "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+    "branch": "codex/full-project-recovery-and-github-sync-01",
+    "workingTree": "dirty local snapshot; no commit",
+    "generatedAt": "2026-11-24T07:01:49.862Z",
+    "sourceRevision": "local-7be47d7466385cc8f8d79d432e2429b39d680fb86d2eb215a54b81656184fada",
+    "hashes": [
+      {
+        "id": "experiments/asset-registration-02/asset-manifest.json",
+        "sha256": "6d2751aae97e1cae908c5b1f2cbb05ed64c4c0d2b64f3d43c0ec5cf52af6bf58"
+      },
+      {
+        "id": "experiments/full-environment-asset-rebuild-01/asset-manifest.json",
+        "sha256": "1ff0fd7576f41ac8a905d13b96e7d4c0b1f0d98001fa7fc5785e9901c9bd4502"
+      },
+      {
+        "id": "experiments/full-environment-asset-rebuild-01/assets/architecture-layer.png",
+        "sha256": "fb4773a43d7ad1ca89b775509e224858f52ed81458697de2647e3226b07195cc"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/capacity-g3.test.mjs",
+        "sha256": "9bdb1ad39a2ae663e5dc7aecc7e8b0aa651403ec34a2ddde546ed31893d0b473"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/club-space-roles.mjs",
+        "sha256": "3cd742fa448bd0d6eab0589bd05fe6b50bcb7f2e321fe268f69eb07143d55cc2"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/index.html",
+        "sha256": "729c59df04e16e411e15ec3c59f3e08942b2378e89a978a7fae1fd713b9b3112"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/physics-config.mjs",
+        "sha256": "6915364027bb8dd9ac1a62ac6f6abc7629e8bda53a0b27d665bb198ad5e27bfb"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-solid-manifest.mjs",
+        "sha256": "222f930d1860d00a3b7fbea698e90777bbb5347a651bb189e1e4e9802c786fd9"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/scene-support.mjs",
+        "sha256": "0980bf2fc920a9481f9f84dc0f0e614224095cc142c5471964766c231565381c"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/scene.mjs",
+        "sha256": "7b3ab942a0f3adeb23767816bb6f46cc6546334e5b5cc242a0d43e2d25179852"
+      },
+      {
+        "id": "experiments/standing-club-100-physics-entrance-04/preview/static-balcony-baseline.test.mjs",
+        "sha256": "c68f9129d477ea53c460a0aa3de40fd6602938c658db82bdfe7ded1c04df85cc"
+      },
+      {
+        "id": "public/src/bar-layout.mjs",
+        "sha256": "5b14a0cf12441dcfe46570c940e0bce9d2b9a938538314d1372307168c9e4872"
+      },
+      {
+        "id": "public/src/world-director.mjs",
+        "sha256": "831a522a33c9829f5f992319b11e8df3ae86179c4d13e55be20913ce93ff4548"
+      },
+      {
+        "id": "public/src/world-physics.mjs",
+        "sha256": "3a67552f5d84afd43aae6b324ca34eecaea7d8007d38ebe1ca210357db5e222f"
+      }
+    ],
+    "revisionFormula": "SHA-256 of ordinally ordered relative path NUL SHA-256 pairs, LF-separated"
+  },
+  "results": [
+    {
+      "provenance": {
+        "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+        "sourceRevision": "local-7be47d7466385cc8f8d79d432e2429b39d680fb86d2eb215a54b81656184fada",
+        "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+        "sourceInputFileCount": 14,
+        "targetPhysicalActors": 5,
+        "npcActors": 5,
+        "viewerActors": 0,
+        "seed": 261,
+        "simulationSeconds": 30,
+        "deltaSeconds": 0.1,
+        "flowProfile": "default",
+        "activityTargetSpacing": 0.62,
+        "startingZoneShares": "default-current",
+        "balconyGuestsEnabled": true
+      },
+      "targetPhysicalActors": 5,
+      "npcActors": 5,
+      "viewerActors": 0,
+      "activeActors": 5,
+      "movedActors": 2,
+      "movedDistanceWorldUnits": 14.317,
+      "ordinaryNPCsCompletedMeaningfulWalks": 1,
+      "ordinaryNPCIdsCompletedMeaningfulWalks": [
+        5
+      ],
+      "autonomousBarInteractionsCompleted": 0,
+      "barRequestsCancelled": 0,
+      "barCancellationReasons": {},
+      "maximumBarReservationSeconds": 0,
+      "uniqueNPCsSeenDancing": 2,
+      "activityTransitionsByActor": {
+        "3": 7,
+        "4": 11,
+        "5": 9
+      },
+      "roleCounts": {
+        "security": 2,
+        "entry-guest": 1,
+        "dj": 1,
+        "dance-floor": 1,
+        "balcony-guest": 0
+      },
+      "finalAutonomyStateCounts": {
+        "guarding": 2,
+        "dancing": 1,
+        "watching": 1,
+        "idle": 1
+      },
+      "diagnostics": {
+        "activityChoiceCalls": 10,
+        "pathRequests": 10,
+        "pathFailures": 0,
+        "crowdBlockedPaths": 0,
+        "staticallyUnreachablePaths": 0,
+        "reservedDestinationSkips": 0,
+        "barReservationSkips": 0,
+        "noActivityAvailableCycles": 0,
+        "navigationRequests": 10,
+        "activityStarts": 10,
+        "activityCompletions": 8,
+        "activityAbandons": 0,
+        "routeReplans": 0,
+        "routeReplanFailures": 0,
+        "recoveredNavigationRequests": 0,
+        "routeInvariantRecoveries": 0,
+        "routeSearchAttempts": 10,
+        "activitySelectionRouteSearches": 10,
+        "autonomyReplanRouteSearches": 0,
+        "barRequestRouteSearches": 0,
+        "barRetryRouteSearches": 0,
+        "activitySelectionRouteSuccesses": 10,
+        "activitySelectionRouteFailures": 0,
+        "autonomyReplanRouteSuccesses": 0,
+        "autonomyReplanRouteFailures": 0,
+        "barRequestRouteSuccesses": 0,
+        "barRequestRouteFailures": 0,
+        "barRetryRouteSuccesses": 0,
+        "barRetryRouteFailures": 0,
+        "routeSearchExpandedNodes": 36,
+        "routeSearchElapsedMs": 3.525,
+        "movementProposals": 62,
+        "movementBlockAttempts": 0,
+        "movementBlockEpisodes": 0,
+        "duplicateNoProgressReplans": 0,
+        "replanCooldownSkips": 0,
+        "movementBlockedByActor": 0,
+        "movementBlockedBySolid": 0,
+        "movementBlockedByDoor": 0,
+        "schedulerWaitSeconds": 15.5,
+        "cooldownSeconds": 16.1,
+        "navigatingSeconds": 5.2,
+        "dancingSeconds": 24.6,
+        "socializingSeconds": 0,
+        "watchingSeconds": 25.3,
+        "reactingSeconds": 9,
+        "reservationWaitSeconds": 0,
+        "blockedRouteSeconds": 0,
+        "maximumBlockedForSeconds": 0,
+        "pathRetryCooldownSeconds": 0,
+        "failedSelectionCycles": 0
+      },
+      "balconyRoleAudit": {
+        "balconyGuestsEnabled": true,
+        "liveBalconyRoleCount": 0,
+        "balconyRoleZoneActorCount": 0,
+        "formerBalconySlotActors": [
+          {
+            "id": 5,
+            "role": "dance-floor",
+            "position": {
+              "x": 8.5,
+              "y": 10.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          }
+        ]
+      },
+      "normalized": {
+        "movementBlockRate": 0,
+        "blockedEpisodesPerThousandProposals": 0,
+        "routeSearchesPerActivityChoice": 1,
+        "routeSearchFailureRate": 0,
+        "routeSearchFailures": 0,
+        "actorBlockedSearches": 0,
+        "barBlockedSearches": 0,
+        "duplicateNoProgressReplansPerReplan": 0
+      },
+      "activityTargets": {
+        "count": 208,
+        "minimumPairDistanceWorldUnits": 0.7071,
+        "byZone": {
+          "stage-audience": 61,
+          "cocktail-groups": 50,
+          "bar-customers": 18,
+          "entrance-lobby": 4,
+          "dance-floor": 74
+        }
+      },
+      "zoneDistribution": {
+        "actorSeconds": {
+          "stage-audience": 0,
+          "cocktail-groups": 0,
+          "bar-customers": 0,
+          "entrance-lobby": 17,
+          "dance-floor": 103,
+          "dj-stage": 30,
+          "west-upper-balcony": 0,
+          "east-upper-balcony": 0,
+          "west-lower-balcony": 0,
+          "east-lower-balcony": 0
+        },
+        "stateActorSeconds": {
+          "stage-audience": {},
+          "cocktail-groups": {},
+          "bar-customers": {},
+          "entrance-lobby": {
+            "navigating": 2.9,
+            "dancing": 10.7,
+            "idle": 3.4
+          },
+          "dance-floor": {
+            "guarding": 60,
+            "navigating": 1.5,
+            "dancing": 14,
+            "reacting": 9,
+            "idle": 18.5
+          },
+          "dj-stage": {
+            "navigating": 0.4,
+            "watching": 25.4,
+            "idle": 4.2
+          },
+          "west-upper-balcony": {},
+          "east-upper-balcony": {},
+          "west-lower-balcony": {},
+          "east-lower-balcony": {}
+        },
+        "activityStartsByZoneKind": {
+          "dj-stage:watch": 4,
+          "dance-floor:dance": 2,
+          "entrance-lobby:dance": 2,
+          "dance-floor:reaction": 1
+        },
+        "meaningfulWalkersByDestinationZone": {
+          "dance-floor": 1
+        },
+        "barInteractionActorSeconds": 0,
+        "blockedActorSeconds": 0,
+        "ticksWithBlockedActorsSeconds": 0,
+        "ticksWithFivePlusBlockedActorsSeconds": 0,
+        "closeActorPairSecondsWithinOneWorldUnit": 0
+      },
+      "congestion": {
+        "meanActorPairsWithinOneWorldUnit": 0,
+        "peakActorPairsWithinOneWorldUnit": 0
+      },
+      "actorContact": {
+        "policy": "soft",
+        "expectedOverlapPairSamples": 0,
+        "viewerOverlapPairSamples": 0
+      },
+      "groundingViolations": 0,
+      "collisionViolations": 0,
+      "minimumPairDistance": 2.8284,
+      "minimumSolidClearanceWorldUnits": 0.0446,
+      "actorCapacity": 6,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN",
+        "CLOSING"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [],
+      "noMovementActorIds": [
+        1,
+        2,
+        4
+      ],
+      "advanceFrameMs": {
+        "p50": 0.08,
+        "p95": 0.531,
+        "p99": 1.676,
+        "max": 15.236
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "measuredReplaySeconds": 30,
+      "seed": 261
+    },
+    {
+      "provenance": {
+        "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+        "sourceRevision": "local-7be47d7466385cc8f8d79d432e2429b39d680fb86d2eb215a54b81656184fada",
+        "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+        "sourceInputFileCount": 14,
+        "targetPhysicalActors": 20,
+        "npcActors": 19,
+        "viewerActors": 1,
+        "seed": 288,
+        "simulationSeconds": 30,
+        "deltaSeconds": 0.1,
+        "flowProfile": "default",
+        "activityTargetSpacing": 0.62,
+        "startingZoneShares": "default-current",
+        "balconyGuestsEnabled": true
+      },
+      "targetPhysicalActors": 20,
+      "npcActors": 19,
+      "viewerActors": 1,
+      "activeActors": 20,
+      "movedActors": 15,
+      "movedDistanceWorldUnits": 102.005,
+      "ordinaryNPCsCompletedMeaningfulWalks": 11,
+      "ordinaryNPCIdsCompletedMeaningfulWalks": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "autonomousBarInteractionsCompleted": 2,
+      "barRequestsCancelled": 0,
+      "barCancellationReasons": {},
+      "maximumBarReservationSeconds": 3.1,
+      "uniqueNPCsSeenDancing": 9,
+      "activityTransitionsByActor": {
+        "3": 6,
+        "4": 11,
+        "5": 7,
+        "6": 7,
+        "7": 6,
+        "8": 6,
+        "9": 6,
+        "10": 5,
+        "11": 6,
+        "12": 5,
+        "13": 4,
+        "14": 8,
+        "15": 7,
+        "16": 9,
+        "17": 8,
+        "18": 8,
+        "19": 9
+      },
+      "roleCounts": {
+        "security": 2,
+        "entry-guest": 1,
+        "dj": 1,
+        "balcony-guest": 2,
+        "stage-audience": 3,
+        "cocktail-groups": 3,
+        "bar-customers": 2,
+        "entrance-lobby": 1,
+        "dance-floor": 4
+      },
+      "finalAutonomyStateCounts": {
+        "guarding": 2,
+        "dancing": 4,
+        "watching": 1,
+        "reacting": 2,
+        "idle": 7,
+        "socializing": 2,
+        "navigating": 1
+      },
+      "diagnostics": {
+        "activityChoiceCalls": 47,
+        "pathRequests": 37,
+        "pathFailures": 0,
+        "crowdBlockedPaths": 0,
+        "staticallyUnreachablePaths": 0,
+        "reservedDestinationSkips": 0,
+        "barReservationSkips": 1,
+        "noActivityAvailableCycles": 0,
+        "navigationRequests": 39,
+        "activityStarts": 47,
+        "activityCompletions": 36,
+        "activityAbandons": 1,
+        "routeReplans": 0,
+        "routeReplanFailures": 0,
+        "recoveredNavigationRequests": 0,
+        "routeInvariantRecoveries": 0,
+        "routeSearchAttempts": 39,
+        "activitySelectionRouteSearches": 37,
+        "autonomyReplanRouteSearches": 0,
+        "barRequestRouteSearches": 2,
+        "barRetryRouteSearches": 0,
+        "activitySelectionRouteSuccesses": 37,
+        "activitySelectionRouteFailures": 0,
+        "autonomyReplanRouteSuccesses": 0,
+        "autonomyReplanRouteFailures": 0,
+        "barRequestRouteSuccesses": 2,
+        "barRequestRouteFailures": 0,
+        "barRetryRouteSuccesses": 0,
+        "barRetryRouteFailures": 0,
+        "routeSearchExpandedNodes": 529,
+        "routeSearchElapsedMs": 22.084,
+        "movementProposals": 437,
+        "movementBlockAttempts": 0,
+        "movementBlockEpisodes": 0,
+        "duplicateNoProgressReplans": 0,
+        "replanCooldownSkips": 0,
+        "movementBlockedByActor": 0,
+        "movementBlockedBySolid": 0,
+        "movementBlockedByDoor": 0,
+        "schedulerWaitSeconds": 90.9,
+        "cooldownSeconds": 101.8,
+        "navigatingSeconds": 34.3,
+        "dancingSeconds": 119.2,
+        "socializingSeconds": 58.4,
+        "watchingSeconds": 86,
+        "reactingSeconds": 56.8,
+        "reservationWaitSeconds": 0,
+        "blockedRouteSeconds": 0,
+        "maximumBlockedForSeconds": 0,
+        "pathRetryCooldownSeconds": 0,
+        "failedSelectionCycles": 0
+      },
+      "balconyRoleAudit": {
+        "balconyGuestsEnabled": true,
+        "liveBalconyRoleCount": 2,
+        "balconyRoleZoneActorCount": 2,
+        "formerBalconySlotActors": [
+          {
+            "id": 5,
+            "role": "balcony-guest",
+            "position": {
+              "x": 13,
+              "y": 25
+            },
+            "supportedSurface": "west-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 6,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 13
+            },
+            "supportedSurface": "east-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 7,
+            "role": "stage-audience",
+            "position": {
+              "x": 6,
+              "y": 6.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 8,
+            "role": "stage-audience",
+            "position": {
+              "x": 7.5,
+              "y": 6.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 9,
+            "role": "stage-audience",
+            "position": {
+              "x": 8.5,
+              "y": 6
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 10,
+            "role": "cocktail-groups",
+            "position": {
+              "x": 3.5,
+              "y": 5.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 11,
+            "role": "cocktail-groups",
+            "position": {
+              "x": 5,
+              "y": 10.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 12,
+            "role": "cocktail-groups",
+            "position": {
+              "x": 7.5,
+              "y": 12.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          }
+        ]
+      },
+      "normalized": {
+        "movementBlockRate": 0,
+        "blockedEpisodesPerThousandProposals": 0,
+        "routeSearchesPerActivityChoice": 0.83,
+        "routeSearchFailureRate": 0,
+        "routeSearchFailures": 0,
+        "actorBlockedSearches": 0,
+        "barBlockedSearches": 0,
+        "duplicateNoProgressReplansPerReplan": 0
+      },
+      "activityTargets": {
+        "count": 210,
+        "minimumPairDistanceWorldUnits": 0.7071,
+        "byZone": {
+          "stage-audience": 61,
+          "cocktail-groups": 50,
+          "bar-customers": 18,
+          "entrance-lobby": 4,
+          "dance-floor": 74
+        }
+      },
+      "zoneDistribution": {
+        "actorSeconds": {
+          "stage-audience": 106.9,
+          "cocktail-groups": 105.8,
+          "bar-customers": 58.6,
+          "entrance-lobby": 34.1,
+          "dance-floor": 174.6,
+          "dj-stage": 30,
+          "west-upper-balcony": 30,
+          "east-upper-balcony": 30,
+          "west-lower-balcony": 0,
+          "east-lower-balcony": 0
+        },
+        "stateActorSeconds": {
+          "stage-audience": {
+            "navigating": 9,
+            "watching": 61.1,
+            "idle": 29.7,
+            "dancing": 7.1
+          },
+          "cocktail-groups": {
+            "navigating": 12.7,
+            "socializing": 58.6,
+            "idle": 19.5,
+            "dancing": 15
+          },
+          "bar-customers": {
+            "navigating": 8.1,
+            "dancing": 16.9,
+            "idle": 31.5,
+            "reacting": 2.1
+          },
+          "entrance-lobby": {
+            "navigating": 3.9,
+            "dancing": 21.8,
+            "idle": 8.4
+          },
+          "dance-floor": {
+            "guarding": 60,
+            "navigating": 5.9,
+            "dancing": 58.8,
+            "reacting": 7.2,
+            "idle": 42.7
+          },
+          "dj-stage": {
+            "navigating": 0.4,
+            "watching": 25,
+            "idle": 4.6
+          },
+          "west-upper-balcony": {
+            "reacting": 24.2,
+            "idle": 5.8
+          },
+          "east-upper-balcony": {
+            "reacting": 23.6,
+            "idle": 6.4
+          },
+          "west-lower-balcony": {},
+          "east-lower-balcony": {}
+        },
+        "activityStartsByZoneKind": {
+          "dj-stage:watch": 4,
+          "west-upper-balcony:reaction": 4,
+          "east-upper-balcony:reaction": 4,
+          "stage-audience:watch": 6,
+          "cocktail-groups:social": 5,
+          "bar-customers:bar": 2,
+          "bar-customers:dance": 2,
+          "entrance-lobby:dance": 2,
+          "dance-floor:dance": 8,
+          "bar-customers:reaction": 1,
+          "stage-audience:dance": 2,
+          "cocktail-groups:dance": 4,
+          "dance-floor:reaction": 2
+        },
+        "meaningfulWalkersByDestinationZone": {
+          "cocktail-groups": 4,
+          "bar-customers": 2,
+          "stage-audience": 3,
+          "dance-floor": 2
+        },
+        "barInteractionActorSeconds": 4,
+        "blockedActorSeconds": 0,
+        "ticksWithBlockedActorsSeconds": 0,
+        "ticksWithFivePlusBlockedActorsSeconds": 0,
+        "closeActorPairSecondsWithinOneWorldUnit": 22.5
+      },
+      "congestion": {
+        "meanActorPairsWithinOneWorldUnit": 0.75,
+        "peakActorPairsWithinOneWorldUnit": 5
+      },
+      "actorContact": {
+        "policy": "soft",
+        "expectedOverlapPairSamples": 64,
+        "viewerOverlapPairSamples": 23
+      },
+      "groundingViolations": 0,
+      "collisionViolations": 0,
+      "minimumPairDistance": 0,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 20,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN",
+        "CLOSING"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [
+        "requested",
+        "waiting",
+        "navigating",
+        "completed",
+        "resumed"
+      ],
+      "noMovementActorIds": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "advanceFrameMs": {
+        "p50": 0.191,
+        "p95": 1.513,
+        "p99": 5.293,
+        "max": 41.106
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "measuredReplaySeconds": 30,
+      "seed": 288
+    },
+    {
+      "provenance": {
+        "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+        "sourceRevision": "local-7be47d7466385cc8f8d79d432e2429b39d680fb86d2eb215a54b81656184fada",
+        "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+        "sourceInputFileCount": 14,
+        "targetPhysicalActors": 50,
+        "npcActors": 49,
+        "viewerActors": 1,
+        "seed": 336,
+        "simulationSeconds": 30,
+        "deltaSeconds": 0.1,
+        "flowProfile": "default",
+        "activityTargetSpacing": 0.62,
+        "startingZoneShares": "default-current",
+        "balconyGuestsEnabled": true
+      },
+      "targetPhysicalActors": 50,
+      "npcActors": 49,
+      "viewerActors": 1,
+      "activeActors": 50,
+      "movedActors": 43,
+      "movedDistanceWorldUnits": 269.463,
+      "ordinaryNPCsCompletedMeaningfulWalks": 30,
+      "ordinaryNPCIdsCompletedMeaningfulWalks": [
+        9,
+        11,
+        12,
+        17,
+        18,
+        19,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        34,
+        35,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "autonomousBarInteractionsCompleted": 2,
+      "barRequestsCancelled": 0,
+      "barCancellationReasons": {},
+      "maximumBarReservationSeconds": 3.9,
+      "uniqueNPCsSeenDancing": 34,
+      "activityTransitionsByActor": {
+        "3": 8,
+        "4": 12,
+        "5": 7,
+        "6": 7,
+        "7": 7,
+        "8": 7,
+        "9": 6,
+        "10": 6,
+        "11": 8,
+        "12": 6,
+        "13": 6,
+        "14": 7,
+        "15": 6,
+        "16": 6,
+        "17": 5,
+        "18": 9,
+        "19": 5,
+        "20": 5,
+        "21": 8,
+        "22": 5,
+        "23": 8,
+        "24": 5,
+        "25": 8,
+        "26": 6,
+        "27": 4,
+        "28": 5,
+        "29": 8,
+        "30": 7,
+        "31": 9,
+        "32": 6,
+        "33": 8,
+        "34": 7,
+        "35": 6,
+        "36": 8,
+        "37": 9,
+        "38": 6,
+        "39": 8,
+        "40": 8,
+        "41": 9,
+        "42": 8,
+        "43": 8,
+        "44": 8,
+        "45": 7,
+        "46": 8,
+        "47": 8,
+        "48": 6,
+        "49": 6
+      },
+      "roleCounts": {
+        "security": 2,
+        "entry-guest": 1,
+        "dj": 1,
+        "balcony-guest": 4,
+        "stage-audience": 8,
+        "cocktail-groups": 10,
+        "bar-customers": 7,
+        "entrance-lobby": 2,
+        "dance-floor": 14
+      },
+      "finalAutonomyStateCounts": {
+        "guarding": 2,
+        "navigating": 5,
+        "idle": 18,
+        "reacting": 5,
+        "socializing": 5,
+        "dancing": 14
+      },
+      "diagnostics": {
+        "activityChoiceCalls": 128,
+        "pathRequests": 110,
+        "pathFailures": 0,
+        "crowdBlockedPaths": 0,
+        "staticallyUnreachablePaths": 0,
+        "reservedDestinationSkips": 0,
+        "barReservationSkips": 6,
+        "noActivityAvailableCycles": 0,
+        "navigationRequests": 112,
+        "activityStarts": 128,
+        "activityCompletions": 98,
+        "activityAbandons": 1,
+        "routeReplans": 0,
+        "routeReplanFailures": 0,
+        "recoveredNavigationRequests": 0,
+        "routeInvariantRecoveries": 0,
+        "routeSearchAttempts": 112,
+        "activitySelectionRouteSearches": 110,
+        "autonomyReplanRouteSearches": 0,
+        "barRequestRouteSearches": 2,
+        "barRetryRouteSearches": 0,
+        "activitySelectionRouteSuccesses": 110,
+        "activitySelectionRouteFailures": 0,
+        "autonomyReplanRouteSuccesses": 0,
+        "autonomyReplanRouteFailures": 0,
+        "barRequestRouteSuccesses": 2,
+        "barRequestRouteFailures": 0,
+        "barRetryRouteSuccesses": 0,
+        "barRetryRouteFailures": 0,
+        "routeSearchExpandedNodes": 1682,
+        "routeSearchElapsedMs": 28.243,
+        "movementProposals": 1323,
+        "movementBlockAttempts": 0,
+        "movementBlockEpisodes": 0,
+        "duplicateNoProgressReplans": 0,
+        "replanCooldownSkips": 0,
+        "movementBlockedByActor": 0,
+        "movementBlockedBySolid": 0,
+        "movementBlockedByDoor": 0,
+        "schedulerWaitSeconds": 257.4,
+        "cooldownSeconds": 322,
+        "navigatingSeconds": 102.5,
+        "dancingSeconds": 480.6,
+        "socializingSeconds": 129.3,
+        "watchingSeconds": 120.4,
+        "reactingSeconds": 115.4,
+        "reservationWaitSeconds": 0,
+        "blockedRouteSeconds": 0,
+        "maximumBlockedForSeconds": 0,
+        "pathRetryCooldownSeconds": 0,
+        "failedSelectionCycles": 0
+      },
+      "balconyRoleAudit": {
+        "balconyGuestsEnabled": true,
+        "liveBalconyRoleCount": 4,
+        "balconyRoleZoneActorCount": 4,
+        "formerBalconySlotActors": [
+          {
+            "id": 5,
+            "role": "balcony-guest",
+            "position": {
+              "x": 13,
+              "y": 25
+            },
+            "supportedSurface": "west-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 6,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 13
+            },
+            "supportedSurface": "east-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 7,
+            "role": "balcony-guest",
+            "position": {
+              "x": 15,
+              "y": 23
+            },
+            "supportedSurface": "west-lower-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 8,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 19
+            },
+            "supportedSurface": "east-lower-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 9,
+            "role": "stage-audience",
+            "position": {
+              "x": 6,
+              "y": 6.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 10,
+            "role": "stage-audience",
+            "position": {
+              "x": 7.5,
+              "y": 6.5
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 11,
+            "role": "stage-audience",
+            "position": {
+              "x": 8.5,
+              "y": 6
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 12,
+            "role": "stage-audience",
+            "position": {
+              "x": 5,
+              "y": 7
+            },
+            "supportedSurface": "main-club-floor",
+            "hasNormalActivities": true
+          }
+        ]
+      },
+      "normalized": {
+        "movementBlockRate": 0,
+        "blockedEpisodesPerThousandProposals": 0,
+        "routeSearchesPerActivityChoice": 0.875,
+        "routeSearchFailureRate": 0,
+        "routeSearchFailures": 0,
+        "actorBlockedSearches": 0,
+        "barBlockedSearches": 0,
+        "duplicateNoProgressReplansPerReplan": 0
+      },
+      "activityTargets": {
+        "count": 212,
+        "minimumPairDistanceWorldUnits": 0.7071,
+        "byZone": {
+          "stage-audience": 61,
+          "cocktail-groups": 50,
+          "bar-customers": 18,
+          "entrance-lobby": 4,
+          "dance-floor": 74
+        }
+      },
+      "zoneDistribution": {
+        "actorSeconds": {
+          "stage-audience": 298.6,
+          "cocktail-groups": 329.1,
+          "bar-customers": 166,
+          "entrance-lobby": 57.9,
+          "dance-floor": 468.4,
+          "dj-stage": 30,
+          "west-upper-balcony": 30,
+          "east-upper-balcony": 30,
+          "west-lower-balcony": 30,
+          "east-lower-balcony": 30
+        },
+        "stateActorSeconds": {
+          "stage-audience": {
+            "navigating": 34.2,
+            "watching": 96.2,
+            "dancing": 61.8,
+            "idle": 97.2,
+            "reacting": 4.9,
+            "socializing": 4.3
+          },
+          "cocktail-groups": {
+            "navigating": 24.4,
+            "socializing": 125.5,
+            "dancing": 69.9,
+            "reacting": 5.3,
+            "idle": 104
+          },
+          "bar-customers": {
+            "navigating": 14.6,
+            "dancing": 71.3,
+            "reacting": 3.5,
+            "idle": 76.6
+          },
+          "entrance-lobby": {
+            "navigating": 8.3,
+            "dancing": 29.8,
+            "idle": 19.8
+          },
+          "dance-floor": {
+            "guarding": 60,
+            "navigating": 27.5,
+            "dancing": 249.2,
+            "reacting": 9.3,
+            "idle": 122.4
+          },
+          "dj-stage": {
+            "navigating": 0.4,
+            "watching": 24.2,
+            "idle": 5.4
+          },
+          "west-upper-balcony": {
+            "reacting": 22.7,
+            "idle": 7.3
+          },
+          "east-upper-balcony": {
+            "reacting": 23.4,
+            "idle": 6.6
+          },
+          "west-lower-balcony": {
+            "reacting": 23.7,
+            "idle": 6.3
+          },
+          "east-lower-balcony": {
+            "reacting": 23.2,
+            "idle": 6.8
+          }
+        },
+        "activityStartsByZoneKind": {
+          "dj-stage:watch": 4,
+          "west-upper-balcony:reaction": 4,
+          "east-upper-balcony:reaction": 4,
+          "west-lower-balcony:reaction": 4,
+          "east-lower-balcony:reaction": 4,
+          "dance-floor:dance": 34,
+          "stage-audience:watch": 9,
+          "stage-audience:dance": 7,
+          "cocktail-groups:social": 12,
+          "cocktail-groups:dance": 14,
+          "cocktail-groups:reaction": 3,
+          "bar-customers:bar": 2,
+          "bar-customers:reaction": 2,
+          "bar-customers:dance": 12,
+          "entrance-lobby:dance": 6,
+          "dance-floor:reaction": 3,
+          "stage-audience:reaction": 3
+        },
+        "meaningfulWalkersByDestinationZone": {
+          "cocktail-groups": 13,
+          "stage-audience": 5,
+          "dance-floor": 13,
+          "bar-customers": 5,
+          "entrance-lobby": 1
+        },
+        "barInteractionActorSeconds": 4,
+        "blockedActorSeconds": 0,
+        "ticksWithBlockedActorsSeconds": 0,
+        "ticksWithFivePlusBlockedActorsSeconds": 0,
+        "closeActorPairSecondsWithinOneWorldUnit": 192.3
+      },
+      "congestion": {
+        "meanActorPairsWithinOneWorldUnit": 6.41,
+        "peakActorPairsWithinOneWorldUnit": 15
+      },
+      "actorContact": {
+        "policy": "soft",
+        "expectedOverlapPairSamples": 303,
+        "viewerOverlapPairSamples": 31
+      },
+      "groundingViolations": 0,
+      "collisionViolations": 0,
+      "minimumPairDistance": 0,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 50,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN",
+        "CLOSING"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [
+        "requested",
+        "waiting",
+        "navigating",
+        "completed",
+        "resumed"
+      ],
+      "noMovementActorIds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "advanceFrameMs": {
+        "p50": 0.171,
+        "p95": 0.856,
+        "p99": 2.442,
+        "max": 30.51
+      },
+      "sceneTimeSeconds": 32.800000000000196,
+      "measuredReplaySeconds": 30,
+      "seed": 336
+    },
+    {
+      "provenance": {
+        "mission": "04D-ACTOR-PASSTHROUGH-STATIC-SOLIDS-03",
+        "sourceRevision": "local-7be47d7466385cc8f8d79d432e2429b39d680fb86d2eb215a54b81656184fada",
+        "gitHead": "89865f97f9bd0be32cd9986671cb99bb5ad5a0a0",
+        "sourceInputFileCount": 14,
+        "targetPhysicalActors": 100,
+        "npcActors": 99,
+        "viewerActors": 1,
+        "seed": 409,
+        "simulationSeconds": 60,
+        "deltaSeconds": 0.1,
+        "flowProfile": "default",
+        "activityTargetSpacing": 0.62,
+        "startingZoneShares": "default-current",
+        "balconyGuestsEnabled": true
+      },
+      "targetPhysicalActors": 100,
+      "npcActors": 99,
+      "viewerActors": 1,
+      "activeActors": 100,
+      "movedActors": 89,
+      "movedDistanceWorldUnits": 1100.901,
+      "ordinaryNPCsCompletedMeaningfulWalks": 87,
+      "ordinaryNPCIdsCompletedMeaningfulWalks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "autonomousBarInteractionsCompleted": 7,
+      "barRequestsCancelled": 0,
+      "barCancellationReasons": {},
+      "maximumBarReservationSeconds": 4.5,
+      "uniqueNPCsSeenDancing": 88,
+      "activityTransitionsByActor": {
+        "3": 15,
+        "4": 21,
+        "5": 13,
+        "6": 14,
+        "7": 14,
+        "8": 13,
+        "9": 12,
+        "10": 14,
+        "11": 14,
+        "12": 13,
+        "13": 14,
+        "14": 12,
+        "15": 16,
+        "16": 14,
+        "17": 12,
+        "18": 17,
+        "19": 11,
+        "20": 12,
+        "21": 14,
+        "22": 16,
+        "23": 12,
+        "24": 12,
+        "25": 14,
+        "26": 12,
+        "27": 14,
+        "28": 14,
+        "29": 11,
+        "30": 12,
+        "31": 12,
+        "32": 11,
+        "33": 12,
+        "34": 14,
+        "35": 14,
+        "36": 14,
+        "37": 14,
+        "38": 13,
+        "39": 14,
+        "40": 11,
+        "41": 12,
+        "42": 12,
+        "43": 14,
+        "44": 14,
+        "45": 12,
+        "46": 13,
+        "47": 11,
+        "48": 14,
+        "49": 17,
+        "50": 11,
+        "51": 15,
+        "52": 16,
+        "53": 15,
+        "54": 13,
+        "55": 11,
+        "56": 16,
+        "57": 13,
+        "58": 14,
+        "59": 13,
+        "60": 13,
+        "61": 14,
+        "62": 14,
+        "63": 16,
+        "64": 13,
+        "65": 14,
+        "66": 14,
+        "67": 14,
+        "68": 15,
+        "69": 16,
+        "70": 14,
+        "71": 15,
+        "72": 13,
+        "73": 15,
+        "74": 14,
+        "75": 15,
+        "76": 13,
+        "77": 15,
+        "78": 14,
+        "79": 14,
+        "80": 12,
+        "81": 14,
+        "82": 14,
+        "83": 15,
+        "84": 14,
+        "85": 17,
+        "86": 13,
+        "87": 12,
+        "88": 14,
+        "89": 18,
+        "90": 15,
+        "91": 15,
+        "92": 15,
+        "93": 12,
+        "94": 14,
+        "95": 14,
+        "96": 12,
+        "97": 14,
+        "98": 13,
+        "99": 12
+      },
+      "roleCounts": {
+        "security": 2,
+        "entry-guest": 1,
+        "dj": 1,
+        "balcony-guest": 8,
+        "stage-audience": 22,
+        "cocktail-groups": 23,
+        "bar-customers": 9,
+        "entrance-lobby": 3,
+        "dance-floor": 30
+      },
+      "finalAutonomyStateCounts": {
+        "guarding": 2,
+        "dancing": 34,
+        "idle": 36,
+        "reacting": 3,
+        "watching": 5,
+        "navigating": 12,
+        "socializing": 7
+      },
+      "diagnostics": {
+        "activityChoiceCalls": 490,
+        "pathRequests": 427,
+        "pathFailures": 0,
+        "crowdBlockedPaths": 0,
+        "staticallyUnreachablePaths": 0,
+        "reservedDestinationSkips": 0,
+        "barReservationSkips": 8,
+        "noActivityAvailableCycles": 0,
+        "navigationRequests": 435,
+        "activityStarts": 490,
+        "activityCompletions": 426,
+        "activityAbandons": 3,
+        "routeReplans": 0,
+        "routeReplanFailures": 0,
+        "recoveredNavigationRequests": 0,
+        "routeInvariantRecoveries": 0,
+        "routeSearchAttempts": 435,
+        "activitySelectionRouteSearches": 427,
+        "autonomyReplanRouteSearches": 0,
+        "barRequestRouteSearches": 8,
+        "barRetryRouteSearches": 0,
+        "activitySelectionRouteSuccesses": 427,
+        "activitySelectionRouteFailures": 0,
+        "autonomyReplanRouteSuccesses": 0,
+        "autonomyReplanRouteFailures": 0,
+        "barRequestRouteSuccesses": 8,
+        "barRequestRouteFailures": 0,
+        "barRetryRouteSuccesses": 0,
+        "barRetryRouteFailures": 0,
+        "routeSearchExpandedNodes": 6008,
+        "routeSearchElapsedMs": 82.124,
+        "movementProposals": 5672,
+        "movementBlockAttempts": 0,
+        "movementBlockEpisodes": 0,
+        "duplicateNoProgressReplans": 0,
+        "replanCooldownSkips": 0,
+        "movementBlockedByActor": 0,
+        "movementBlockedBySolid": 0,
+        "movementBlockedByDoor": 0,
+        "schedulerWaitSeconds": 835.1,
+        "cooldownSeconds": 1426.4,
+        "navigatingSeconds": 431.4,
+        "dancingSeconds": 2229.5,
+        "socializingSeconds": 313.6,
+        "watchingSeconds": 354.6,
+        "reactingSeconds": 461.2,
+        "reservationWaitSeconds": 0,
+        "blockedRouteSeconds": 0,
+        "maximumBlockedForSeconds": 0,
+        "pathRetryCooldownSeconds": 0,
+        "failedSelectionCycles": 0
+      },
+      "balconyRoleAudit": {
+        "balconyGuestsEnabled": true,
+        "liveBalconyRoleCount": 8,
+        "balconyRoleZoneActorCount": 8,
+        "formerBalconySlotActors": [
+          {
+            "id": 5,
+            "role": "balcony-guest",
+            "position": {
+              "x": 13,
+              "y": 25
+            },
+            "supportedSurface": "west-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 6,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 13
+            },
+            "supportedSurface": "east-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 7,
+            "role": "balcony-guest",
+            "position": {
+              "x": 15,
+              "y": 23
+            },
+            "supportedSurface": "west-lower-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 8,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 19
+            },
+            "supportedSurface": "east-lower-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 9,
+            "role": "balcony-guest",
+            "position": {
+              "x": 16,
+              "y": 25
+            },
+            "supportedSurface": "west-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 10,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 16
+            },
+            "supportedSurface": "east-upper-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 11,
+            "role": "balcony-guest",
+            "position": {
+              "x": 17,
+              "y": 23
+            },
+            "supportedSurface": "west-lower-balcony",
+            "hasNormalActivities": true
+          },
+          {
+            "id": 12,
+            "role": "balcony-guest",
+            "position": {
+              "x": 25,
+              "y": 22
+            },
+            "supportedSurface": "east-lower-balcony",
+            "hasNormalActivities": true
+          }
+        ]
+      },
+      "normalized": {
+        "movementBlockRate": 0,
+        "blockedEpisodesPerThousandProposals": 0,
+        "routeSearchesPerActivityChoice": 0.888,
+        "routeSearchFailureRate": 0,
+        "routeSearchFailures": 0,
+        "actorBlockedSearches": 0,
+        "barBlockedSearches": 0,
+        "duplicateNoProgressReplansPerReplan": 0
+      },
+      "activityTargets": {
+        "count": 216,
+        "minimumPairDistanceWorldUnits": 0.7071,
+        "byZone": {
+          "stage-audience": 61,
+          "cocktail-groups": 50,
+          "bar-customers": 18,
+          "entrance-lobby": 4,
+          "dance-floor": 74
+        }
+      },
+      "zoneDistribution": {
+        "actorSeconds": {
+          "stage-audience": 1472.1,
+          "cocktail-groups": 1351.6,
+          "bar-customers": 554.6,
+          "entrance-lobby": 132.6,
+          "dance-floor": 1889.1,
+          "dj-stage": 60,
+          "west-upper-balcony": 120,
+          "east-upper-balcony": 120,
+          "west-lower-balcony": 120,
+          "east-lower-balcony": 120
+        },
+        "stateActorSeconds": {
+          "stage-audience": {
+            "navigating": 150.7,
+            "dancing": 458.2,
+            "watching": 305.5,
+            "socializing": 22.3,
+            "idle": 513.4,
+            "reacting": 22
+          },
+          "cocktail-groups": {
+            "navigating": 112.9,
+            "dancing": 485.3,
+            "socializing": 292.1,
+            "reacting": 19.2,
+            "idle": 442.1
+          },
+          "bar-customers": {
+            "navigating": 53.1,
+            "dancing": 270,
+            "idle": 226.9,
+            "reacting": 4.6
+          },
+          "entrance-lobby": {
+            "navigating": 13.2,
+            "dancing": 81.2,
+            "idle": 38.2
+          },
+          "dance-floor": {
+            "guarding": 120,
+            "navigating": 127.8,
+            "dancing": 938.3,
+            "reacting": 49.9,
+            "idle": 653.1
+          },
+          "dj-stage": {
+            "navigating": 0.7,
+            "watching": 49.6,
+            "idle": 9.7
+          },
+          "west-upper-balcony": {
+            "reacting": 92.9,
+            "idle": 27.1
+          },
+          "east-upper-balcony": {
+            "reacting": 90.7,
+            "idle": 29.3
+          },
+          "west-lower-balcony": {
+            "reacting": 90,
+            "idle": 30
+          },
+          "east-lower-balcony": {
+            "reacting": 92.3,
+            "idle": 27.7
+          }
+        },
+        "activityStartsByZoneKind": {
+          "dj-stage:watch": 7,
+          "west-upper-balcony:reaction": 13,
+          "east-upper-balcony:reaction": 14,
+          "west-lower-balcony:reaction": 14,
+          "east-lower-balcony:reaction": 14,
+          "stage-audience:dance": 61,
+          "stage-audience:watch": 31,
+          "dance-floor:dance": 127,
+          "cocktail-groups:social": 29,
+          "cocktail-groups:dance": 66,
+          "cocktail-groups:reaction": 12,
+          "bar-customers:bar": 8,
+          "bar-customers:dance": 38,
+          "entrance-lobby:dance": 12,
+          "dance-floor:reaction": 27,
+          "stage-audience:reaction": 13,
+          "bar-customers:reaction": 3
+        },
+        "meaningfulWalkersByDestinationZone": {
+          "dance-floor": 43,
+          "cocktail-groups": 32,
+          "stage-audience": 38,
+          "bar-customers": 18,
+          "entrance-lobby": 4
+        },
+        "barInteractionActorSeconds": 14,
+        "blockedActorSeconds": 0,
+        "ticksWithBlockedActorsSeconds": 0,
+        "ticksWithFivePlusBlockedActorsSeconds": 0,
+        "closeActorPairSecondsWithinOneWorldUnit": 2507.6
+      },
+      "congestion": {
+        "meanActorPairsWithinOneWorldUnit": 41.793,
+        "peakActorPairsWithinOneWorldUnit": 61
+      },
+      "actorContact": {
+        "policy": "soft",
+        "expectedOverlapPairSamples": 3024,
+        "viewerOverlapPairSamples": 39
+      },
+      "groundingViolations": 0,
+      "collisionViolations": 0,
+      "minimumPairDistance": 0,
+      "minimumSolidClearanceWorldUnits": 0.0171,
+      "actorCapacity": 100,
+      "doorStates": [
+        "CLOSED",
+        "OPENING",
+        "OPEN",
+        "CLOSING"
+      ],
+      "viewerEntryCompleted": true,
+      "viewerActionStates": [
+        "requested",
+        "waiting",
+        "navigating",
+        "completed",
+        "resumed"
+      ],
+      "noMovementActorIds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "advanceFrameMs": {
+        "p50": 0.29,
+        "p95": 1.807,
+        "p99": 3.165,
+        "max": 48.988
+      },
+      "sceneTimeSeconds": 62.80000000000062,
+      "measuredReplaySeconds": 60,
+      "seed": 409
+    }
+  ]
+}
