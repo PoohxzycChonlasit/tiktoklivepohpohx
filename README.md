@@ -1,5 +1,8 @@
 # NO CHILL CLUB — Owner-approved visual reference bundle
 
+**Start here:** This repository’s README points to a No Chill Club visual handoff. The [visual specification](docs/VISUAL_LOCK.md) documents the approved portrait overlay concept; that design approval is not a runtime release or proof of a live platform connection.
+
+
 This bundle is additive to your existing project; it is NOT an updated codebase and must not overwrite runtime files.
 
 Copy these directories into `F:\Projects\tiktoklivepohpohx`:
